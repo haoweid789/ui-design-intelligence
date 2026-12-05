@@ -127,7 +127,7 @@ scripts/
 
 ## 许可与来源
 
-本仓库以 MIT 许可发布（见 `LICENSE`）。
+本仓库以 MIT 许可发布（见 `LICENSE`），第三方组件的版权与署名见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
 
 三部分内容来源与授权：
 
