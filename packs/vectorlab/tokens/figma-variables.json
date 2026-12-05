@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Vectorlab — Native Craft Tool",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#f5f5f7", "Dark": "#111115" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#fafafc", "Dark": "#16161c" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#1b1b22" } },
+    { "name": "color/surface-muted", "type": "COLOR", "valuesByMode": { "Light": "#ececf0", "Dark": "#25252f" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#121216", "Dark": "#f5f5f7" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#555562", "Dark": "#a1a1b0" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#e0e0e6", "Dark": "#2c2c38" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#121216", "Dark": "#f5f5f7" } },
+    { "name": "color/accent-ink", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#111115" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#f59e0b", "Dark": "#f59e0b" } },
+    { "name": "color/highlight-ink", "type": "COLOR", "valuesByMode": { "Light": "#121216", "Dark": "#111115" } },
+    { "name": "color/verified", "type": "COLOR", "valuesByMode": { "Light": "#047857", "Dark": "#34d399" } },
+    { "name": "color/info", "type": "COLOR", "valuesByMode": { "Light": "#1d4ed8", "Dark": "#60a5fa" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#b91c1c", "Dark": "#f87171" } },
+    { "name": "color/halo-pink", "type": "COLOR", "valuesByMode": { "Light": "#f472b6", "Dark": "#f472b6" } },
+    { "name": "color/halo-violet", "type": "COLOR", "valuesByMode": { "Light": "#a78bfa", "Dark": "#a78bfa" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#121216", "Dark": "#f5f5f7" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#d97706", "Dark": "#fbbf24" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 12, "Dark": 12 } },
+    { "name": "radius/bento", "type": "FLOAT", "valuesByMode": { "Light": 20, "Dark": 20 } }
+  ]
+}

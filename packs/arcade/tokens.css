@@ -1,0 +1,424 @@
+/* Arcade — Creator Commerce — Design Tokens, Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Neo-Brutalist Creator Commerce Palette */
+  --ar-bg: #ffffff;
+  --ar-surface: #f4f4f0;
+  --ar-ink: #000000;
+  --ar-muted: #4a4a47;
+
+  /* Empirically Audited Pop Swatches */
+  --ar-pink: #ff90e8;
+  --ar-yellow: #ffc900;
+  --ar-acid: #f1f333;
+  --ar-crimson: #dc341e;
+  --ar-mint: #23a094;
+
+  /* Pop-Swatch Contrasting Chip Surfaces */
+  --ar-pop-chip-bg: #000000;
+  --ar-pop-chip-fg: #ffffff;
+  --ar-pop-surface: #ffffff;
+
+  /* Hard Offset Shadows & Borders */
+  --ar-shadow-ink: #000000;
+  --ar-shadow-card: 4px 4px 0 var(--ar-shadow-ink);
+  --ar-shadow-card-hover: 6px 6px 0 var(--ar-shadow-ink);
+  --ar-shadow-pill: 2px 2px 0 var(--ar-shadow-ink);
+  --ar-shadow-pill-hover: 3px 3px 0 var(--ar-shadow-ink);
+  --ar-shadow-pill-active: 1px 1px 0 var(--ar-shadow-ink);
+  --ar-focus-ring: 0 0 0 3px rgba(255, 144, 232, 0.55);
+
+  /* Fonts */
+  --ar-font-sans: var(--font-inter, "Inter", Avenir, system-ui, sans-serif);
+  --ar-font-mono: var(--font-space-mono, "Space Mono", ui-monospace, monospace);
+
+  /* Surfaces & Overlays */
+  --bg: #ffffff;
+  --app-bg: #f4f4f0;
+  --surface: #f4f4f0;
+  --topbar-bg: #f4f4f0;
+  --backdrop: rgba(0, 0, 0, 0.50);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #f4f4f0;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary: #ff90e8;
+  --primary-foreground: #000000;
+  --secondary: #f4f4f0;
+  --secondary-foreground: #000000;
+  --ink: #000000;
+  --muted: #f4f4f0;
+  --muted-foreground: #4a4a47;
+  --accent: #ff90e8;
+  --accent-foreground: #000000;
+  --highlight: #ffc900;
+  --highlight-foreground: #000000;
+  --success: #23a094;
+  --success-foreground: #000000;
+  --success-wash: rgba(35, 160, 148, 0.16);
+  --warning: #ffc900;
+  --warning-foreground: #000000;
+  --warning-wash: rgba(255, 201, 0, 0.24);
+  --danger: #dc341e;
+  --destructive: #dc341e;
+  --destructive-foreground: #ffffff;
+  --destructive-wash: rgba(220, 52, 30, 0.14);
+  --border: #000000;
+  --input: #000000;
+  --ring: #ff90e8;
+
+  /* Sharp Neo-Brutalist Radii */
+  --radius: 0.25rem;
+  --radius-card: 0.375rem;
+  --radius-showcase: 1rem;
+  --radius-bubble: 24px 24px 24px 4px;
+
+  /* Typography Aliases */
+  --font-sans: var(--ar-font-sans);
+  --font-mono: var(--ar-font-mono);
+  --font-display: var(--ar-font-sans);
+
+  /* Motion Tokens */
+  --duration-fast: 140ms;
+  --duration-base: 240ms;
+  --duration-slow: 380ms;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #ff90e8;
+  --selection-bg: rgba(255, 144, 232, 0.45);
+  --disabled-opacity: 0.5;
+
+  /* Data Visualization (5-Series Pop Palette) */
+  --chart-1: #ff90e8;
+  --chart-2: #ffc900;
+  --chart-3: #23a094;
+  --chart-4: #f1f333;
+  --chart-5: #dc341e;
+  --chart-grid: rgba(0, 0, 0, 0.12);
+  --chart-axis: #000000;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f4f4f0;
+  --border-strong: #000000;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Core Dark Neo-Brutalist Tokens */
+  --ar-bg: #141413;
+  --ar-surface: #1f1f1d;
+  --ar-ink: #f4f4f0;
+  --ar-muted: #b5b5ae;
+  --ar-mint: #34d399;
+  --ar-crimson: #f87171;
+
+  /* Pop-Swatch Contrasting Chip Surfaces */
+  --ar-pop-chip-bg: #000000;
+  --ar-pop-chip-fg: #f4f4f0;
+  --ar-pop-surface: #f4f4f0;
+
+  /* High-Contrast Pink Offset Shadows in Dark Mode */
+  --ar-shadow-ink: #ff90e8;
+  --ar-shadow-card: 4px 4px 0 var(--ar-shadow-ink);
+  --ar-shadow-card-hover: 6px 6px 0 var(--ar-shadow-ink);
+  --ar-shadow-pill: 2px 2px 0 var(--ar-shadow-ink);
+  --ar-shadow-pill-hover: 3px 3px 0 var(--ar-shadow-ink);
+  --ar-shadow-pill-active: 1px 1px 0 var(--ar-shadow-ink);
+
+  /* Dark Surfaces & Overlays */
+  --bg: #141413;
+  --app-bg: #0e0e0d;
+  --surface: #1f1f1d;
+  --topbar-bg: #1f1f1d;
+  --backdrop: rgba(14, 14, 13, 0.76);
+
+  /* Dark Semantic Bridge */
+  --background: #141413;
+  --foreground: #f4f4f0;
+  --card: #1f1f1d;
+  --card-foreground: #f4f4f0;
+  --popover: #242422;
+  --popover-foreground: #f4f4f0;
+  --primary: #ff90e8;
+  --primary-foreground: #000000;
+  --secondary: #242422;
+  --secondary-foreground: #f4f4f0;
+  --ink: #f4f4f0;
+  --muted: #242422;
+  --muted-foreground: #b5b5ae;
+  --accent: #ff90e8;
+  --accent-foreground: #000000;
+  --highlight: #ffc900;
+  --highlight-foreground: #000000;
+  --success: #34d399;
+  --success-foreground: #000000;
+  --success-wash: rgba(52, 211, 153, 0.18);
+  --warning: #ffc900;
+  --warning-foreground: #000000;
+  --warning-wash: rgba(255, 201, 0, 0.22);
+  --danger: #f87171;
+  --destructive: #f87171;
+  --destructive-foreground: #000000;
+  --destructive-wash: rgba(248, 113, 113, 0.20);
+  --border: #f4f4f0;
+  --input: #f4f4f0;
+  --ring: #ff90e8;
+
+  /* Dark Interactive States */
+  --focus-ring: #ff90e8;
+  --selection-bg: rgba(255, 144, 232, 0.35);
+
+  /* Dark Data Visualization */
+  --chart-1: #ff90e8;
+  --chart-2: #ffc900;
+  --chart-3: #34d399;
+  --chart-4: #f1f333;
+  --chart-5: #f87171;
+  --chart-grid: rgba(244, 244, 240, 0.14);
+  --chart-axis: #f4f4f0;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #242422;
+  --border-strong: #ffffff;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Neo-Brutalist Surfaces & Typography */
+.ar-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--ar-font-sans);
+  font-feature-settings: "ss04" 1, "ss11" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+.ar-surface {
+  background-color: var(--surface);
+  color: var(--foreground);
+  border: 2px solid var(--border);
+  box-shadow: var(--ar-shadow-card);
+  border-radius: var(--radius-card);
+  font-feature-settings: "ss04" 1, "ss11" 1;
+}
+
+.ar-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 2px solid var(--border);
+  box-shadow: var(--ar-shadow-card);
+  border-radius: var(--radius-card);
+  transition:
+    transform var(--duration-fast) var(--ease-standard),
+    box-shadow var(--duration-fast) var(--ease-standard);
+}
+
+.ar-card-interactive:hover {
+  transform: translate3d(-2px, -2px, 0);
+  box-shadow: var(--ar-shadow-card-hover);
+}
+
+.ar-bubble {
+  border: 2px solid var(--border);
+  border-radius: var(--radius-bubble);
+  box-shadow: var(--ar-shadow-card);
+}
+
+.ar-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border: 2px solid var(--border);
+  box-shadow: var(--ar-shadow-pill);
+  border-radius: var(--radius);
+  transition:
+    transform var(--duration-fast) var(--ease-standard),
+    box-shadow var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-fast) var(--ease-standard);
+}
+
+.ar-btn-primary:hover {
+  transform: translate3d(-1px, -1px, 0);
+  box-shadow: var(--ar-shadow-pill-hover);
+}
+
+.ar-btn-primary:active {
+  transform: translate3d(1px, 1px, 0);
+  box-shadow: var(--ar-shadow-pill-active);
+}
+
+.ar-arrow-cta svg,
+.ar-arrow-cta .ar-chevron {
+  transition: transform 180ms var(--ease-out);
+}
+
+.ar-arrow-cta:hover svg,
+.ar-arrow-cta:hover .ar-chevron {
+  transform: translate3d(3px, 0, 0);
+}
+
+.ar-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Compositor-Only Brutalist Motion Primitives (Zero Blur Lag) */
+@keyframes arFadeRise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes arMarquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes arCoinFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0) rotate(2deg);
+  }
+}
+
+@keyframes arSweep {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(100%, 0, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes arSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.88;
+  }
+}
+
+/* Progressive-Enhancement Scroll Reveal (Visible without JS) */
+html.js-ready .ar-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--ar-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .ar-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.ar-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: arMarquee 26s linear infinite;
+}
+
+.ar-marquee-track:hover,
+.ar-marquee-track:focus-within {
+  animation-play-state: paused;
+}
+
+.ar-coin-float {
+  animation: arCoinFloat 3.6s ease-in-out infinite;
+}
+
+.ar-skeleton {
+  background-color: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  animation: arSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations When Marked Offscreen */
+[data-offscreen="true"] .ar-marquee-track,
+[data-offscreen="true"] .ar-coin-float,
+[data-offscreen="true"] .ar-skeleton,
+.ar-marquee-track[data-offscreen="true"],
+.ar-coin-float[data-offscreen="true"],
+.ar-skeleton[data-offscreen="true"] {
+  animation-play-state: paused;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .ar-reveal,
+  .ar-reveal,
+  .ar-card,
+  .ar-card-interactive:hover,
+  .ar-btn-primary,
+  .ar-btn-primary:hover,
+  .ar-btn-primary:active,
+  .ar-arrow-cta svg,
+  .ar-arrow-cta .ar-chevron,
+  .ar-marquee-track,
+  .ar-coin-float,
+  .ar-skeleton {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    animation: none;
+  }
+}
+
+@media (scripting: none) {
+  .ar-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --ar-shadow-ink: CanvasText;
+  }
+}

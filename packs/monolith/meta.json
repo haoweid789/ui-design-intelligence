@@ -1,0 +1,117 @@
+{
+  "id": "monolith",
+  "name": "Monolith — Stark Cloud",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "cloud-infra",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Stark monochrome architecture built for cloud deployments, build logs, and developer platforms.",
+  "supports": [
+    "landing",
+    "dashboard",
+    "saas-app",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#fafafa",
+    "surface": "#ffffff",
+    "ink": "#171717",
+    "accent": "#0070f3",
+    "highlight": "#50e3c2"
+  },
+  "typography": {
+    "sans": "Geist",
+    "mono": "Geist Mono",
+    "display": "Geist"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1400px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables shimmer, log entrance, and translateY reveals",
+    "keyboardNav": "Skip link, aria-current deployment tabs, Cmd/Ctrl+K command palette with Arrow/Enter/Esc, log filters, env vault toggles, and modals"
+  },
+  "motionProfile": [
+    "hairline-lift",
+    "building-dot-shimmer",
+    "log-line-stream",
+    "pill-press",
+    "scroll-settle-reveal"
+  ],
+  "recommendedFor": [
+    "Cloud deployment & CI/CD developer platforms",
+    "AI infrastructure & serverless observability consoles",
+    "Minimalist monochrome SaaS dashboards & docs",
+    "Technical product launches with 3D/prism hero visuals"
+  ],
+  "keywords": [
+    "monolith",
+    "monochrome",
+    "cloud",
+    "deploy",
+    "build",
+    "logs",
+    "geist",
+    "minimal",
+    "infrastructure",
+    "light",
+    "devtools",
+    "saas",
+    "dashboard",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ScrollReveal.tsx",
+    "templates/BlueprintGridHero.tsx",
+    "templates/DeploymentShell.tsx",
+    "templates/BuildLogStream.tsx",
+    "templates/DeployStatusPill.tsx",
+    "templates/Sparkline.tsx",
+    "templates/CommandPalette.tsx"
+  ],
+  "radius": "0.375rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/monolith-hero.webp"
+  }
+}

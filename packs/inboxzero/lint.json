@@ -1,0 +1,24 @@
+{
+  "geometry": "rounded",
+  "bannedClasses": [
+    "rounded-3xl",
+    "rounded-2xl",
+    "shadow-xl",
+    "bg-gradient-to-r from-indigo-500",
+    "bg-gradient-to-r from-purple-500",
+    "blur-3xl"
+  ],
+  "requiredTokens": [
+    "--background",
+    "--foreground",
+    "--surface",
+    "--accent",
+    "--highlight",
+    "--border",
+    "--iz-bg",
+    "--iz-violet"
+  ],
+  "forbidVibecodeGradients": true,
+  "forbidPlaceholders": true,
+  "requireIconLibrary": "@phosphor-icons/react"
+}

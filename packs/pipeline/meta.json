@@ -1,0 +1,116 @@
+{
+  "id": "pipeline",
+  "name": "Pipeline — Automation Studio",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "saas-automation",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/pipeline-hero.webp"
+  },
+  "tagline": "Warm ivory no-code workflow automation canvas with energetic vermilion triggers, tactile step connectors, payload mappers, and live test-run traces.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#fffdf9",
+    "surface": "#f7f3eb",
+    "ink": "#201e1a",
+    "accent": "#d94300",
+    "highlight": "#1f2937"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (16.4:1 AAA ink on warm ivory, 4.64:1 AA white on #d94300 vermilion; 8.5:1 AAA #141210 dark ink on #fb923c dark accent)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables connector draws, trigger card pops, test-run sweeps, payload accordion glides, and reveal transforms",
+    "keyboardNav": "Skip link to #main-content, nested Escape closes topmost Select/Modal/Palette, Cmd/Ctrl+K opens workflow command palette, focus-visible vermilion rings"
+  },
+  "motionProfile": [
+    "step-connector-draw",
+    "trigger-card-pop",
+    "run-pulse-sweep",
+    "payload-expand",
+    "toast-crisp-rise"
+  ],
+  "recommendedFor": [
+    "No-code and low-code workflow automation builders",
+    "Webhook ingestion, event routing, and payload transformation studios",
+    "Task execution monitors, retry queues, and API connector catalogs",
+    "Operational runbooks, SaaS integration hubs, and AI agent orchestrators"
+  ],
+  "keywords": [
+    "pipeline",
+    "automation",
+    "workflow",
+    "no-code",
+    "webhooks",
+    "triggers",
+    "connectors",
+    "integrations",
+    "payload",
+    "vermilion",
+    "ivory",
+    "saas",
+    "orchestration"
+  ],
+  "files": [
+    "ACCESSIBILITY.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "CHANGELOG.md",
+    "CHECKLIST.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "DESIGN.md",
+    "EVALS.md",
+    "LICENSE.md",
+    "MOTION.md",
+    "NOTICE.md",
+    "README.md",
+    "SKILL.md",
+    "lint.json",
+    "meta.json",
+    "templates/AutomationStudioShell.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/TriggerRunLogTable.tsx",
+    "templates/WorkflowStepCanvas.tsx",
+    "tokens.css",
+    "tokens/figma-variables.json",
+    "tokens/tailwind.css",
+    "tokens/tokens.json"
+  ]
+}

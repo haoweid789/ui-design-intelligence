@@ -1,0 +1,599 @@
+/* Harbor — Container Platform — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Warm Off-White, Oat & Crisp Engineering Palette (Default Light) */
+  --hb-bg: #faf9f7;
+  --hb-app-bg: #f3f1ec;
+  --hb-panel: #f5f3ee;
+  --hb-surface: #ffffff;
+  --hb-surface-raised: #fdfcfa;
+  --hb-surface-hover: #f1efe9;
+  --hb-surface-active: #e8e5dd;
+
+  /* Charcoal Terminal & Contrast Band Surfaces */
+  --hb-charcoal: #141923;
+  --hb-charcoal-raised: #1c2331;
+  --hb-charcoal-card: #1f2737;
+  --hb-charcoal-row: #252f42;
+  --hb-highlight: #0f172a;
+  --hb-highlight-ink: #faf9f7;
+  --hb-code-bg: #141923;
+  --hb-code-foreground: #f1f5f9;
+  --hb-code-muted: #94a3b8;
+  --hb-code-border: #2c3545;
+
+  /* Near-Black Ink Hierarchy (Zero Pure #000000) */
+  --hb-ink: #141923;
+  --hb-ink-secondary: #3c4454;
+  --hb-muted: #525b6c;
+  --hb-faint: #616a7b;
+  --hb-ink-inverse: #faf9f7;
+  --hb-ink-inverse-muted: #cbd5e1;
+  --hb-ink-inverse-subtle: #94a3b8;
+
+  /* Saturated Engineering Blue Primary & Container Telemetry Signals */
+  --hb-blue: #1d63ed;
+  --hb-blue-hover: #1752c9;
+  --hb-blue-deep: #144fc4;
+  --hb-blue-light: #93c5fd;
+  --hb-blue-ink: #ffffff;
+  --hb-emerald: #047857;
+  --hb-emerald-ink: #047857;
+  --hb-amber: #b45309;
+  --hb-amber-ink: #b45309;
+  --hb-violet: #6d28d9;
+  --hb-violet-ink: #6d28d9;
+  --hb-crimson: #be123c;
+  --hb-crimson-ink: #be123c;
+
+  /* Soft Semantic Badge & Layer Washes */
+  --hb-blue-wash: rgba(29, 99, 237, 0.10);
+  --hb-blue-border: rgba(29, 99, 237, 0.28);
+  --hb-emerald-wash: rgba(4, 120, 87, 0.10);
+  --hb-emerald-border: rgba(4, 120, 87, 0.28);
+  --hb-amber-wash: rgba(180, 83, 9, 0.10);
+  --hb-amber-border: rgba(180, 83, 9, 0.28);
+  --hb-violet-wash: rgba(109, 40, 217, 0.10);
+  --hb-violet-border: rgba(109, 40, 217, 0.28);
+  --hb-crimson-wash: rgba(190, 18, 60, 0.10);
+  --hb-crimson-border: rgba(190, 18, 60, 0.30);
+
+  /* Crisp Warm Hairlines & Disciplined Elevation */
+  --hb-border: #d7d5cf;
+  --hb-border-subtle: #e6e4de;
+  --hb-border-strong: #aba8a0;
+  --hb-border-dark: #2c3545;
+  --hb-border-dark-control: #3b465b;
+  --hb-border-dark-strong: #5d6a82;
+  --backdrop: rgba(15, 23, 42, 0.48);
+  --hb-shadow-card: 0 1px 2px rgba(20, 25, 35, 0.05);
+  --hb-shadow-nav: 0 4px 16px rgba(20, 25, 35, 0.08);
+  --hb-shadow-panel: 0 16px 40px rgba(15, 23, 42, 0.16), 0 2px 6px rgba(15, 23, 42, 0.06);
+  --hb-focus-glow: 0 0 0 2px #faf9f7, 0 0 0 4px #1d63ed;
+
+  /* Semantic UI Bridge (Light Default) */
+  --background: #faf9f7;
+  --app-bg: #f3f1ec;
+  --foreground: #141923;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #141923;
+  --popover: #ffffff;
+  --popover-foreground: #141923;
+  --primary: #1d63ed;
+  --primary-foreground: #ffffff;
+  --secondary: #f3f1ec;
+  --secondary-foreground: #141923;
+  --muted: #f5f3ee;
+  --muted-foreground: #525b6c;
+  --accent: #1d63ed;
+  --accent-foreground: #ffffff;
+  --highlight: #0f172a;
+  --highlight-foreground: #faf9f7;
+  --success: #047857;
+  --warning: #b45309;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #d7d5cf;
+  --input: #aba8a0;
+  --ring: #1d63ed;
+
+  /* Radius Scale (0.5rem Default Geometry + Compact Controls + Stacked Bands) */
+  --radius: 0.5rem;
+  --radius-xs: 0.1875rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --hb-radius-panel: 1.25rem;
+  --hb-radius-band: 2.5rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --hb-font-display: var(--font-space-grotesk, "Space Grotesk", ui-sans-serif, system-ui, sans-serif);
+  --hb-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --hb-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--hb-font-display);
+  --font-sans: var(--hb-font-sans);
+  --font-mono: var(--hb-font-mono);
+
+  /* Calibrated Container Runtime Motion Physics */
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-decel: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-crisp: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #1d63ed;
+  --selection-bg: rgba(29, 99, 237, 0.18);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Colorblind-Safe Layer & Build Cache Telemetry Palette */
+  --chart-1: #1d63ed;
+  --chart-2: #047857;
+  --chart-3: #6d28d9;
+  --chart-4: #b45309;
+  --chart-5: #be123c;
+  --chart-grid: rgba(20, 25, 35, 0.09);
+  --chart-axis: #525b6c;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f5f3ee;
+  --border-strong: #aba8a0;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Deep Runtime Dark Mode Canvas & Surface Hierarchy */
+  --hb-bg: #0d1117;
+  --hb-app-bg: #090d12;
+  --hb-panel: #121821;
+  --hb-surface: #151b24;
+  --hb-surface-raised: #1b2330;
+  --hb-surface-hover: #1e2736;
+  --hb-surface-active: #253042;
+
+  /* Dark Terminal & Contrast Band Surfaces */
+  --hb-charcoal: #090d12;
+  --hb-charcoal-raised: #151b24;
+  --hb-charcoal-card: #1b2330;
+  --hb-charcoal-row: #222c3c;
+  --hb-highlight: #1e293b;
+  --hb-highlight-ink: #f1f5f9;
+  --hb-code-bg: #090d12;
+  --hb-code-foreground: #f1f5f9;
+  --hb-code-muted: #94a3b8;
+  --hb-code-border: #263040;
+
+  /* Crisp Light Slate Ink Hierarchy on Dark */
+  --hb-ink: #f1f5f9;
+  --hb-ink-secondary: #cbd5e1;
+  --hb-muted: #94a3b8;
+  --hb-faint: #7b8ba1;
+  --hb-ink-inverse: #f1f5f9;
+  --hb-ink-inverse-muted: #cbd5e1;
+  --hb-ink-inverse-subtle: #94a3b8;
+
+  /* Dark Engineering Blue Accent (#3b82f6 with #0d1117 AA Ink 5.15:1) */
+  --hb-blue: #3b82f6;
+  --hb-blue-hover: #60a5fa;
+  --hb-blue-deep: #1d4ed8;
+  --hb-blue-light: #93c5fd;
+  --hb-blue-ink: #0d1117;
+  --hb-emerald: #34d399;
+  --hb-emerald-ink: #34d399;
+  --hb-amber: #fbbf24;
+  --hb-amber-ink: #fbbf24;
+  --hb-violet: #a78bfa;
+  --hb-violet-ink: #a78bfa;
+  --hb-crimson: #fb7185;
+  --hb-crimson-ink: #fb7185;
+
+  /* Dark Semantic Badge & Layer Washes */
+  --hb-blue-wash: rgba(59, 130, 246, 0.16);
+  --hb-blue-border: rgba(59, 130, 246, 0.36);
+  --hb-emerald-wash: rgba(52, 211, 153, 0.14);
+  --hb-emerald-border: rgba(52, 211, 153, 0.34);
+  --hb-amber-wash: rgba(251, 191, 36, 0.14);
+  --hb-amber-border: rgba(251, 191, 36, 0.34);
+  --hb-violet-wash: rgba(167, 139, 250, 0.14);
+  --hb-violet-border: rgba(167, 139, 250, 0.34);
+  --hb-crimson-wash: rgba(251, 113, 133, 0.14);
+  --hb-crimson-border: rgba(251, 113, 133, 0.36);
+
+  /* Dark Hairlines & Low-Glare Elevation */
+  --hb-border: #263040;
+  --hb-border-subtle: #1b2330;
+  --hb-border-strong: #3b485e;
+  --hb-border-dark: #263040;
+  --hb-border-dark-control: #364357;
+  --hb-border-dark-strong: #53647f;
+  --backdrop: rgba(3, 6, 12, 0.74);
+  --hb-shadow-card: 0 1px 0 rgba(241, 245, 249, 0.04) inset, 0 8px 24px rgba(0, 0, 0, 0.42);
+  --hb-shadow-nav: 0 4px 18px rgba(0, 0, 0, 0.48);
+  --hb-shadow-panel: 0 22px 54px rgba(0, 0, 0, 0.65), 0 0 0 1px #263040;
+  --hb-focus-glow: 0 0 0 2px #0d1117, 0 0 0 4px #3b82f6;
+
+  /* Semantic UI Bridge (Dark) */
+  --background: #0d1117;
+  --app-bg: #090d12;
+  --foreground: #f1f5f9;
+  --surface: #151b24;
+  --card: #151b24;
+  --card-foreground: #f1f5f9;
+  --popover: #1b2330;
+  --popover-foreground: #f1f5f9;
+  --primary: #3b82f6;
+  --primary-foreground: #0d1117;
+  --secondary: #1e2736;
+  --secondary-foreground: #f1f5f9;
+  --muted: #121821;
+  --muted-foreground: #94a3b8;
+  --accent: #3b82f6;
+  --accent-foreground: #0d1117;
+  --highlight: #1e293b;
+  --highlight-foreground: #f1f5f9;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #0d1117;
+  --border: #263040;
+  --input: #3b485e;
+  --ring: #3b82f6;
+
+  /* Dark Interactive States */
+  --focus-ring: #3b82f6;
+  --selection-bg: rgba(59, 130, 246, 0.28);
+
+  /* Dark 5-Series Telemetry Palette */
+  --chart-1: #3b82f6;
+  --chart-2: #34d399;
+  --chart-3: #a78bfa;
+  --chart-4: #fbbf24;
+  --chart-5: #fb7185;
+  --chart-grid: rgba(241, 245, 249, 0.09);
+  --chart-axis: #94a3b8;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #121821;
+  --border-strong: #3b485e;
+  --disabled-opacity: 0.45;
+}
+
+/* Structural Primitives */
+.hb-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.hb-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.04;
+}
+
+.hb-stat-figure {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.hb-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.hb-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.125rem 0.5rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--hb-border-strong);
+  color: var(--foreground);
+}
+
+.hb-card {
+  background-color: var(--surface);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--hb-shadow-card);
+}
+
+.hb-band-charcoal {
+  background-color: var(--hb-charcoal);
+  color: var(--hb-ink-inverse);
+  border-top-left-radius: var(--hb-radius-band);
+  border-top-right-radius: var(--hb-radius-band);
+}
+
+.hb-band-blue {
+  background-color: var(--hb-blue);
+  color: var(--hb-blue-ink);
+  border-top-left-radius: var(--hb-radius-band);
+  border-top-right-radius: var(--hb-radius-band);
+}
+
+.hb-band-oat {
+  background-color: var(--app-bg);
+  color: var(--foreground);
+  border-top-left-radius: var(--hb-radius-band);
+  border-top-right-radius: var(--hb-radius-band);
+}
+
+.hb-terminal {
+  background-color: var(--hb-code-bg);
+  color: var(--hb-code-foreground);
+  border: 1px solid var(--hb-code-border);
+  border-radius: var(--radius);
+}
+
+.hb-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-height: 2.25rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border: 1px solid var(--primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy);
+}
+
+.hb-btn-primary:hover {
+  background-color: var(--hb-blue-hover);
+  border-color: var(--hb-blue-hover);
+}
+
+.hb-btn-primary:active {
+  transform: scale(0.985);
+}
+
+.hb-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-height: 2.25rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--surface);
+  color: var(--foreground);
+  border: 1px solid var(--input);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.hb-btn-outline:hover {
+  background-color: var(--hb-surface-hover);
+  border-color: var(--hb-border-strong);
+}
+
+.hb-btn-outline-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-height: 2.25rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--hb-charcoal-card);
+  color: var(--hb-ink-inverse);
+  border: 1px solid var(--hb-border-dark-strong);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.hb-btn-outline-dark:hover {
+  background-color: var(--hb-charcoal-row);
+}
+
+/* Progressive Scroll Reveal (No-JS Safe via html.js-ready) */
+html.js-ready .hb-reveal {
+  opacity: 0;
+  transform: translate3d(0, 12px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--hb-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .hb-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Harbor Motion Keyframes */
+@keyframes hbLayerBarStack {
+  from {
+    opacity: 0.35;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes hbContainerStatusPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.36;
+    transform: scale(0.84);
+  }
+}
+
+@keyframes hbBandContrastRise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hbCmdCopyConfirm {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.72;
+  }
+  55% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes hbPanelCrispOpen {
+  from {
+    opacity: 0;
+    transform: translate3d(10px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hbSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.hb-layer-bar {
+  transform-origin: left center;
+  animation: hbLayerBarStack 380ms var(--ease-decel) var(--hb-delay, 0ms) both;
+}
+
+.hb-status-pulse {
+  animation: hbContainerStatusPulse 1.9s var(--ease-out) infinite;
+}
+
+.hb-band-rise {
+  animation: hbBandContrastRise var(--duration-slow) var(--ease-out) var(--hb-delay, 0ms) both;
+}
+
+.hb-copy-confirm {
+  animation: hbCmdCopyConfirm 220ms var(--ease-crisp) both;
+}
+
+.hb-panel-open {
+  animation: hbPanelCrispOpen var(--duration-base) var(--ease-decel) both;
+}
+
+.hb-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius-sm);
+  animation: hbSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations Whenever Container Scrolls Offscreen */
+[data-offscreen="true"] .hb-status-pulse,
+[data-offscreen="true"] .hb-skeleton,
+.hb-status-pulse[data-offscreen="true"],
+.hb-skeleton[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .hb-reveal,
+  html.js-ready .hb-reveal.is-in,
+  .hb-reveal,
+  .hb-reveal.is-in,
+  .hb-btn-primary,
+  .hb-btn-outline,
+  .hb-btn-outline-dark,
+  .hb-layer-bar,
+  .hb-status-pulse,
+  .hb-band-rise,
+  .hb-copy-confirm,
+  .hb-panel-open,
+  .hb-skeleton {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .hb-reveal,
+  .hb-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+    --highlight: Highlight;
+  }
+}

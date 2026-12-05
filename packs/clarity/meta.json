@@ -1,0 +1,119 @@
+{
+  "id": "clarity",
+  "name": "Clarity — Answer Engine",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ai-search",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.75rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/clarity-hero.webp"
+  },
+  "tagline": "Editorial monochrome and teal-navy answer engine with centered floating prompt pill, grounded source citations, and paper-white reading surfaces.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#fcfcfa",
+    "surface": "#f3f3ee",
+    "ink": "#13343b",
+    "accent": "#20808d",
+    "highlight": "#0f172a"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Instrument Serif"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1400px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (12.92:1 AAA teal-navy ink on #fcfcfa paper, 4.63:1 AA white on #20808d teal, 7.07:1 AAA dark ink on #38b2c2 accent)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables prompt pill lifts, citation chip fades, answer stream reveals, source card glides, and ambient pulses",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K opens research CommandPalette, Enter submits FloatingPromptBar (Shift+Enter newline), arrow keys navigate citations, nested Esc dismisses topmost overlay"
+  },
+  "motionProfile": [
+    "prompt-pill-lift",
+    "citation-chip-fade",
+    "answer-stream-reveal",
+    "source-card-glide",
+    "focus-ring-settle"
+  ],
+  "recommendedFor": [
+    "AI research workspaces & grounded citation answer engines",
+    "Knowledge discovery portals, literature synthesis & editorial briefings",
+    "Enterprise semantic search consoles & verifiable RAG assistants",
+    "Quiet documentation hubs, source verification tables & research telemetry"
+  ],
+  "keywords": [
+    "clarity",
+    "answer-engine",
+    "ai-search",
+    "citations",
+    "research",
+    "knowledge",
+    "editorial",
+    "teal",
+    "teal-navy",
+    "paper",
+    "prompt-pill",
+    "instrument-serif",
+    "rag",
+    "grounding",
+    "discovery",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/AnswerEngineShell.tsx",
+    "templates/CitationThreadPanel.tsx",
+    "templates/FloatingPromptBar.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

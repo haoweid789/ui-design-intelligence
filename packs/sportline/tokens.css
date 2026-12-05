@@ -1,0 +1,309 @@
+/* Sportline — Athletic Retail — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Stark Monochrome Gallery & Soft Plinth Surface (Default Light) */
+  --sp2-bg: #ffffff;
+  --sp2-app-bg: #f5f5f5;
+  --sp2-surface: #f5f5f5;
+  --sp2-plinth: #f5f5f5;
+  --sp2-surface-raised: #ffffff;
+  --sp2-surface-hover: #ebebeb;
+  --sp2-surface-active: #e0e0e0;
+  --sp2-code-bg: #111111;
+  --sp2-code-foreground: #ffffff;
+  --sp2-code-muted: #a3a3a3;
+  --sp2-code-border: #2b2b2b;
+
+  --sp2-ink: #111111;
+  --sp2-ink-secondary: #39393b;
+  --sp2-muted: #59595e;
+  --sp2-faint: #76767c;
+
+  /* Pure Black Pill Primary & Sparse Drop-Alert Crimson */
+  --sp2-primary: #111111;
+  --sp2-primary-hover: #2d2d30;
+  --sp2-primary-ink: #ffffff;
+  --sp2-drop-red: #dc2626;
+  --sp2-drop-red-ink: #ffffff;
+  --sp2-emerald: #047857;
+  --sp2-amber: #b45309;
+  --sp2-cobalt: #1d4ed8;
+
+  /* Subtle Washes */
+  --sp2-red-wash: rgba(220, 38, 38, 0.1);
+  --sp2-red-border: rgba(220, 38, 38, 0.34);
+  --sp2-emerald-wash: rgba(4, 120, 87, 0.1);
+  --sp2-emerald-border: rgba(4, 120, 87, 0.34);
+  --sp2-amber-wash: rgba(180, 83, 9, 0.1);
+  --sp2-amber-border: rgba(180, 83, 9, 0.32);
+
+  /* Crisp Gallery Hairlines */
+  --sp2-border: #e5e5e5;
+  --sp2-border-strong: #c8c8cc;
+  --backdrop: rgba(17, 17, 17, 0.6);
+  --sp2-shadow-card: 0 1px 0 rgba(255, 255, 255, 0.96) inset, 0 2px 8px rgba(17, 17, 17, 0.04);
+  --sp2-shadow-elevated: 0 16px 36px rgba(17, 17, 17, 0.12);
+  --sp2-focus-ring: 0 0 0 2px #ffffff, 0 0 0 4px #111111;
+
+  /* Complete Semantic UI Bridge */
+  --background: #ffffff;
+  --app-bg: #f5f5f5;
+  --foreground: #111111;
+  --surface: #f5f5f5;
+  --card: #ffffff;
+  --card-foreground: #111111;
+  --popover: #ffffff;
+  --popover-foreground: #111111;
+  --primary: #111111;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #111111;
+  --muted: #f5f5f5;
+  --muted-foreground: #59595e;
+  --accent: #111111;
+  --accent-foreground: #ffffff;
+  --highlight: #dc2626;
+  --highlight-foreground: #ffffff;
+  --success: #047857;
+  --warning: #b45309;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #e5e5e5;
+  --border-strong: var(--sp2-border-strong);
+  --input: #c8c8cc;
+  --ring: #111111;
+
+  --chart-1: #111111;
+  --chart-2: #dc2626;
+  --chart-3: #047857;
+  --chart-4: #1d4ed8;
+  --chart-5: #b45309;
+
+  /* Tight 0.25rem (4px) Athletic Card Geometry + Full-Pill Black CTAs */
+  --radius: 0.25rem;
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-pill: 9999px;
+
+  --sp2-font-display: var(--font-barlow-condensed, "Barlow Condensed", ui-sans-serif, system-ui, sans-serif);
+  --sp2-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --sp2-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--sp2-font-display);
+  --font-sans: var(--sp2-font-sans);
+  --font-mono: var(--sp2-font-mono);
+
+  /* Kinetic Drop Motion Physics */
+  --duration-fast: 140ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-impact: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f5f5f5;
+  --focus-ring: #111111;
+  --disabled-opacity: 0.45;
+  --chart-grid: rgba(17, 17, 17, 0.08);
+  --chart-axis: #59595e;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --sp2-bg: #0a0a0a;
+  --sp2-app-bg: #111111;
+  --sp2-surface: #161616;
+  --sp2-plinth: #161616;
+  --sp2-surface-raised: #1e1e1e;
+  --sp2-surface-hover: #262626;
+  --sp2-surface-active: #2e2e2e;
+  --sp2-code-bg: #050505;
+  --sp2-code-foreground: #ffffff;
+  --sp2-code-muted: #a3a3a3;
+  --sp2-code-border: #2b2b2b;
+
+  --sp2-ink: #ffffff;
+  --sp2-ink-secondary: #d4d4d8;
+  --sp2-muted: #a1a1aa;
+  --sp2-faint: #71717a;
+
+  /* Inverted Pure White Pill Primary in Dark Mode (19.7:1 AAA with #0a0a0a) */
+  --sp2-primary: #ffffff;
+  --sp2-primary-hover: #e5e5e5;
+  --sp2-primary-ink: #0a0a0a;
+  --sp2-drop-red: #f87171;
+  --sp2-drop-red-ink: #0a0a0a;
+  --sp2-emerald: #34d399;
+  --sp2-amber: #fbbf24;
+  --sp2-cobalt: #60a5fa;
+
+  --sp2-red-wash: rgba(248, 113, 113, 0.16);
+  --sp2-red-border: rgba(248, 113, 113, 0.4);
+  --sp2-emerald-wash: rgba(52, 211, 153, 0.14);
+  --sp2-emerald-border: rgba(52, 211, 153, 0.36);
+  --sp2-amber-wash: rgba(251, 191, 36, 0.14);
+  --sp2-amber-border: rgba(251, 191, 36, 0.36);
+
+  --sp2-border: #262626;
+  --sp2-border-strong: #3f3f46;
+  --backdrop: rgba(0, 0, 0, 0.8);
+  --sp2-shadow-card: 0 1px 0 rgba(255, 255, 255, 0.08) inset, 0 8px 24px rgba(0, 0, 0, 0.4);
+  --sp2-shadow-elevated: 0 20px 44px rgba(0, 0, 0, 0.6);
+  --sp2-focus-ring: 0 0 0 2px #0a0a0a, 0 0 0 4px #ffffff;
+
+  --background: #0a0a0a;
+  --app-bg: #111111;
+  --foreground: #ffffff;
+  --surface: #161616;
+  --card: #161616;
+  --card-foreground: #ffffff;
+  --popover: #1e1e1e;
+  --popover-foreground: #ffffff;
+  --primary: #ffffff;
+  --primary-foreground: #0a0a0a;
+  --secondary: #262626;
+  --secondary-foreground: #ffffff;
+  --muted: #1e1e1e;
+  --muted-foreground: #a1a1aa;
+  --accent: #ffffff;
+  --accent-foreground: #0a0a0a;
+  --highlight: #f87171;
+  --highlight-foreground: #0a0a0a;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #f87171;
+  --destructive-foreground: #0a0a0a;
+  --border: #262626;
+  --border-strong: var(--sp2-border-strong);
+  --input: #3f3f46;
+  --ring: #ffffff;
+
+  --chart-1: #ffffff;
+  --chart-2: #f87171;
+  --chart-3: #34d399;
+  --chart-4: #60a5fa;
+  --chart-5: #fbbf24;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1e1e1e;
+  --focus-ring: #ffffff;
+  --disabled-opacity: 0.45;
+  --chart-grid: rgba(255, 255, 255, 0.10);
+  --chart-axis: #a1a1aa;
+}
+
+.sp2-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sp2-display {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+.sp2-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Registered 5-Profile Athletic Motion Keyframes */
+@keyframes sp2HeadlineImpactSlam {
+  from { opacity: 0; transform: translateY(14px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes sp2DropTileZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.03); }
+}
+
+@keyframes sp2SizeChipSnap {
+  0% { transform: scale(0.94); }
+  100% { transform: scale(1); }
+}
+
+@keyframes sp2PillBlackPress {
+  0% { transform: scale(0.97); }
+  100% { transform: scale(1); }
+}
+
+@keyframes sp2BagDrawerGlide {
+  from { opacity: 0; transform: translateX(16px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.sp2-headline-slam { animation: sp2HeadlineImpactSlam var(--duration-slow) var(--ease-impact) both; }
+.sp2-size-snap { animation: sp2SizeChipSnap var(--duration-fast) var(--ease-snappy) both; }
+.sp2-pill-press:active { animation: sp2PillBlackPress 120ms var(--ease-snappy) both; }
+.sp2-bag-glide { animation: sp2BagDrawerGlide var(--duration-base) var(--ease-out) both; }
+
+[data-offscreen="true"],
+[data-offscreen="true"] * {
+  animation-play-state: paused !important;
+}
+
+.sp2-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .sp2-reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity var(--duration-slow) var(--ease-impact) var(--sp2-delay, 0ms),
+    transform var(--duration-slow) var(--ease-impact) var(--sp2-delay, 0ms);
+}
+
+.js-ready .sp2-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (scripting: none) {
+  .sp2-reveal,
+  .js-ready .sp2-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .sp2-reveal,
+  .js-ready .sp2-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  button,
+  input,
+  article {
+    border: 1px solid CanvasText;
+  }
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

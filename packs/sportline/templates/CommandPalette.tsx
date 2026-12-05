@@ -1,0 +1,174 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import { ArrowRight, MagnifyingGlass, X } from "@phosphor-icons/react";
+
+export interface DropCommand {
+  id: string;
+  label: string;
+  group: string;
+  onSelect: () => void;
+}
+
+export interface CommandPaletteProps {
+  open: boolean;
+  onClose: () => void;
+  commands: readonly DropCommand[];
+  placeholder?: string;
+}
+
+/**
+ * Global Cmd/Ctrl+K drop catalog palette with arrow wrap navigation and nested Escape.
+ */
+export function CommandPalette({
+  open,
+  onClose,
+  commands,
+  placeholder = "Search drops, releases, sizing, or bag...",
+}: CommandPaletteProps) {
+  const [query, setQuery] = useState("");
+  const [activeIndex, setActiveIndex] = useState(0);
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (!q) return commands;
+    return commands.filter(
+      (cmd) =>
+        cmd.label.toLowerCase().includes(q) ||
+        cmd.group.toLowerCase().includes(q),
+    );
+  }, [commands, query]);
+
+  useEffect(() => {
+    if (!open) {
+      setQuery("");
+      setActiveIndex(0);
+      return;
+    }
+    const raf = window.requestAnimationFrame(() => inputRef.current?.focus());
+    return () => window.cancelAnimationFrame(raf);
+  }, [open]);
+
+  useEffect(() => {
+    if (activeIndex >= filtered.length) setActiveIndex(0);
+  }, [filtered.length, activeIndex]);
+
+  useEffect(() => {
+    if (!open) return;
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        e.stopPropagation();
+        if (query.length > 0) setQuery("");
+        else onClose();
+        return;
+      }
+      if (e.key === "ArrowDown" && filtered.length > 0) {
+        e.preventDefault();
+        setActiveIndex((prev) => (prev + 1) % filtered.length);
+      } else if (e.key === "ArrowUp" && filtered.length > 0) {
+        e.preventDefault();
+        setActiveIndex((prev) => (prev - 1 + filtered.length) % filtered.length);
+      } else if (e.key === "Enter" && filtered[activeIndex]) {
+        e.preventDefault();
+        filtered[activeIndex].onSelect();
+        onClose();
+      }
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [open, query, filtered, activeIndex, onClose]);
+
+  if (!open) return null;
+
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-start justify-center p-4 pt-20"
+      style={{ backgroundColor: "var(--backdrop)" }}
+      onMouseDown={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+    >
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label="Sportline drop command palette"
+        className="w-full max-w-lg overflow-hidden border"
+        style={{
+          backgroundColor: "var(--popover)",
+          color: "var(--popover-foreground)",
+          borderColor: "var(--border-strong)",
+          borderRadius: "var(--radius-md)",
+          boxShadow: "var(--sp2-shadow-elevated)",
+        }}
+      >
+        <div
+          className="flex items-center gap-2.5 border-b px-4 py-3"
+          style={{ borderColor: "var(--border)" }}
+        >
+          <MagnifyingGlass size={16} aria-hidden="true" style={{ color: "var(--muted-foreground)" }} />
+          <input
+            ref={inputRef}
+            type="text"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={placeholder}
+            aria-label="Search Sportline commands"
+            className="min-w-0 flex-1 bg-transparent text-sm outline-none"
+            style={{ color: "var(--foreground)" }}
+          />
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Close search palette"
+            className="inline-flex h-7 w-7 items-center justify-center border"
+            style={{
+              borderRadius: "var(--radius-xs)",
+              borderColor: "var(--border)",
+              color: "var(--muted-foreground)",
+            }}
+          >
+            <X size={14} aria-hidden="true" />
+          </button>
+        </div>
+
+        <ul className="max-h-72 overflow-y-auto p-2" role="listbox">
+          {filtered.length === 0 ? (
+            <li className="px-3 py-8 text-center text-xs" style={{ color: "var(--muted-foreground)" }}>
+              No results for &ldquo;{query}&rdquo;.
+            </li>
+          ) : (
+            filtered.map((cmd, idx) => {
+              const active = idx === activeIndex;
+              return (
+                <li key={cmd.id} role="option" aria-selected={active}>
+                  <button
+                    type="button"
+                    onMouseEnter={() => setActiveIndex(idx)}
+                    onClick={() => {
+                      cmd.onSelect();
+                      onClose();
+                    }}
+                    className="flex w-full items-center justify-between gap-3 px-3 py-2.5 text-left text-sm font-semibold"
+                    style={{
+                      borderRadius: "var(--radius)",
+                      backgroundColor: active ? "var(--primary)" : "transparent",
+                      color: active ? "var(--primary-foreground)" : "var(--foreground)",
+                    }}
+                  >
+                    <span className="truncate">{cmd.label}</span>
+                    <span className="flex items-center gap-2 text-xs opacity-75">
+                      <span>{cmd.group}</span>
+                      <ArrowRight size={13} aria-hidden="true" />
+                    </span>
+                  </button>
+                </li>
+              );
+            })
+          )}
+        </ul>
+      </div>
+    </div>
+  );
+}

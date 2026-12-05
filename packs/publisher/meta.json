@@ -1,0 +1,115 @@
+{
+  "id": "publisher",
+  "name": "Publisher — Independent Press",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "media-publishing",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.375rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/publisher-hero.webp"
+  },
+  "tagline": "Independent newsletter and publishing platform alternating crisp white, slate, and deep navy bands with bold Inter display type and small 6px black buttons.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f3f5f8",
+    "ink": "#15171a",
+    "accent": "#15171a",
+    "highlight": "#30cf43"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (18.0:1 AAA #15171a on #ffffff light, 5.14:1 AA #ffffff on #15803d growth badges, 9.0:1 AAA #15171a on #30cf43 dark-band highlights, 17.4:1 AAA #f4f6f8 on #111316 dark studio)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes live delivery pulses and disables editorial band rises, card lifts, metric fades, and drawer slides",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K studio palette with ArrowUp/ArrowDown/Enter and nested Escape, custom listbox dropdowns with capture-phase Escape, slide-over drawer focus return"
+  },
+  "motionProfile": [
+    "band-editorial-rise",
+    "btn-crisp-press",
+    "issue-card-lift",
+    "metric-fade-in",
+    "drawer-clean-slide"
+  ],
+  "recommendedFor": [
+    "Independent newsletters, member publications, and creator-owned media studios",
+    "Paid subscription calculators, audience tier pricing, and 0%-fee revenue dashboards",
+    "Issue composers with free vs paid paywall previews and email/web delivery telemetry",
+    "Subscriber directories, cohort open-rate analytics, and creator publication portals"
+  ],
+  "keywords": [
+    "publisher",
+    "independent-press",
+    "newsletter",
+    "publishing",
+    "subscriptions",
+    "memberships",
+    "editorial",
+    "creator-economy",
+    "media",
+    "inter",
+    "high-contrast",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/PublisherStudioShell.tsx",
+    "templates/NewsletterIssueEditor.tsx",
+    "templates/MemberRevenueCards.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

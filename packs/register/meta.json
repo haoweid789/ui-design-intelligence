@@ -1,0 +1,118 @@
+{
+  "id": "register",
+  "name": "Register — Point of Sale",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "commerce-pos",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.75rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/register-hero.webp"
+  },
+  "tagline": "Modern omni-commerce and POS platform pairing high-contrast editorial display serif with crisp geometric sans, cobalt pill CTAs, and live register totals.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f5f5f5",
+    "ink": "#121212",
+    "accent": "#005ad9",
+    "highlight": "#121212"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Cormorant Garamond"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (18.73:1 AAA #121212 on #ffffff light, 6.06:1 AA+ #ffffff on #005ad9 cobalt pill, 17.71:1 AAA #f5f5f7 on #0e0e10 dark, 5.17:1 AA #ffffff on #2563eb dark CTA)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes reader status pulses and disables keypad detent pops, receipt slide-ups, serif hero fades, pill lifts, and scroll reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K merchant command palette with ArrowUp/ArrowDown/Enter and nested Escape, keyboard-operable register keypad and tip presets, mobile drawer Escape focus restoration"
+  },
+  "motionProfile": [
+    "keypad-detent-pop",
+    "receipt-slide-up",
+    "serif-hero-fade",
+    "pill-cta-lift",
+    "drawer-crisp-open"
+  ],
+  "recommendedFor": [
+    "Merchant point-of-sale terminals, counter checkouts & tap-to-pay registers",
+    "Omni-commerce storefronts, countertop hardware catalogs & transparent rate grids",
+    "Daily sales ledgers, shift closeouts, tip reconciliation & digital receipt workflows",
+    "Multi-location retail back-offices, catalog SKU editors & merchant settings hubs"
+  ],
+  "keywords": [
+    "register",
+    "pos",
+    "point-of-sale",
+    "commerce",
+    "merchant",
+    "checkout",
+    "countertop",
+    "terminal",
+    "receipt",
+    "hardware",
+    "retail",
+    "hospitality",
+    "cobalt",
+    "editorial-serif",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/PosCommerceShell.tsx",
+    "templates/RegisterKeypadPanel.tsx",
+    "templates/HardwareBundleGrid.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

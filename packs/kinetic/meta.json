@@ -1,0 +1,118 @@
+{
+  "id": "kinetic",
+  "name": "Kinetic — Motion Web Studio",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "design-web",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Motion-first black and electric-blue visual website studio with interactive breakpoint stages, spring curve timelines, and organic art-directed showcases.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#08090c",
+    "surface": "#12151e",
+    "ink": "#f5f7fa",
+    "accent": "#0066ff",
+    "highlight": "#38bdf8"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1400px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce pauses blue-beam sweeps, spring resizes, and keyframe bounces while preserving live breakpoint and property previews",
+    "keyboardNav": "Cmd/Ctrl+K studio palette, Arrow keys step keyframes and dropdowns, Escape closes selects, drawers, and dialogs cleanly"
+  },
+  "motionProfile": [
+    "stage-spring-resize",
+    "keyframe-diamond-pop",
+    "blue-beam-sweep",
+    "inspector-accordion",
+    "canvas-pan-ease"
+  ],
+  "recommendedFor": [
+    "Visual website builders & interactive canvas studios",
+    "Motion design timeline & spring physics workbenches",
+    "Creative SaaS dark-mode showcases & agency toolkits",
+    "Responsive breakpoint editors & publishing consoles"
+  ],
+  "keywords": [
+    "kinetic",
+    "motion",
+    "web-studio",
+    "canvas",
+    "breakpoints",
+    "spring",
+    "keyframes",
+    "timeline",
+    "dark",
+    "electric-blue",
+    "cyan",
+    "visual-builder",
+    "publish",
+    "inspector",
+    "studio"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/WebStudioShell.tsx",
+    "templates/KeyframeTimelineBar.tsx",
+    "templates/ResponsiveStageFrame.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.75rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/kinetic-hero.webp"
+  }
+}

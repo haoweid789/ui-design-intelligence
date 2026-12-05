@@ -1,0 +1,117 @@
+{
+  "id": "gitforge",
+  "name": "Gitforge — Code Platform",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-git",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.375rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/gitforge-hero.webp"
+  },
+  "tagline": "Graph-paper code hosting and DevSecOps platform with crisp pull-request diff cards, pipeline check badges, and pure-black dark mode parity.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f6f8fa",
+    "ink": "#1f2328",
+    "accent": "#0969da",
+    "highlight": "#1a7f37"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (15.80:1 AAA #1f2328 on #ffffff; 5.19:1 AA #ffffff on #0969da; 5.08:1 AA #ffffff on #1a7f37; 16.02:1 AAA #e6edf3 on #0d1117; 5.05:1 AA #0d1117 on #2f81f7)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables diff row reveals, check badge pops, branch pill snaps, panel fades, and merge bar sweeps while keeping all content visible",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K repository CommandPalette with ArrowUp/ArrowDown/Enter and nested Escape, keyboard-navigable PR tabs and diff view toggles, 2px engineering-blue focus rings"
+  },
+  "motionProfile": [
+    "diff-row-reveal",
+    "check-badge-pop",
+    "branch-pill-snap",
+    "panel-hairline-fade",
+    "merge-bar-fill"
+  ],
+  "recommendedFor": [
+    "Git repository hosting, branch management & code review consoles",
+    "Pull-request diff viewers, inline review comments & merge queues",
+    "CI/CD pipeline monitors, runner matrices & DevSecOps security gates",
+    "Developer platform landing pages, CLI docs & engineering velocity telemetry"
+  ],
+  "keywords": [
+    "gitforge",
+    "git",
+    "code-hosting",
+    "pull-request",
+    "diff",
+    "ci-cd",
+    "devsecops",
+    "pipelines",
+    "repositories",
+    "graph-paper",
+    "devtools",
+    "light",
+    "dark-mode",
+    "mono"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/CodeHostShell.tsx",
+    "templates/PullRequestDiffCard.tsx",
+    "templates/PipelineChecksPanel.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

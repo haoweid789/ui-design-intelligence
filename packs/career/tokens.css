@@ -1,0 +1,526 @@
+/* Career — Tasks & Hiring — Design Tokens, Warm Paper Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Warm Paper & Charcoal Ink Palette */
+  --cr-bg: #faf8f5;
+  --cr-app-bg: #f5f2ec;
+  --cr-surface: #ffffff;
+  --cr-surface-subtle: #f3efe9;
+  --cr-surface-muted: #ebe5dc;
+  --cr-ink: #1c1917;
+  --cr-ink-secondary: #44403c;
+  --cr-muted: #66605a;
+
+  /* Tactile Terracotta Coral, Spring Emerald Match & High-Contrast Pill Tokens */
+  --cr-accent: #d93829;
+  --cr-accent-hover: #c02e20;
+  --cr-accent-lip: #f7b5a8;
+  --cr-accent-wash: #fff1ed;
+  --cr-accent-ink: #b91c1c;
+  --cr-accent-border: rgba(217, 56, 41, 0.28);
+
+  --cr-highlight: #059669;
+  --cr-highlight-hover: #047857;
+  --cr-highlight-ink: #047857;
+  --cr-highlight-wash: #ecfdf5;
+  --cr-highlight-soft: #d1fae5;
+  --cr-highlight-border: rgba(5, 150, 105, 0.30);
+
+  --cr-pill-ink: #1c1917;
+  --cr-pill-fg: #faf8f5;
+  --cr-marker: #fde68a;
+  --cr-marker-ink: #1c1917;
+  --cr-butter-wash: #fef9e7;
+  --cr-peach-band: #fdf3ee;
+  --cr-link: #1d5fa7;
+
+  /* Dark Contrast Band (Hiring Pipeline Ticker & Featured Quote Strip) */
+  --cr-band-dark: #1c1917;
+  --cr-band-dark-card: #26221f;
+  --cr-band-dark-ink: #faf8f5;
+  --cr-band-dark-muted: #d6d3cd;
+  --cr-band-dark-mint: #34d399;
+
+  /* Semantic Status & Priority Washes */
+  --cr-success: #047857;
+  --cr-success-wash: #ecfdf5;
+  --cr-success-border: rgba(4, 120, 87, 0.28);
+  --cr-warning: #9a4a06;
+  --cr-warning-wash: #fef3c7;
+  --cr-warning-border: rgba(154, 74, 6, 0.28);
+  --cr-destructive: #be123c;
+  --cr-destructive-wash: #fff1f2;
+  --cr-destructive-border: rgba(190, 18, 60, 0.28);
+  --cr-info: #1d5fa7;
+  --cr-info-wash: #eff6ff;
+  --cr-info-border: rgba(29, 95, 167, 0.26);
+
+  /* Warm Stone Hairlines & Multi-Layer Paper Elevation */
+  --cr-border: #e7e2da;
+  --cr-border-strong: #d6cfc4;
+  --cr-hairline: rgba(28, 25, 23, 0.09);
+  --cr-shadow-card: 0 1px 2px rgba(28, 25, 23, 0.04), 0 4px 14px -6px rgba(28, 25, 23, 0.08);
+  --cr-shadow-lift: 0 2px 4px rgba(28, 25, 23, 0.05), 0 10px 26px -8px rgba(28, 25, 23, 0.12);
+  --cr-shadow-pill: 0 2px 8px rgba(28, 25, 23, 0.06), 0 1px 2px rgba(28, 25, 23, 0.04);
+  --cr-shadow-dialog: 0 16px 40px -12px rgba(28, 25, 23, 0.18), 0 2px 8px rgba(28, 25, 23, 0.06);
+  --cr-focus-shadow: 0 0 0 3px rgba(217, 56, 41, 0.24);
+  --topbar-bg: rgba(250, 248, 245, 0.90);
+  --backdrop: rgba(28, 25, 23, 0.44);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --bg: #faf8f5;
+  --background: #faf8f5;
+  --app-bg: #f5f2ec;
+  --foreground: #1c1917;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #1c1917;
+  --popover: #ffffff;
+  --popover-foreground: #1c1917;
+  --primary: #d93829;
+  --primary-foreground: #ffffff;
+  --secondary: #f3efe9;
+  --secondary-foreground: #1c1917;
+  --ink: #1c1917;
+  --muted: #f3efe9;
+  --muted-foreground: #66605a;
+  --accent: #d93829;
+  --accent-foreground: #ffffff;
+  --highlight: #059669;
+  --highlight-foreground: #1c1917;
+  --success: #047857;
+  --success-foreground: #ffffff;
+  --warning: #9a4a06;
+  --warning-foreground: #ffffff;
+  --danger: #be123c;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #e7e2da;
+  --input: #d6cfc4;
+  --ring: #d93829;
+
+  /* Rounded Geometry Scale (0.5rem Default Card & Control Radius) */
+  --radius: 0.5rem;
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Typography Stack */
+  --cr-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --cr-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --cr-font-display: var(--cr-font-sans);
+  --font-sans: var(--cr-font-sans);
+  --font-mono: var(--cr-font-mono);
+  --font-display: var(--cr-font-display);
+
+  /* Motion Physics */
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 380ms;
+  --duration-ring: 520ms;
+  --ease-glide: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-paper: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-settle: cubic-bezier(0.3, 0.7, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out: var(--ease-glide);
+
+  /* Interactive States */
+  --focus-ring: #d93829;
+  --selection-bg: rgba(5, 150, 105, 0.22);
+  --disabled-opacity: 0.5;
+
+  /* Data Visualization (5-Series Productivity & Hiring Pipeline Palette) */
+  --chart-1: #059669;
+  --chart-2: #d93829;
+  --chart-3: #1c1917;
+  --chart-4: #d97706;
+  --chart-5: #1d5fa7;
+  --chart-grid: rgba(28, 25, 23, 0.08);
+  --chart-axis: #66605a;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f3efe9;
+  --border-strong: #d6cfc4;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Dark Warm Espresso-Charcoal Palette */
+  --cr-bg: #141210;
+  --cr-app-bg: #191613;
+  --cr-surface: #1f1c19;
+  --cr-surface-subtle: #292521;
+  --cr-surface-muted: #342f2a;
+  --cr-ink: #f5f3ef;
+  --cr-ink-secondary: #d6d3cd;
+  --cr-muted: #a8a29e;
+
+  /* Dark Coral Primary, Spring Mint Highlight & High-Contrast Pill Tokens */
+  --cr-accent: #f87171;
+  --cr-accent-hover: #fca5a5;
+  --cr-accent-lip: #7f1d1d;
+  --cr-accent-wash: rgba(248, 113, 113, 0.14);
+  --cr-accent-ink: #fca5a5;
+  --cr-accent-border: rgba(248, 113, 113, 0.32);
+
+  --cr-highlight: #34d399;
+  --cr-highlight-hover: #6ee7b7;
+  --cr-highlight-ink: #6ee7b7;
+  --cr-highlight-wash: rgba(52, 211, 153, 0.14);
+  --cr-highlight-soft: rgba(52, 211, 153, 0.22);
+  --cr-highlight-border: rgba(52, 211, 153, 0.34);
+
+  --cr-pill-ink: #f5f3ef;
+  --cr-pill-fg: #141210;
+  --cr-marker: #3b2f16;
+  --cr-marker-ink: #fde68a;
+  --cr-butter-wash: rgba(251, 191, 36, 0.12);
+  --cr-peach-band: #221b18;
+  --cr-link: #60a5fa;
+
+  /* Dark Band Surface (Elevated Warm Charcoal Island) */
+  --cr-band-dark: #0e0c0a;
+  --cr-band-dark-card: #1f1c19;
+  --cr-band-dark-ink: #f5f3ef;
+  --cr-band-dark-muted: #a8a29e;
+  --cr-band-dark-mint: #34d399;
+
+  /* Dark Status Washes */
+  --cr-success: #34d399;
+  --cr-success-wash: rgba(52, 211, 153, 0.14);
+  --cr-success-border: rgba(52, 211, 153, 0.34);
+  --cr-warning: #fbbf24;
+  --cr-warning-wash: rgba(251, 191, 36, 0.14);
+  --cr-warning-border: rgba(251, 191, 36, 0.34);
+  --cr-destructive: #fda4af;
+  --cr-destructive-wash: rgba(253, 164, 175, 0.14);
+  --cr-destructive-border: rgba(253, 164, 175, 0.34);
+  --cr-info: #60a5fa;
+  --cr-info-wash: rgba(96, 165, 250, 0.14);
+  --cr-info-border: rgba(96, 165, 250, 0.32);
+
+  /* Dark Structural Hairlines & Elevation */
+  --cr-border: #302b26;
+  --cr-border-strong: #443e37;
+  --cr-hairline: rgba(245, 243, 239, 0.12);
+  --cr-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28), 0 6px 18px -6px rgba(0, 0, 0, 0.42);
+  --cr-shadow-lift: 0 2px 6px rgba(0, 0, 0, 0.34), 0 14px 28px -8px rgba(0, 0, 0, 0.56);
+  --cr-shadow-pill: 0 2px 10px rgba(0, 0, 0, 0.40);
+  --cr-shadow-dialog: 0 20px 48px -12px rgba(0, 0, 0, 0.68);
+  --cr-focus-shadow: 0 0 0 3px rgba(248, 113, 113, 0.30);
+  --topbar-bg: rgba(20, 18, 16, 0.90);
+  --backdrop: rgba(8, 7, 6, 0.72);
+
+  /* Dark Semantic Bridge */
+  --bg: #141210;
+  --background: #141210;
+  --app-bg: #191613;
+  --foreground: #f5f3ef;
+  --surface: #1f1c19;
+  --card: #1f1c19;
+  --card-foreground: #f5f3ef;
+  --popover: #292521;
+  --popover-foreground: #f5f3ef;
+  --primary: #f87171;
+  --primary-foreground: #141210;
+  --secondary: #292521;
+  --secondary-foreground: #f5f3ef;
+  --ink: #f5f3ef;
+  --muted: #292521;
+  --muted-foreground: #a8a29e;
+  --accent: #f87171;
+  --accent-foreground: #141210;
+  --highlight: #34d399;
+  --highlight-foreground: #141210;
+  --success: #34d399;
+  --success-foreground: #141210;
+  --warning: #fbbf24;
+  --warning-foreground: #141210;
+  --danger: #fda4af;
+  --destructive: #fda4af;
+  --destructive-foreground: #141210;
+  --border: #302b26;
+  --input: #443e37;
+  --ring: #f87171;
+  --focus-ring: #f87171;
+  --selection-bg: rgba(52, 211, 153, 0.28);
+
+  /* Dark Data Visualization */
+  --chart-1: #34d399;
+  --chart-2: #f87171;
+  --chart-3: #e7e5e4;
+  --chart-4: #fbbf24;
+  --chart-5: #60a5fa;
+  --chart-grid: rgba(245, 243, 239, 0.10);
+  --chart-axis: #a8a29e;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #292521;
+  --border-strong: #443e37;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Surface & Typography Utilities */
+.cr-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.cr-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.cr-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--cr-shadow-card);
+  transition:
+    transform var(--duration-base) var(--ease-glide),
+    box-shadow var(--duration-base) var(--ease-paper),
+    border-color var(--duration-fast) var(--ease-settle);
+}
+
+.cr-card:hover {
+  transform: translate3d(0, -2px, 0);
+  box-shadow: var(--cr-shadow-lift);
+  border-color: var(--cr-border-strong);
+}
+
+.cr-btn-tactile {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius);
+  box-shadow: 0 3px 0 0 var(--cr-accent-lip);
+  transition:
+    transform var(--duration-fast) var(--ease-glide),
+    box-shadow var(--duration-fast) var(--ease-glide),
+    background-color var(--duration-fast) var(--ease-settle);
+}
+
+.cr-btn-tactile:hover {
+  background-color: var(--cr-accent-hover);
+}
+
+.cr-btn-tactile:active {
+  transform: translate3d(0, 2px, 0);
+  box-shadow: 0 1px 0 0 var(--cr-accent-lip);
+}
+
+.cr-btn-pill {
+  background-color: var(--cr-pill-ink);
+  color: var(--cr-pill-fg);
+  border-radius: var(--radius-pill);
+  transition:
+    opacity var(--duration-fast) var(--ease-settle),
+    transform var(--duration-fast) var(--ease-glide);
+}
+
+.cr-btn-pill:hover {
+  opacity: 0.90;
+}
+
+.cr-btn-pill:active {
+  transform: scale(0.98);
+}
+
+.cr-mark {
+  background-color: var(--cr-marker);
+  color: var(--cr-marker-ink);
+  border-radius: 2px;
+  padding: 0 0.25rem;
+  font-weight: 600;
+}
+
+/* Compositor-Only Scroll Reveal (No-JS Safe) */
+html.js-ready .cr-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-glide),
+    transform var(--duration-slow) var(--ease-glide);
+  transition-delay: var(--cr-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .cr-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Compositor-Only Keyframes (5 Registered Profiles + Skeleton Shimmer) */
+@keyframes crCheckboxPop {
+  0% {
+    transform: scale(0.80);
+  }
+  58% {
+    transform: scale(1.18);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes crCardPaperLift {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes crFilterPillGlide {
+  from {
+    opacity: 0.72;
+    transform: translate3d(-4px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes crProgressRingEase {
+  from {
+    opacity: 0.65;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes crToastSlideUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes crShimmerSweep {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+  }
+  100% {
+    transform: translate3d(100%, 0, 0);
+  }
+}
+
+.cr-checkbox-pop {
+  animation: crCheckboxPop 220ms var(--ease-spring);
+}
+
+.cr-card-lift {
+  animation: crCardPaperLift var(--duration-slow) var(--ease-glide) both;
+}
+
+.cr-filter-pill {
+  animation: crFilterPillGlide var(--duration-fast) var(--ease-settle);
+}
+
+.cr-ring-ease {
+  animation: crProgressRingEase var(--duration-ring) var(--ease-glide) both;
+}
+
+.cr-ring-stroke {
+  transition: stroke-dashoffset var(--duration-ring) var(--ease-glide);
+}
+
+.cr-toast-up {
+  animation: crToastSlideUp var(--duration-base) var(--ease-glide) both;
+}
+
+.cr-skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--cr-surface-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.cr-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--cr-highlight-wash);
+  opacity: 0.65;
+  animation: crShimmerSweep 1.5s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations Whenever Container Leaves Viewport */
+[data-offscreen="true"] *,
+[data-offscreen="true"] *::before,
+[data-offscreen="true"] *::after {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .cr-reveal,
+  html.js-ready .cr-reveal.is-in,
+  .cr-reveal,
+  .cr-reveal.is-in,
+  .cr-card,
+  .cr-btn-tactile,
+  .cr-btn-pill,
+  .cr-checkbox-pop,
+  .cr-card-lift,
+  .cr-filter-pill,
+  .cr-ring-ease,
+  .cr-ring-stroke,
+  .cr-toast-up,
+  .cr-skeleton::after {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .cr-reveal,
+  .cr-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+    --highlight: Highlight;
+  }
+}

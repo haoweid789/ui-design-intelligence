@@ -1,0 +1,439 @@
+/* uikit-beacon v2.2.0 — Design System Tokens (Beacon — Glass Launcher)
+ * Obsidian canvas (#07080a), crimson optical beams (#ff6363), frosted specular glass panels,
+ * full Dark & Light dual-mode semantic parity, and compositor-only motion keyframes.
+ */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Brand & Obsidian Glass Tokens */
+  --bc-bg: #07080a;
+  --bc-app-bg: #0b0c10;
+  --bc-surface: #111215;
+  --bc-surface-glass: rgba(20, 21, 26, 0.78);
+  --bc-surface-hover: rgba(255, 255, 255, 0.08);
+  --bc-surface-active: rgba(255, 255, 255, 0.12);
+  --bc-panel-inset: rgba(0, 0, 0, 0.28);
+  --bc-footer-bg: rgba(0, 0, 0, 0.42);
+  --bc-ink: #ffffff;
+  --bc-ink-muted: #a1a1aa;
+  --bc-ink-faint: #71717a;
+  --bc-border: rgba(255, 255, 255, 0.1);
+  --bc-border-top: rgba(255, 255, 255, 0.18);
+
+  /* Signature Accents */
+  --bc-crimson: #ff6363;
+  --bc-blue: #58a6ff;
+  --bc-mint: #59d499;
+  --bc-amber: #f59e0b;
+  --bc-violet: #a78bfa;
+
+  /* Physical Keycap & Glass Elevation */
+  --bc-kbd-bg: rgba(255, 255, 255, 0.08);
+  --bc-kbd-border: rgba(255, 255, 255, 0.14);
+  --bc-kbd-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.45);
+  --bc-kbd-ink: #e4e4e7;
+  --bc-glass-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 24px 64px rgba(0, 0, 0, 0.65);
+
+  /* Optical Beams & Specular Depth */
+  --bc-beam-conic: conic-gradient(from -80deg at 0px 15px, transparent 0%, #eca5a7 20%, transparent 25%);
+  --bc-radial-top: radial-gradient(85.77% 49.97% at 51% 5.12%, rgba(255, 150, 150, 0.11) 0%, rgba(222, 226, 255, 0.08) 45.83%, rgba(241, 242, 255, 0.02) 100%);
+  --bc-specular: inset 0 1px 1px rgba(255, 255, 255, 0.15);
+  --bc-crimson-aura: 0 0 20px rgba(245, 48, 107, 0.14);
+
+  /* Motion Curves & Durations */
+  --bc-ease: cubic-bezier(0.2, 0.9, 0.3, 1);
+  --bc-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --bc-ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --bc-dur-snap: 150ms;
+  --bc-dur-pop: 200ms;
+  --bc-dur-reveal: 440ms;
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #07080a;
+  --app-bg: #0b0c10;
+  --foreground: #ffffff;
+  --surface: #111215;
+  --card: #111215;
+  --card-foreground: #ffffff;
+  --popover: #111215;
+  --popover-foreground: #ffffff;
+  --primary: #ff6363;
+  --primary-foreground: #07080a;
+  --secondary: #181a1f;
+  --secondary-foreground: #ffffff;
+  --muted: rgba(255, 255, 255, 0.08);
+  --muted-foreground: #a1a1aa;
+  --accent: #ff6363;
+  --accent-foreground: #07080a;
+  --destructive: #ff6363;
+  --destructive-foreground: #07080a;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.18);
+  --ring: #ff6363;
+  --radius: 0.75rem;
+
+  /* Typography */
+  --font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+  --font-display: var(--font-sans);
+
+  /* Global Motion Bridge */
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 540ms;
+  --ease-out: cubic-bezier(0.2, 0.9, 0.3, 1);
+
+  /* Interactive States */
+  --focus-ring: #ff6363;
+  --selection-bg: rgba(255, 99, 99, 0.28);
+  --disabled-opacity: 0.5;
+
+  /* Data Visualization Palette */
+  --chart-1: #ff6363;
+  --chart-2: #58a6ff;
+  --chart-3: #59d499;
+  --chart-4: #f59e0b;
+  --chart-5: #a78bfa;
+  --chart-grid: rgba(255, 255, 255, 0.08);
+  --chart-axis: #a1a1aa;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --success: #59d499;
+  --warning: #f59e0b;
+
+  /* Backward-compatibility aliases */
+  --rc-bg: var(--bc-bg);
+  --rc-app-bg: var(--bc-app-bg);
+  --rc-surface: var(--bc-surface);
+  --rc-surface-glass: var(--bc-surface-glass);
+  --rc-surface-hover: var(--bc-surface-hover);
+  --rc-surface-active: var(--bc-surface-active);
+  --rc-panel-inset: var(--bc-panel-inset);
+  --rc-footer-bg: var(--bc-footer-bg);
+  --rc-ink: var(--bc-ink);
+  --rc-ink-muted: var(--bc-ink-muted);
+  --rc-ink-faint: var(--bc-ink-faint);
+  --rc-border: var(--bc-border);
+  --rc-border-top: var(--bc-border-top);
+  --rc-crimson: var(--bc-crimson);
+  --rc-blue: var(--bc-blue);
+  --rc-mint: var(--bc-mint);
+  --rc-amber: var(--bc-amber);
+  --rc-violet: var(--bc-violet);
+  --rc-kbd-bg: var(--bc-kbd-bg);
+  --rc-kbd-border: var(--bc-kbd-border);
+  --rc-kbd-shadow: var(--bc-kbd-shadow);
+  --rc-kbd-ink: var(--bc-kbd-ink);
+  --rc-glass-shadow: var(--bc-glass-shadow);
+  --rc-beam-conic: var(--bc-beam-conic);
+  --rc-radial-top: var(--bc-radial-top);
+  --rc-specular: var(--bc-specular);
+  --rc-crimson-aura: var(--bc-crimson-aura);
+  --rc-ease: var(--bc-ease);
+  --rc-ease-spring: var(--bc-ease-spring);
+  --rc-ease-expo: var(--bc-ease-expo);
+  --rc-dur-snap: var(--bc-dur-snap);
+  --rc-dur-pop: var(--bc-dur-pop);
+  --rc-dur-reveal: var(--bc-dur-reveal);
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Brand & Frosted Alabaster Glass Tokens */
+  --bc-bg: #f8f8fa;
+  --bc-app-bg: #f1f2f5;
+  --bc-surface: #ffffff;
+  --bc-surface-glass: rgba(255, 255, 255, 0.88);
+  --bc-surface-hover: rgba(17, 18, 21, 0.05);
+  --bc-surface-active: rgba(17, 18, 21, 0.09);
+  --bc-panel-inset: rgba(17, 18, 21, 0.03);
+  --bc-footer-bg: rgba(17, 18, 21, 0.045);
+  --bc-ink: #111215;
+  --bc-ink-muted: #52525b;
+  --bc-ink-faint: #71717a;
+  --bc-border: rgba(17, 18, 21, 0.12);
+  --bc-border-top: rgba(255, 255, 255, 0.92);
+
+  /* Light-Calibrated Accents */
+  --bc-crimson: #e11d48;
+  --bc-blue: #0284c7;
+  --bc-mint: #059669;
+  --bc-amber: #d97706;
+  --bc-violet: #7c3aed;
+
+  /* Light Keycap & Glass Elevation */
+  --bc-kbd-bg: rgba(17, 18, 21, 0.05);
+  --bc-kbd-border: rgba(17, 18, 21, 0.16);
+  --bc-kbd-shadow: inset 0 -1px 0 rgba(17, 18, 21, 0.14);
+  --bc-kbd-ink: #18181b;
+  --bc-glass-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 20px 48px rgba(17, 18, 21, 0.1);
+  --bc-specular: inset 0 1px 1px rgba(255, 255, 255, 0.9);
+  --bc-crimson-aura: 0 0 24px rgba(225, 29, 72, 0.12);
+
+  /* Semantic Token Bridge */
+  --background: #f8f8fa;
+  --app-bg: #f1f2f5;
+  --foreground: #111215;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #111215;
+  --popover: #ffffff;
+  --popover-foreground: #111215;
+  --primary: #e11d48;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #111215;
+  --muted: #f1f2f5;
+  --muted-foreground: #52525b;
+  --accent: #e11d48;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: rgba(17, 18, 21, 0.12);
+  --input: rgba(17, 18, 21, 0.18);
+  --ring: #e11d48;
+  --focus-ring: #e11d48;
+  --selection-bg: rgba(225, 29, 72, 0.18);
+
+  /* Light Data Visualization Palette */
+  --chart-1: #e11d48;
+  --chart-2: #0284c7;
+  --chart-3: #059669;
+  --chart-4: #d97706;
+  --chart-5: #7c3aed;
+  --chart-grid: rgba(17, 18, 21, 0.08);
+  --chart-axis: #52525b;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f1f2f5;
+  --border-strong: rgba(17, 18, 21, 0.18);
+  --success: #059669;
+  --warning: #d97706;
+  --disabled-opacity: 0.45;
+
+  /* Backward-compatibility aliases */
+  --rc-bg: var(--bc-bg);
+  --rc-app-bg: var(--bc-app-bg);
+  --rc-surface: var(--bc-surface);
+  --rc-surface-glass: var(--bc-surface-glass);
+  --rc-surface-hover: var(--bc-surface-hover);
+  --rc-surface-active: var(--bc-surface-active);
+  --rc-panel-inset: var(--bc-panel-inset);
+  --rc-footer-bg: var(--bc-footer-bg);
+  --rc-ink: var(--bc-ink);
+  --rc-ink-muted: var(--bc-ink-muted);
+  --rc-ink-faint: var(--bc-ink-faint);
+  --rc-border: var(--bc-border);
+  --rc-border-top: var(--bc-border-top);
+  --rc-crimson: var(--bc-crimson);
+  --rc-blue: var(--bc-blue);
+  --rc-mint: var(--bc-mint);
+  --rc-amber: var(--bc-amber);
+  --rc-violet: var(--bc-violet);
+  --rc-kbd-bg: var(--bc-kbd-bg);
+  --rc-kbd-border: var(--bc-kbd-border);
+  --rc-kbd-shadow: var(--bc-kbd-shadow);
+  --rc-kbd-ink: var(--bc-kbd-ink);
+  --rc-glass-shadow: var(--bc-glass-shadow);
+  --rc-specular: var(--bc-specular);
+  --rc-crimson-aura: var(--bc-crimson-aura);
+}
+
+/* Base Root & Monospace Helpers */
+.bc-root,
+.rc-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.bc-mono,
+.rc-mono {
+  font-family: var(--font-mono);
+}
+
+/* Frosted Specular Glass Panel */
+.bc-glass,
+.rc-glass {
+  background: var(--bc-surface-glass);
+  backdrop-filter: blur(22px) saturate(135%);
+  -webkit-backdrop-filter: blur(22px) saturate(135%);
+  border: 1px solid var(--border);
+  box-shadow: var(--bc-glass-shadow);
+}
+
+/* Physical Hotkey Keycap */
+.bc-kbd,
+.rc-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--bc-kbd-bg);
+  border: 1px solid var(--bc-kbd-border);
+  box-shadow: var(--bc-kbd-shadow);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--bc-kbd-ink);
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+
+.bc-kbd:active,
+.rc-kbd:active {
+  transform: translateY(1px) scale(0.96);
+}
+
+/* Compositor-Only Motion Keyframes */
+@keyframes bcLauncherPop {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes bcBeamPulse {
+  0%, 100% {
+    opacity: 0.72;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate3d(0, -4px, 0) scale(1.015);
+  }
+}
+
+@keyframes bcKeycapSnap {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  45% {
+    transform: translate3d(0, 1px, 0) scale(0.95);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes bcSkeletonPulse {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.bc-launcher-pop {
+  animation: bcLauncherPop var(--bc-dur-pop) var(--bc-ease) both;
+}
+
+.bc-beam-pulse {
+  animation: bcBeamPulse 6.4s ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
+.bc-keycap-snap {
+  animation: bcKeycapSnap var(--bc-dur-snap) var(--bc-ease-spring);
+}
+
+.bc-skeleton {
+  background-color: var(--muted);
+  animation: bcSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations When Offscreen */
+[data-offscreen="true"] .bc-beam-pulse,
+.bc-beam-pulse[data-offscreen="true"],
+[data-offscreen="true"] .bc-skeleton,
+.bc-skeleton[data-offscreen="true"] {
+  animation-play-state: paused;
+}
+
+/* Launcher Pop-In & Scroll Reveal (Progressive JS-Ready Safe) */
+html.js-ready .bc-reveal,
+html.js-ready .rc-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0) scale(0.99);
+  transition:
+    opacity var(--bc-dur-reveal) var(--bc-ease),
+    transform var(--bc-dur-reveal) var(--bc-ease);
+  transition-delay: var(--bc-delay, var(--rc-delay, 0ms));
+  will-change: opacity, transform;
+}
+
+html.js-ready .bc-reveal.is-in,
+html.js-ready .rc-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bc-launcher-pop,
+  .bc-beam-pulse,
+  .bc-keycap-snap,
+  .bc-skeleton {
+    animation: none !important;
+  }
+
+  .bc-reveal,
+  .rc-reveal,
+  html.js-ready .bc-reveal,
+  html.js-ready .rc-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .bc-kbd,
+  .rc-kbd {
+    transition: none !important;
+  }
+}
+
+@media (scripting: none) {
+  .bc-reveal,
+  .rc-reveal,
+  html.js-ready .bc-reveal,
+  html.js-ready .rc-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="dark"],
+  .dark,
+  [data-theme="light"],
+  .light {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

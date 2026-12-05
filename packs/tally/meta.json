@@ -1,0 +1,117 @@
+{
+  "id": "tally",
+  "name": "Tally — Corporate Spend",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "fintech-spend",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.375rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/tally-hero.webp"
+  },
+  "tagline": "Quiet monochrome corporate spend and treasury system on white and warm stone surfaces with acid-lime primary actions and charcoal secondary pills.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f4f2f0",
+    "ink": "#0c0a08",
+    "accent": "#d9f018",
+    "highlight": "#1a1919"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1312px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display; 15.46:1 AAA #0c0a08 ink on #d9f018 acid-lime, 16.02:1 AAA on dark #e4f222)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables ledger snaps, policy bar fills, card tilt/sheen, approval pops, and reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K command palette with ArrowUp/Down/Enter, nested Esc closes topmost overlay, high-contrast focus-visible rings"
+  },
+  "motionProfile": [
+    "ledger-row-snap",
+    "policy-bar-fill",
+    "card-metallic-tilt",
+    "sheet-crisp-reveal",
+    "approval-check-pop"
+  ],
+  "recommendedFor": [
+    "Corporate spend management, expense approval queues & receipt reconciliation",
+    "Virtual corporate card issuance, merchant category locks & monthly spend limits",
+    "Business treasury yield dashboards, cash sweep rules & multi-entity cashflow",
+    "Procurement portals, vendor contract renewals & finance controller workspaces"
+  ],
+  "keywords": [
+    "tally",
+    "corporate-spend",
+    "treasury",
+    "fintech",
+    "cards",
+    "expenses",
+    "approvals",
+    "procurement",
+    "accounting",
+    "acid-lime",
+    "stone",
+    "monochrome",
+    "dashboard",
+    "tabular"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/TreasuryAppShell.tsx",
+    "templates/SpendPolicyLedger.tsx",
+    "templates/VirtualCardWidget.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

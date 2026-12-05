@@ -1,0 +1,554 @@
+/* Meridian — Enterprise Ops Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+/* Dark-First Industrial Carbon Default + Explicit Dark Selector Parity */
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Meridian Industrial Carbon Palette */
+  --mr-bg: #0b0d10;
+  --mr-app-bg: #080a0d;
+  --mr-surface: #13171d;
+  --mr-surface-2: #1a2029;
+  --mr-surface-3: #222a36;
+  --mr-ink: #eef2f6;
+  --mr-ink-secondary: #c2cbd6;
+  --mr-muted: #8b95a5;
+  --mr-faint: #636e7f;
+
+  /* Signal Amber, Ice Telemetry Blue & Operational Status Accents */
+  --mr-amber: #f5b700;
+  --mr-amber-hover: #ffca28;
+  --mr-amber-ink: #0b0d10;
+  --mr-amber-wash: rgba(245, 183, 0, 0.14);
+  --mr-amber-border: rgba(245, 183, 0, 0.36);
+
+  --mr-ice: #4da6ff;
+  --mr-ice-hover: #74b9ff;
+  --mr-ice-ink: #0b0d10;
+  --mr-ice-wash: rgba(77, 166, 255, 0.14);
+  --mr-ice-border: rgba(77, 166, 255, 0.34);
+
+  --mr-crimson: #ef4444;
+  --mr-crimson-ink: #0b0d10;
+  --mr-crimson-wash: rgba(239, 68, 68, 0.14);
+  --mr-crimson-border: rgba(239, 68, 68, 0.38);
+
+  --mr-emerald: #22c55e;
+  --mr-emerald-ink: #0b0d10;
+  --mr-emerald-wash: rgba(34, 197, 94, 0.14);
+  --mr-emerald-border: rgba(34, 197, 94, 0.34);
+
+  /* Structural Hairlines, Telemetry Grid & Elevation */
+  --mr-border: rgba(238, 242, 246, 0.12);
+  --mr-border-strong: rgba(238, 242, 246, 0.22);
+  --mr-grid-line: rgba(238, 242, 246, 0.06);
+  --mr-topbar-bg: rgba(11, 13, 16, 0.88);
+  --mr-backdrop: rgba(4, 6, 9, 0.78);
+  --mr-shadow-panel: 0 1px 0 rgba(238, 242, 246, 0.05) inset, 0 8px 24px rgba(0, 0, 0, 0.45);
+  --mr-shadow-drawer: 0 16px 48px rgba(0, 0, 0, 0.68);
+  --mr-scan-gradient: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(77, 166, 255, 0.28) 50%,
+    transparent 100%
+  );
+
+  /* Typography Families */
+  --mr-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --mr-font-mono: var(--font-ibm-plex-mono, "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace);
+  --mr-font-display: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+
+  /* Semantic Token Bridge (shadcn/ui & Tailwind v4) */
+  --background: #0b0d10;
+  --app-bg: #080a0d;
+  --foreground: #eef2f6;
+  --surface: #13171d;
+  --surface-elevated: #1a2029;
+  --card: #13171d;
+  --card-foreground: #eef2f6;
+  --popover: #1a2029;
+  --popover-foreground: #eef2f6;
+  --primary: #f5b700;
+  --primary-foreground: #0b0d10;
+  --secondary: #1a2029;
+  --secondary-foreground: #eef2f6;
+  --muted: #1a2029;
+  --muted-foreground: #8b95a5;
+  --accent: #f5b700;
+  --accent-foreground: #0b0d10;
+  --highlight: #4da6ff;
+  --highlight-foreground: #0b0d10;
+  --destructive: #ef4444;
+  --destructive-foreground: #0b0d10;
+  --success: #22c55e;
+  --success-foreground: #0b0d10;
+  --warning: #f5b700;
+  --warning-foreground: #0b0d10;
+  --border: rgba(238, 242, 246, 0.12);
+  --input: rgba(238, 242, 246, 0.18);
+  --ring: #f5b700;
+
+  /* Precision Sharp Geometry (2px base, 4px hard cap) */
+  --radius: 0.125rem;
+  --radius-btn: 0.125rem;
+  --radius-pill: 0.125rem;
+  --radius-overlay: 0.25rem;
+
+  /* Interactive & Overlay Semantics */
+  --focus-ring: #4da6ff;
+  --backdrop: rgba(4, 6, 9, 0.78);
+  --accent-wash: rgba(245, 183, 0, 0.14);
+  --selection-bg: rgba(77, 166, 255, 0.26);
+  --disabled-opacity: 0.45;
+
+  /* Semantic Font Bridge */
+  --font-sans: var(--mr-font-sans);
+  --font-mono: var(--mr-font-mono);
+  --font-display: var(--mr-font-display);
+
+  /* Colorblind-Safe 5-Series Operational Telemetry Palette */
+  --chart-1: #f5b700;
+  --chart-2: #4da6ff;
+  --chart-3: #22c55e;
+  --chart-4: #a78bfa;
+  --chart-5: #ef4444;
+  --chart-grid: rgba(238, 242, 246, 0.10);
+  --chart-axis: #8b95a5;
+
+  /* Motion Durations & Empirically Calibrated Curves */
+  --duration-fast: 120ms;
+  --duration-base: 220ms;
+  --duration-slow: 420ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-telemetry: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1a2029;
+  --border-strong: rgba(238, 242, 246, 0.22);
+}
+
+/* Light Mode Parity — Daylight Compliance & Field Operations Console */
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  --mr-bg: #f4f6f8;
+  --mr-app-bg: #ebeef2;
+  --mr-surface: #ffffff;
+  --mr-surface-2: #eef1f5;
+  --mr-surface-3: #e2e7ee;
+  --mr-ink: #0f1419;
+  --mr-ink-secondary: #2d3748;
+  --mr-muted: #4b5563;
+  --mr-faint: #64748b;
+
+  --mr-amber: #b45309;
+  --mr-amber-hover: #92400e;
+  --mr-amber-ink: #ffffff;
+  --mr-amber-wash: rgba(180, 83, 9, 0.10);
+  --mr-amber-border: rgba(180, 83, 9, 0.32);
+
+  --mr-ice: #0369a1;
+  --mr-ice-hover: #075985;
+  --mr-ice-ink: #ffffff;
+  --mr-ice-wash: rgba(3, 105, 161, 0.10);
+  --mr-ice-border: rgba(3, 105, 161, 0.30);
+
+  --mr-crimson: #b91c1c;
+  --mr-crimson-ink: #ffffff;
+  --mr-crimson-wash: rgba(185, 28, 28, 0.09);
+  --mr-crimson-border: rgba(185, 28, 28, 0.30);
+
+  --mr-emerald: #15803d;
+  --mr-emerald-ink: #ffffff;
+  --mr-emerald-wash: rgba(21, 128, 61, 0.10);
+  --mr-emerald-border: rgba(21, 128, 61, 0.28);
+
+  --mr-border: rgba(15, 20, 25, 0.14);
+  --mr-border-strong: rgba(15, 20, 25, 0.26);
+  --mr-grid-line: rgba(15, 20, 25, 0.06);
+  --mr-topbar-bg: rgba(244, 246, 248, 0.90);
+  --mr-backdrop: rgba(15, 20, 25, 0.52);
+  --mr-shadow-panel: 0 1px 2px rgba(15, 20, 25, 0.06), 0 4px 12px rgba(15, 20, 25, 0.04);
+  --mr-shadow-drawer: 0 16px 40px rgba(15, 20, 25, 0.16);
+  --mr-scan-gradient: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(3, 105, 161, 0.22) 50%,
+    transparent 100%
+  );
+
+  --background: #f4f6f8;
+  --app-bg: #ebeef2;
+  --foreground: #0f1419;
+  --surface: #ffffff;
+  --surface-elevated: #eef1f5;
+  --card: #ffffff;
+  --card-foreground: #0f1419;
+  --popover: #ffffff;
+  --popover-foreground: #0f1419;
+  --primary: #b45309;
+  --primary-foreground: #ffffff;
+  --secondary: #eef1f5;
+  --secondary-foreground: #0f1419;
+  --muted: #eef1f5;
+  --muted-foreground: #4b5563;
+  --accent: #b45309;
+  --accent-foreground: #ffffff;
+  --highlight: #0369a1;
+  --highlight-foreground: #ffffff;
+  --destructive: #b91c1c;
+  --destructive-foreground: #ffffff;
+  --success: #15803d;
+  --success-foreground: #ffffff;
+  --warning: #b45309;
+  --warning-foreground: #ffffff;
+  --border: rgba(15, 20, 25, 0.14);
+  --input: rgba(15, 20, 25, 0.22);
+  --ring: #b45309;
+
+  --focus-ring: #0369a1;
+  --backdrop: rgba(15, 20, 25, 0.52);
+  --accent-wash: rgba(180, 83, 9, 0.10);
+  --selection-bg: rgba(3, 105, 161, 0.18);
+
+  --chart-1: #b45309;
+  --chart-2: #0369a1;
+  --chart-3: #15803d;
+  --chart-4: #6d28d9;
+  --chart-5: #b91c1c;
+  --chart-grid: rgba(15, 20, 25, 0.10);
+  --chart-axis: #4b5563;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eef1f5;
+  --border-strong: rgba(15, 20, 25, 0.26);
+  --disabled-opacity: 0.45;
+}
+
+/* Structural Primitives & Tactical Surfaces */
+.mr-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.mr-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+
+.mr-telemetry-grid {
+  background-image:
+    linear-gradient(to right, var(--mr-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--mr-grid-line) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.mr-panel {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--mr-shadow-panel);
+  transition:
+    border-color var(--duration-fast) var(--ease-snap),
+    background-color var(--duration-fast) var(--ease-snap);
+}
+
+.mr-panel:hover {
+  border-color: var(--mr-border-strong);
+}
+
+.mr-corner-ticks {
+  background-image:
+    linear-gradient(var(--primary), var(--primary)),
+    linear-gradient(var(--primary), var(--primary)),
+    linear-gradient(var(--primary), var(--primary)),
+    linear-gradient(var(--primary), var(--primary)),
+    linear-gradient(var(--primary), var(--primary)),
+    linear-gradient(var(--primary), var(--primary)),
+    linear-gradient(var(--primary), var(--primary)),
+    linear-gradient(var(--primary), var(--primary));
+  background-position:
+    0 0, 0 0,
+    100% 0, 100% 0,
+    0 100%, 0 100%,
+    100% 100%, 100% 100%;
+  background-size:
+    12px 1.5px, 1.5px 12px,
+    12px 1.5px, 1.5px 12px,
+    12px 1.5px, 1.5px 12px,
+    12px 1.5px, 1.5px 12px;
+  background-repeat: no-repeat;
+}
+
+.mr-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius-btn);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    transform var(--duration-fast) var(--ease-snap);
+}
+
+.mr-btn-primary:hover {
+  background-color: var(--mr-amber-hover);
+}
+
+.mr-btn-primary:active {
+  transform: translate3d(0, 1px, 0);
+}
+
+.mr-btn-secondary {
+  background-color: var(--secondary);
+  color: var(--secondary-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-btn);
+  transition:
+    border-color var(--duration-fast) var(--ease-snap),
+    background-color var(--duration-fast) var(--ease-snap);
+}
+
+.mr-btn-secondary:hover {
+  border-color: var(--mr-border-strong);
+  background-color: var(--mr-surface-3);
+}
+
+/* Compositor-Only Motion Keyframes */
+@keyframes mrScanLine {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(260%, 0, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes mrNodePulse {
+  0%,
+  100% {
+    opacity: 0.92;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.42;
+    transform: scale(1.24);
+  }
+}
+
+@keyframes mrPanelSnap {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes mrBeaconBlink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  48% {
+    opacity: 0.25;
+  }
+  56% {
+    opacity: 1;
+  }
+}
+
+@keyframes mrDrawerSlide {
+  0% {
+    opacity: 0.2;
+    transform: translate3d(-18px, 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes mrSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.42;
+  }
+  50% {
+    opacity: 0.86;
+  }
+}
+
+/* Motion Utility Classes */
+.mr-scan-stage {
+  position: relative;
+  overflow: hidden;
+}
+
+.mr-scan-stage::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 36%;
+  height: 1.5px;
+  background: var(--mr-scan-gradient);
+  animation: mrScanLine 3.6s var(--ease-telemetry) infinite;
+  pointer-events: none;
+}
+
+.mr-node-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: mrNodePulse 2.4s var(--ease-telemetry) infinite;
+}
+
+.mr-panel-snap {
+  animation: mrPanelSnap 180ms var(--ease-snap) both;
+}
+
+.mr-beacon-blink {
+  animation: mrBeaconBlink 1.8s ease-in-out infinite;
+}
+
+.mr-drawer-slide {
+  animation: mrDrawerSlide 220ms var(--ease-drawer) both;
+}
+
+.mr-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius);
+  animation: mrSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+/* Progressive Scroll Reveal (.js-ready + .is-in) */
+html.js-ready .mr-reveal:not(.is-in) {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+}
+
+html.js-ready .mr-reveal {
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--mr-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .mr-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Accordion Grid Row Expand */
+.mr-accordion-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 240ms var(--ease-drawer),
+    opacity 180ms var(--ease-out);
+}
+
+.mr-accordion-body[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.mr-accordion-body > div {
+  overflow: hidden;
+}
+
+/* Offscreen Ambient Pause Contract */
+[data-offscreen="true"] .mr-scan-stage::after,
+.mr-scan-stage[data-offscreen="true"]::after,
+[data-offscreen="true"] .mr-node-pulse,
+.mr-node-pulse[data-offscreen="true"],
+[data-offscreen="true"] .mr-beacon-blink,
+.mr-beacon-blink[data-offscreen="true"],
+[data-offscreen="true"] .mr-skeleton,
+.mr-skeleton[data-offscreen="true"] {
+  animation-play-state: paused;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mr-reveal,
+  html.js-ready .mr-reveal,
+  html.js-ready .mr-reveal:not(.is-in),
+  html.js-ready .mr-reveal.is-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    animation: none;
+  }
+
+  .mr-scan-stage::after,
+  .mr-node-pulse,
+  .mr-panel-snap,
+  .mr-beacon-blink,
+  .mr-drawer-slide,
+  .mr-skeleton {
+    animation: none;
+  }
+
+  .mr-panel,
+  .mr-btn-primary,
+  .mr-btn-secondary,
+  .mr-accordion-body {
+    transition: none;
+  }
+}
+
+@media (scripting: none) {
+  .mr-reveal,
+  html.js-ready .mr-reveal:not(.is-in) {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="dark"],
+  .dark,
+  [data-theme="light"],
+  .light {
+    --border: CanvasText;
+    --input: CanvasText;
+    --mr-border-strong: CanvasText;
+    --focus-ring: Highlight;
+    --ring: Highlight;
+    --primary: Highlight;
+    --accent: Highlight;
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "scuderia",
+  "name": "Scuderia — Chiaroscuro Auto",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "automotive-editorial",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Chiaroscuro black-and-white automotive editorial where racing crimson appears with extreme sparseness across dramatic 0px gallery chapters and telemetry logs.",
+  "supports": [
+    "landing",
+    "archive",
+    "editorial",
+    "telemetry",
+    "pricing",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0a0a0a",
+    "surface": "#151515",
+    "ink": "#ffffff",
+    "accent": "#d61f1f",
+    "highlight": "#f5f5f5"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Cormorant Garamond"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display; 5.3:1 AA dark crimson & 5.9:1 AA gallery crimson with white ink)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables chiaroscuro fades, crimson rule sweeps, and telemetry ticks while keeping all chapters visible",
+    "keyboardNav": "Esc closes select menus before command palette and dossier drawers, Cmd/Ctrl+K opens editorial index, focus-visible crimson rings"
+  },
+  "motionProfile": [
+    "chiaroscuro-fade",
+    "crimson-rule-sweep",
+    "archive-plate-rise",
+    "telemetry-tick",
+    "drawer-silk-open"
+  ],
+  "recommendedFor": [
+    "Italian chiaroscuro automotive editorials and museum archives",
+    "Heritage chassis restoration logs and paddock telemetry portals",
+    "Coachbuilt patronage concierge and motorsport retrospectives",
+    "High-contrast monochrome editorial publications with sparse crimson accents"
+  ],
+  "keywords": [
+    "automotive",
+    "editorial",
+    "chiaroscuro",
+    "crimson",
+    "heritage",
+    "motorsport",
+    "monochrome",
+    "serif",
+    "gallery",
+    "sharp",
+    "archive",
+    "paddock",
+    "telemetry",
+    "concierge",
+    "dark"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ChiaroscuroEditorialShell.tsx",
+    "templates/HeritageArchiveGrid.tsx",
+    "templates/TrackTelemetryCard.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0px",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/scuderia-hero.webp"
+  }
+}

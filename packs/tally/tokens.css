@@ -1,0 +1,451 @@
+/* Tally — Corporate Spend — Design Tokens, Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Monochrome, Warm Stone & Acid-Lime Palette */
+  --tl-bg: #ffffff;
+  --tl-app-bg: #faf9f7;
+  --tl-surface: #f4f2f0;
+  --tl-surface-hover: #ece9e6;
+  --tl-charcoal: #1a1919;
+  --tl-charcoal-hover: #2d2b29;
+  --tl-on-charcoal: #ffffff;
+  --tl-on-charcoal-muted: #b5b3af;
+  --tl-ink: #0c0a08;
+  --tl-muted: #686663;
+  --tl-muted-strong: #52504d;
+
+  /* Signature Acid-Lime Primary (Always Paired with #0c0a08 Ink — 15.46:1 AAA) */
+  --tl-lime: #d9f018;
+  --tl-lime-hover: #c8de12;
+  --tl-on-lime: #0c0a08;
+  --tl-olive-ink: #596e00;
+
+  /* Razor-Clean Structural Hairlines & Virtual Card Surfaces */
+  --tl-border: #dfdddb;
+  --tl-border-strong: #d2cecb;
+  --tl-border-soft: #eae7e4;
+  --tl-card-metallic: linear-gradient(135deg, #1a1919 0%, #2b2926 52%, #141311 100%);
+  --tl-card-sheen: rgba(255, 255, 255, 0.09);
+  --tl-card-edge: rgba(255, 255, 255, 0.14);
+
+  /* Tonal Elevation & Overlays */
+  --tl-shadow-card: 0 1px 2px rgba(12, 10, 8, 0.04), 0 0 0 1px rgba(12, 10, 8, 0.03);
+  --tl-shadow-sheet: 0 14px 34px -10px rgba(12, 10, 8, 0.12), 0 2px 6px rgba(12, 10, 8, 0.05);
+  --tl-shadow-virtual: 0 18px 34px -14px rgba(12, 10, 8, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  --tl-focus-halo: 0 0 0 3px rgba(217, 240, 24, 0.55);
+  --topbar-bg: rgba(255, 255, 255, 0.90);
+  --backdrop: rgba(12, 10, 8, 0.48);
+  --accent-wash: rgba(217, 240, 24, 0.28);
+
+  /* Semantic Status Tokens (WCAG 2.2 AA+ Verified on Light Surfaces) */
+  --success: #146c43;
+  --success-wash: rgba(20, 108, 67, 0.10);
+  --success-border: rgba(20, 108, 67, 0.28);
+  --warning: #9a5504;
+  --warning-wash: rgba(154, 85, 4, 0.10);
+  --warning-border: rgba(154, 85, 4, 0.28);
+  --destructive: #b91c1c;
+  --destructive-foreground: #ffffff;
+  --destructive-wash: rgba(185, 28, 28, 0.10);
+  --destructive-border: rgba(185, 28, 28, 0.28);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #ffffff;
+  --app-bg: #faf9f7;
+  --foreground: #0c0a08;
+  --surface: #f4f2f0;
+  --card: #ffffff;
+  --card-foreground: #0c0a08;
+  --popover: #ffffff;
+  --popover-foreground: #0c0a08;
+  --primary: #d9f018;
+  --primary-foreground: #0c0a08;
+  --secondary: #1a1919;
+  --secondary-foreground: #ffffff;
+  --muted: #f4f2f0;
+  --muted-foreground: #686663;
+  --accent: #d9f018;
+  --accent-foreground: #0c0a08;
+  --highlight: #1a1919;
+  --border: #dfdddb;
+  --input: #d2cecb;
+  --ring: #1a1919;
+
+  /* Geometry Tokens (6px Controls, 8px Tiers, 12px Stone Panels, Full Pills) */
+  --radius: 0.375rem;
+  --radius-btn: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-card: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --tl-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, BlinkMacSystemFont, "Segoe UI", sans-serif);
+  --tl-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace);
+  --font-sans: var(--tl-font-sans);
+  --font-mono: var(--tl-font-mono);
+  --font-display: var(--tl-font-sans);
+
+  /* Motion Physics */
+  --duration-instant: 120ms;
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --duration-slow: 420ms;
+  --ease-snap: cubic-bezier(0.2, 0, 0, 1);
+  --ease-crisp: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-tilt: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-pop: cubic-bezier(0.28, 1.1, 0.74, 1);
+  --ease-out: var(--ease-crisp);
+
+  /* Interactive States */
+  --focus-ring: #1a1919;
+  --selection-bg: rgba(217, 240, 24, 0.42);
+  --disabled-opacity: 0.48;
+
+  /* Data Visualization (5-Series Spend & Treasury Palette — All >= 5.1:1 on Light) */
+  --chart-1: #1a1919;
+  --chart-2: #596e00;
+  --chart-3: #146c43;
+  --chart-4: #9a5504;
+  --chart-5: #b91c1c;
+  --chart-grid: rgba(12, 10, 8, 0.08);
+  --chart-axis: #686663;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f4f2f0;
+  --border-strong: #d2cecb;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Dark Corporate Spend & Treasury Palette */
+  --tl-bg: #0e0e0d;
+  --tl-app-bg: #131311;
+  --tl-surface: #181816;
+  --tl-surface-hover: #22221f;
+  --tl-charcoal: #262522;
+  --tl-charcoal-hover: #33322e;
+  --tl-on-charcoal: #f5f4f1;
+  --tl-on-charcoal-muted: #a8a5a0;
+  --tl-ink: #f5f4f1;
+  --tl-muted: #a8a5a0;
+  --tl-muted-strong: #c8c5bf;
+
+  /* Dark Acid-Lime Primary (Always Paired with #0c0a08 Ink — 16.02:1 AAA) */
+  --tl-lime: #e4f222;
+  --tl-lime-hover: #eef955;
+  --tl-on-lime: #0c0a08;
+  --tl-olive-ink: #e4f222;
+
+  /* Dark Borders, Metallic Card & Elevation */
+  --tl-border: rgba(245, 244, 241, 0.13);
+  --tl-border-strong: rgba(245, 244, 241, 0.22);
+  --tl-border-soft: rgba(245, 244, 241, 0.08);
+  --tl-card-metallic: linear-gradient(135deg, #252420 0%, #1a1a17 52%, #111110 100%);
+  --tl-card-sheen: rgba(228, 242, 34, 0.08);
+  --tl-card-edge: rgba(245, 244, 241, 0.18);
+  --tl-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.34), 0 0 0 1px rgba(245, 244, 241, 0.05);
+  --tl-shadow-sheet: 0 22px 46px -12px rgba(0, 0, 0, 0.68), 0 2px 8px rgba(0, 0, 0, 0.42);
+  --tl-shadow-virtual: 0 20px 38px -14px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(245, 244, 241, 0.16);
+  --tl-focus-halo: 0 0 0 3px rgba(228, 242, 34, 0.32);
+  --topbar-bg: rgba(14, 14, 13, 0.90);
+  --backdrop: rgba(6, 6, 5, 0.72);
+  --accent-wash: rgba(228, 242, 34, 0.16);
+
+  /* Dark Status Washes */
+  --success: #4ade80;
+  --success-wash: rgba(74, 222, 128, 0.14);
+  --success-border: rgba(74, 222, 128, 0.30);
+  --warning: #fbbf24;
+  --warning-wash: rgba(251, 191, 36, 0.14);
+  --warning-border: rgba(251, 191, 36, 0.30);
+  --destructive: #f87171;
+  --destructive-foreground: #0e0e0d;
+  --destructive-wash: rgba(248, 113, 113, 0.14);
+  --destructive-border: rgba(248, 113, 113, 0.30);
+
+  /* Dark Semantic Bridge */
+  --background: #0e0e0d;
+  --app-bg: #131311;
+  --foreground: #f5f4f1;
+  --surface: #181816;
+  --card: #181816;
+  --card-foreground: #f5f4f1;
+  --popover: #22221f;
+  --popover-foreground: #f5f4f1;
+  --primary: #e4f222;
+  --primary-foreground: #0c0a08;
+  --secondary: #262522;
+  --secondary-foreground: #f5f4f1;
+  --muted: #22221f;
+  --muted-foreground: #a8a5a0;
+  --accent: #e4f222;
+  --accent-foreground: #0c0a08;
+  --highlight: #f5f4f1;
+  --border: rgba(245, 244, 241, 0.13);
+  --input: rgba(245, 244, 241, 0.22);
+  --ring: #e4f222;
+  --focus-ring: #e4f222;
+  --selection-bg: rgba(228, 242, 34, 0.26);
+
+  /* Dark Data Visualization (All >= 6.4:1 on Dark Surfaces) */
+  --chart-1: #e4f222;
+  --chart-2: #f5f4f1;
+  --chart-3: #4ade80;
+  --chart-4: #fbbf24;
+  --chart-5: #f87171;
+  --chart-grid: rgba(245, 244, 241, 0.10);
+  --chart-axis: #a8a5a0;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #22221f;
+  --border-strong: rgba(245, 244, 241, 0.22);
+  --disabled-opacity: 0.45;
+}
+
+.tl-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02" 1, "cv03" 1, "cv04" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tl-stone-card {
+  background-color: var(--surface);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  transition: border-color var(--duration-fast) var(--ease-snap);
+}
+
+.tl-stone-card:hover {
+  border-color: var(--tl-border-strong);
+}
+
+.tl-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius-btn);
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    transform var(--duration-instant) var(--ease-snap);
+}
+
+.tl-btn-primary:hover {
+  background-color: var(--tl-lime-hover);
+}
+
+.tl-btn-primary:active {
+  transform: scale(0.985);
+}
+
+.tl-btn-charcoal {
+  background-color: var(--tl-charcoal);
+  color: var(--tl-on-charcoal);
+  border-radius: var(--radius-pill);
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    transform var(--duration-instant) var(--ease-snap);
+}
+
+.tl-btn-charcoal:hover {
+  background-color: var(--tl-charcoal-hover);
+}
+
+.tl-btn-charcoal:active {
+  transform: scale(0.985);
+}
+
+.tl-btn-stone {
+  background-color: var(--surface);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-btn);
+  transition: background-color var(--duration-fast) var(--ease-snap);
+}
+
+.tl-btn-stone:hover {
+  background-color: var(--tl-surface-hover);
+}
+
+.tl-arrow-cta svg,
+.tl-arrow-cta .tl-chevron {
+  transition: transform var(--duration-fast) var(--ease-snap);
+}
+
+.tl-arrow-cta:hover svg,
+.tl-arrow-cta:hover .tl-chevron {
+  transform: translate3d(3px, 0, 0);
+}
+
+.tl-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Compositor-Only Sheet Reveal (No-JS Safe via html.js-ready) */
+html.js-ready .tl-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-crisp),
+    transform var(--duration-slow) var(--ease-crisp);
+  transition-delay: var(--tl-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .tl-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Compositor-Only Motion Keyframes */
+@keyframes tlLedgerSnap {
+  from {
+    opacity: 0.65;
+    transform: translate3d(0, 4px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes tlPolicyFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes tlCardSheen {
+  0% {
+    transform: translate3d(-120%, 0, 0) skewX(-18deg);
+  }
+  100% {
+    transform: translate3d(220%, 0, 0) skewX(-18deg);
+  }
+}
+
+@keyframes tlSheetReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes tlApprovalPop {
+  0% {
+    transform: scale(0.78);
+  }
+  58% {
+    transform: scale(1.14);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.tl-ledger-row {
+  animation: tlLedgerSnap var(--duration-fast) var(--ease-snap) both;
+}
+
+.tl-policy-bar {
+  transform-origin: left center;
+  animation: tlPolicyFill var(--duration-slow) var(--ease-crisp) both;
+}
+
+.tl-sheet-enter {
+  animation: tlSheetReveal var(--duration-base) var(--ease-crisp) both;
+}
+
+.tl-approval-pop {
+  animation: tlApprovalPop var(--duration-base) var(--ease-pop) both;
+}
+
+.tl-card-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.tl-card-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 0%, var(--tl-card-sheen) 50%, transparent 100%);
+  animation: tlCardSheen 4.8s var(--ease-tilt) infinite;
+}
+
+/* Pause ambient animations whenever a container scrolls offscreen */
+[data-offscreen="true"] *,
+[data-offscreen="true"] *::before,
+[data-offscreen="true"] *::after {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--tl-on-lime);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .tl-reveal,
+  html.js-ready .tl-reveal.is-in,
+  .tl-reveal,
+  .tl-reveal.is-in,
+  .tl-ledger-row,
+  .tl-policy-bar,
+  .tl-sheet-enter,
+  .tl-approval-pop,
+  .tl-card-sheen::after,
+  .tl-stone-card,
+  .tl-btn-primary,
+  .tl-btn-charcoal,
+  .tl-btn-stone,
+  .tl-arrow-cta svg,
+  .tl-arrow-cta .tl-chevron {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .tl-reveal,
+  .tl-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

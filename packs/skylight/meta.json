@@ -1,0 +1,117 @@
+{
+  "id": "skylight",
+  "name": "Skylight — Conversational AI",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ai-chat",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "1rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/skylight-hero.webp"
+  },
+  "tagline": "Airy pale-sky conversational assistant pairing frosted glass prompt boxes, soft azure gradients, zinc shells, and decisive near-black pill CTAs.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#f4f8ff",
+    "surface": "#ffffff",
+    "ink": "#18181b",
+    "accent": "#2563eb",
+    "highlight": "#0f172a"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1160px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (16.63:1 AAA #18181b ink on #f4f8ff pale sky, 5.17:1 AA white on #2563eb royal sky blue, 17.85:1 AAA white on #0f172a pill CTAs, 17.24:1 AAA dark mode)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes sky halo drift, disables bubble pop-in, composer focus expand, persona hover lift, stream dot pulses, and scroll reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Enter sends prompt and Shift+Enter inserts newline, Cmd/Ctrl+K opens conversation and persona palette, nested Esc closes topmost overlay, focus-visible sky blue rings"
+  },
+  "motionProfile": [
+    "sky-halo-drift",
+    "bubble-pop-in",
+    "composer-focus-expand",
+    "persona-hover-lift",
+    "stream-dot-pulse"
+  ],
+  "recommendedFor": [
+    "Conversational AI assistants, multi-turn chat workbenches & research companions",
+    "Custom AI persona directories, role-play studios & specialist agent galleries",
+    "Enterprise knowledge assistants, citation inspectors & grounded search portals",
+    "AI lab homepages, interactive hero prompt boxes & model documentation hubs"
+  ],
+  "keywords": [
+    "skylight",
+    "ai-chat",
+    "conversational-ai",
+    "assistant",
+    "prompt-composer",
+    "frosted-glass",
+    "persona",
+    "citations",
+    "reasoning",
+    "streaming",
+    "sky-blue",
+    "zinc-shell",
+    "pill-cta",
+    "command-palette"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ChatCompanionShell.tsx",
+    "templates/GlassPromptComposer.tsx",
+    "templates/PersonaCardGrid.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

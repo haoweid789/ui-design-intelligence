@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Ledger — Fintech Studio",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#061b31" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f8fafd", "Dark": "#061b31" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#f6f9fc", "Dark": "#0a2540" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#061b31", "Dark": "#f6f9fc" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#50617a", "Dark": "#b4c2d4" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#533afd", "Dark": "#7a73ff" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#00d4ff", "Dark": "#00d4ff" } },
+    { "name": "color/success", "type": "COLOR", "valuesByMode": { "Light": "#00b894", "Dark": "#34d399" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#ff7a59", "Dark": "#fb923c" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#ea2261", "Dark": "#ff5c8d" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#533afd", "Dark": "#7a73ff" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#00d4ff", "Dark": "#00d4ff" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#00b894", "Dark": "#34d399" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#ff7a59", "Dark": "#fb923c" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#ea2261", "Dark": "#ff5c8d" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 8, "Dark": 8 } }
+  ]
+}

@@ -1,0 +1,519 @@
+/* Skylight — Conversational AI — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Pale-Sky Conversational Palette (Default Light) */
+  --sk-bg: #f4f8ff;
+  --sk-shell: #f4f4f5;
+  --sk-surface: #ffffff;
+  --sk-surface-muted: #eaf1fb;
+  --sk-glass: rgba(255, 255, 255, 0.78);
+  --sk-glass-pill: rgba(234, 241, 251, 0.84);
+  --sk-sky-haze: #dbeafe;
+  --sk-sky-tint: #eff6ff;
+  --sk-sky-halo: radial-gradient(62% 52% at 50% 8%, rgba(191, 219, 254, 0.78) 0%, rgba(219, 234, 254, 0.34) 48%, rgba(244, 248, 255, 0) 100%);
+  --sk-sky-grid: radial-gradient(rgba(37, 99, 235, 0.14) 1px, transparent 1px);
+  --sk-ink: #18181b;
+  --sk-body-secondary: #3f3f46;
+  --sk-muted: #52525b;
+
+  /* Royal Sky Blue Primary & Decisive Near-Black Pill Anchors */
+  --sk-blue: #2563eb;
+  --sk-blue-hover: #1d4ed8;
+  --sk-blue-ink: #ffffff;
+  --sk-cta-dark: #0f172a;
+  --sk-cta-dark-hover: #18181b;
+  --sk-cta-dark-ink: #ffffff;
+  --sk-coral: #e11d48;
+
+  /* Semantic Status Washes, Borders & Assistant States */
+  --accent-wash: rgba(37, 99, 235, 0.10);
+  --accent-border: rgba(37, 99, 235, 0.30);
+  --info: #1d4ed8;
+  --info-wash: rgba(37, 99, 235, 0.10);
+  --info-border: rgba(37, 99, 235, 0.28);
+  --success: #047857;
+  --success-wash: rgba(4, 120, 87, 0.10);
+  --success-border: rgba(4, 120, 87, 0.28);
+  --warning: #b45309;
+  --warning-wash: rgba(180, 83, 9, 0.11);
+  --warning-border: rgba(180, 83, 9, 0.30);
+  --destructive-wash: rgba(220, 38, 38, 0.10);
+  --destructive-border: rgba(220, 38, 38, 0.30);
+  --saved-foreground: #be123c;
+  --saved-wash: rgba(225, 29, 72, 0.10);
+  --saved-border: rgba(225, 29, 72, 0.28);
+
+  /* Persona Swatch Backdrops & Frosted Elevation Chrome */
+  --sk-swatch-1: radial-gradient(120% 100% at 15% 15%, #dbeafe 0%, #eff6ff 55%, #ffffff 100%);
+  --sk-swatch-2: radial-gradient(120% 100% at 85% 15%, #e0f2fe 0%, #f0f9ff 55%, #ffffff 100%);
+  --sk-swatch-3: radial-gradient(120% 100% at 20% 85%, #e2e8f0 0%, #f4f4f5 55%, #ffffff 100%);
+  --sk-swatch-4: radial-gradient(120% 100% at 80% 80%, #dbeafe 0%, #f1f5f9 55%, #ffffff 100%);
+  --topbar-bg: rgba(244, 248, 255, 0.86);
+  --backdrop: rgba(15, 23, 42, 0.44);
+
+  /* Crisp Pale-Sky Hairlines & Soft Glass Shadows */
+  --sk-border: #d7e2f2;
+  --sk-border-strong: #c3d2e8;
+  --sk-shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(37, 99, 235, 0.06);
+  --sk-shadow-composer: 0 0 0 1px rgba(15, 23, 42, 0.06), 0 12px 32px rgba(37, 99, 235, 0.09);
+  --sk-shadow-composer-focus: 0 0 0 2px rgba(37, 99, 235, 0.28), 0 16px 40px rgba(37, 99, 235, 0.14);
+  --sk-shadow-pill: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 12px rgba(37, 99, 235, 0.05);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --bg: #f4f8ff;
+  --background: #f4f8ff;
+  --app-bg: #f4f4f5;
+  --foreground: #18181b;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #18181b;
+  --popover: #ffffff;
+  --popover-foreground: #18181b;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --secondary: #eaf1fb;
+  --secondary-foreground: #18181b;
+  --ink: #18181b;
+  --muted: #eaf1fb;
+  --muted-foreground: #52525b;
+  --accent: #2563eb;
+  --accent-foreground: #ffffff;
+  --highlight: #0f172a;
+  --highlight-foreground: #ffffff;
+  --danger: #dc2626;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #d7e2f2;
+  --input: #c3d2e8;
+  --ring: #2563eb;
+
+  /* Rounded Shell Geometry */
+  --radius: 1rem;
+  --radius-sm: 0.625rem;
+  --radius-btn: 0.75rem;
+  --radius-composer: 1.5rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --sk-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --sk-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+  --font-sans: var(--sk-font-sans);
+  --font-mono: var(--sk-font-mono);
+  --font-display: var(--sk-font-sans);
+
+  /* Empirically Calibrated Motion Tokens */
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+  --ease-sky: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #2563eb;
+  --selection-bg: rgba(37, 99, 235, 0.20);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Conversational Telemetry & Usage Palette */
+  --chart-1: #2563eb;
+  --chart-2: #0f172a;
+  --chart-3: #0891b2;
+  --chart-4: #d97706;
+  --chart-5: #e11d48;
+  --chart-grid: rgba(24, 24, 27, 0.08);
+  --chart-axis: #52525b;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eaf1fb;
+  --border-strong: #c3d2e8;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Midnight-Sky Dark Conversational Palette */
+  --sk-bg: #0d111a;
+  --sk-shell: #0a0e16;
+  --sk-surface: #151c29;
+  --sk-surface-muted: #1d2638;
+  --sk-glass: rgba(21, 28, 41, 0.80);
+  --sk-glass-pill: rgba(29, 38, 56, 0.78);
+  --sk-sky-haze: #172554;
+  --sk-sky-tint: rgba(96, 165, 250, 0.16);
+  --sk-sky-halo: radial-gradient(62% 52% at 50% 6%, rgba(37, 99, 235, 0.26) 0%, rgba(23, 37, 84, 0.20) 50%, rgba(13, 17, 26, 0) 100%);
+  --sk-sky-grid: radial-gradient(rgba(148, 163, 184, 0.16) 1px, transparent 1px);
+  --sk-ink: #f1f5f9;
+  --sk-body-secondary: #cbd5e1;
+  --sk-muted: #94a3b8;
+
+  /* Luminous Sky Accent & Inverted Cloud Pill CTAs */
+  --sk-blue: #60a5fa;
+  --sk-blue-hover: #93c5fd;
+  --sk-blue-ink: #0d111a;
+  --sk-cta-dark: #f1f5f9;
+  --sk-cta-dark-hover: #ffffff;
+  --sk-cta-dark-ink: #0d111a;
+  --sk-coral: #fb7185;
+
+  /* Dark Semantic Status Washes & Overlays */
+  --accent-wash: rgba(96, 165, 250, 0.16);
+  --accent-border: rgba(96, 165, 250, 0.34);
+  --info: #93c5fd;
+  --info-wash: rgba(96, 165, 250, 0.16);
+  --info-border: rgba(96, 165, 250, 0.34);
+  --success: #34d399;
+  --success-wash: rgba(52, 211, 153, 0.14);
+  --success-border: rgba(52, 211, 153, 0.34);
+  --warning: #fbbf24;
+  --warning-wash: rgba(251, 191, 36, 0.15);
+  --warning-border: rgba(251, 191, 36, 0.34);
+  --destructive-wash: rgba(248, 113, 113, 0.15);
+  --destructive-border: rgba(248, 113, 113, 0.36);
+  --saved-foreground: #fb7185;
+  --saved-wash: rgba(251, 113, 133, 0.15);
+  --saved-border: rgba(251, 113, 133, 0.34);
+
+  /* Dark Persona Swatches & Elevation Chrome */
+  --sk-swatch-1: radial-gradient(120% 100% at 15% 15%, rgba(37, 99, 235, 0.32) 0%, #151c29 68%, #0d111a 100%);
+  --sk-swatch-2: radial-gradient(120% 100% at 85% 15%, rgba(56, 189, 248, 0.26) 0%, #151c29 68%, #0d111a 100%);
+  --sk-swatch-3: radial-gradient(120% 100% at 20% 85%, rgba(148, 163, 184, 0.22) 0%, #151c29 68%, #0d111a 100%);
+  --sk-swatch-4: radial-gradient(120% 100% at 80% 80%, rgba(96, 165, 250, 0.24) 0%, #151c29 68%, #0d111a 100%);
+  --topbar-bg: rgba(13, 17, 26, 0.86);
+  --backdrop: rgba(6, 9, 15, 0.74);
+
+  /* Dark Hairlines & Soft Glow Shadows */
+  --sk-border: rgba(241, 245, 249, 0.14);
+  --sk-border-strong: rgba(241, 245, 249, 0.22);
+  --sk-shadow-card: 0 0 0 1px rgba(241, 245, 249, 0.06), 0 12px 32px rgba(0, 0, 0, 0.42);
+  --sk-shadow-composer: 0 0 0 1px rgba(241, 245, 249, 0.10), 0 16px 40px rgba(0, 0, 0, 0.52);
+  --sk-shadow-composer-focus: 0 0 0 2px rgba(96, 165, 250, 0.38), 0 20px 48px rgba(0, 0, 0, 0.58);
+  --sk-shadow-pill: 0 2px 10px rgba(0, 0, 0, 0.36);
+
+  /* Dark Semantic Bridge */
+  --bg: #0d111a;
+  --background: #0d111a;
+  --app-bg: #0a0e16;
+  --foreground: #f1f5f9;
+  --surface: #151c29;
+  --card: #151c29;
+  --card-foreground: #f1f5f9;
+  --popover: #1d2638;
+  --popover-foreground: #f1f5f9;
+  --primary: #60a5fa;
+  --primary-foreground: #0d111a;
+  --secondary: #1d2638;
+  --secondary-foreground: #f1f5f9;
+  --ink: #f1f5f9;
+  --muted: #1d2638;
+  --muted-foreground: #94a3b8;
+  --accent: #60a5fa;
+  --accent-foreground: #0d111a;
+  --highlight: #f1f5f9;
+  --highlight-foreground: #0d111a;
+  --danger: #f87171;
+  --destructive: #f87171;
+  --destructive-foreground: #0d111a;
+  --border: rgba(241, 245, 249, 0.14);
+  --input: rgba(241, 245, 249, 0.22);
+  --ring: #60a5fa;
+  --focus-ring: #60a5fa;
+  --selection-bg: rgba(96, 165, 250, 0.30);
+
+  /* Dark Data Visualization */
+  --chart-1: #60a5fa;
+  --chart-2: #f1f5f9;
+  --chart-3: #38bdf8;
+  --chart-4: #fbbf24;
+  --chart-5: #fb7185;
+  --chart-grid: rgba(241, 245, 249, 0.10);
+  --chart-axis: #94a3b8;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1d2638;
+  --border-strong: rgba(241, 245, 249, 0.22);
+  --disabled-opacity: 0.45;
+}
+
+.sk-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sk-sky-backdrop {
+  position: relative;
+  background-color: var(--background);
+  background-image: var(--sk-sky-halo), var(--sk-sky-grid);
+  background-size: 100% 100%, 24px 24px;
+  background-position: top center, top left;
+}
+
+.sk-sky-halo-orb {
+  background-image: var(--sk-sky-halo);
+  animation: skSkyHaloDrift 14s var(--ease-snap) infinite alternate;
+  will-change: transform, opacity;
+}
+
+.sk-glass-composer {
+  background-color: var(--sk-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--sk-border-strong);
+  border-radius: var(--radius-composer);
+  box-shadow: var(--sk-shadow-composer);
+  transition:
+    border-color var(--duration-fast) var(--ease-snap),
+    box-shadow var(--duration-base) var(--ease-out),
+    transform var(--duration-base) var(--ease-sky);
+}
+
+.sk-glass-composer:focus-within,
+.sk-glass-composer.is-focused {
+  border-color: var(--primary);
+  box-shadow: var(--sk-shadow-composer-focus);
+  transform: translate3d(0, -1px, 0);
+}
+
+.sk-glass-pill {
+  background-color: var(--sk-glass-pill);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--sk-border-strong);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--sk-shadow-pill);
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    border-color var(--duration-fast) var(--ease-snap),
+    transform var(--duration-fast) var(--ease-out);
+}
+
+.sk-glass-pill:hover {
+  background-color: var(--surface);
+  border-color: var(--primary);
+  transform: translate3d(0, -1px, 0);
+}
+
+.sk-persona-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--sk-shadow-card);
+  transition:
+    transform var(--duration-base) var(--ease-sky),
+    border-color var(--duration-fast) var(--ease-snap);
+}
+
+.sk-persona-card:hover {
+  transform: translate3d(0, -2px, 0);
+  border-color: var(--sk-border-strong);
+}
+
+.sk-btn-dark-pill {
+  background-color: var(--highlight);
+  color: var(--highlight-foreground);
+  border-radius: var(--radius-pill);
+  transition:
+    opacity var(--duration-fast) var(--ease-snap),
+    transform var(--duration-fast) var(--ease-out);
+}
+
+.sk-btn-dark-pill:hover {
+  opacity: 0.92;
+}
+
+.sk-btn-dark-pill:active {
+  transform: scale(0.985);
+}
+
+.sk-btn-send {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius-pill);
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    transform var(--duration-fast) var(--ease-sky),
+    opacity var(--duration-fast) var(--ease-snap);
+}
+
+.sk-btn-send:hover:not(:disabled) {
+  background-color: var(--sk-blue-hover);
+  transform: translate3d(0, -1px, 0);
+}
+
+.sk-btn-send:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.sk-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Compositor-Only Viewport Reveal (No-JS Safe) */
+html.js-ready .sk-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-sky),
+    transform var(--duration-slow) var(--ease-sky);
+  transition-delay: var(--sk-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .sk-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Compositor-Only Keyframes */
+@keyframes skSkyHaloDrift {
+  0% {
+    opacity: 0.84;
+    transform: translate3d(-1.5%, 0, 0) scale(1);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(1.5%, 6px, 0) scale(1.03);
+  }
+}
+
+@keyframes skBubblePopIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes skComposerFocusExpand {
+  from {
+    opacity: 0.92;
+    transform: scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes skStreamDotPulse {
+  0%,
+  80%,
+  100% {
+    opacity: 0.34;
+    transform: scale(0.78);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes skSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.sk-bubble-in {
+  animation: skBubblePopIn var(--duration-base) var(--ease-sky) both;
+}
+
+.sk-composer-expand {
+  animation: skComposerFocusExpand var(--duration-base) var(--ease-out) both;
+}
+
+.sk-stream-dot {
+  display: inline-block;
+  border-radius: var(--radius-pill);
+  background-color: var(--primary);
+  animation: skStreamDotPulse 1.2s var(--ease-snap) infinite both;
+}
+
+.sk-stream-dot:nth-child(2) {
+  animation-delay: 160ms;
+}
+
+.sk-stream-dot:nth-child(3) {
+  animation-delay: 320ms;
+}
+
+.sk-skeleton-bar {
+  background-color: var(--sk-surface-muted);
+  border-radius: var(--radius-sm);
+  animation: skSkeletonPulse 1.6s ease-in-out infinite;
+}
+
+/* Pause ambient animations whenever container scrolls offscreen */
+[data-offscreen="true"] *,
+[data-offscreen="true"] *::before,
+[data-offscreen="true"] *::after {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .sk-reveal,
+  html.js-ready .sk-reveal.is-in,
+  .sk-reveal,
+  .sk-reveal.is-in,
+  .sk-sky-halo-orb,
+  .sk-glass-composer,
+  .sk-glass-pill,
+  .sk-persona-card,
+  .sk-btn-dark-pill,
+  .sk-btn-send,
+  .sk-bubble-in,
+  .sk-composer-expand,
+  .sk-stream-dot,
+  .sk-skeleton-bar {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .sk-reveal,
+  .sk-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --sk-border: CanvasText;
+    --sk-border-strong: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

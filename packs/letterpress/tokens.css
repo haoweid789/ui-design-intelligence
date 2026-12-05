@@ -1,0 +1,435 @@
+/* Letterpress — Editorial Docs Design Tokens, Pastel Papers & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Letterpress Warm Rag Paper & Pastel Stationery Surfaces */
+  --lp-bg: #fbf8f1;
+  --lp-linen: #f4efe4;
+  --lp-surface: #ffffff;
+  --lp-surface-2: #ede6d8;
+  --lp-surface-selected: #eff4ff;
+
+  --lp-pastel-mint: #f4faf5;
+  --lp-pastel-lilac: #faf5ff;
+  --lp-pastel-peach: #fff7f0;
+  --lp-pastel-sky: #f2f7ff;
+
+  /* Charcoal Letterpress Ink Hierarchy */
+  --lp-ink: #1f1d1a;
+  --lp-ink-soft: #3b3731;
+  --lp-muted: #5e5850;
+  --lp-faint: #7a7368;
+
+  /* Single Action Cobalt & Yellow Highlighter Wash */
+  --lp-accent: #1d4ed8;
+  --lp-accent-hover: #1e40af;
+  --lp-accent-ink: #ffffff;
+  --lp-accent-tint: rgba(29, 78, 216, 0.1);
+  --lp-accent-border: rgba(29, 78, 216, 0.28);
+
+  --lp-highlight: #fde047;
+  --lp-highlight-ink: #1f1d1a;
+  --lp-marker-gold: #fde047;
+  --lp-marker-gold-ink: #1f1d1a;
+
+  /* Single-Purpose Editorial Signals */
+  --lp-verified: #166534;
+  --lp-verified-surface: rgba(22, 101, 52, 0.1);
+  --lp-verified-border: rgba(22, 101, 52, 0.3);
+  --lp-verified-ink: #14532d;
+
+  --lp-warning: #b45309;
+  --lp-warning-surface: rgba(180, 83, 9, 0.1);
+  --lp-warning-border: rgba(180, 83, 9, 0.32);
+  --lp-warning-ink: #78350f;
+
+  --lp-destructive: #b91c1c;
+  --lp-destructive-surface: rgba(185, 28, 28, 0.09);
+  --lp-destructive-border: rgba(185, 28, 28, 0.3);
+  --lp-destructive-ink: #7f1d1d;
+
+  /* Hairlines, Layered Sheet Elevation & Focus */
+  --lp-border: #e4dccb;
+  --lp-border-strong: #cdc3ae;
+  --lp-backdrop: rgba(31, 29, 26, 0.42);
+  --lp-shadow-sheet:
+    0 0 0 1px rgba(31, 29, 26, 0.06),
+    0 2px 6px rgba(31, 29, 26, 0.04),
+    0 12px 28px -12px rgba(31, 29, 26, 0.12);
+  --lp-shadow-popover:
+    0 0 0 1px rgba(31, 29, 26, 0.08),
+    0 12px 32px -8px rgba(31, 29, 26, 0.18);
+  --lp-focus-ring: 0 0 0 3px rgba(29, 78, 216, 0.24);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #fbf8f1;
+  --app-bg: #f4efe4;
+  --foreground: #1f1d1a;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #1f1d1a;
+  --popover: #ffffff;
+  --popover-foreground: #1f1d1a;
+  --primary: #1d4ed8;
+  --primary-foreground: #ffffff;
+  --secondary: #ede6d8;
+  --secondary-foreground: #1f1d1a;
+  --muted: #ede6d8;
+  --muted-foreground: #5e5850;
+  --accent: #1d4ed8;
+  --accent-foreground: #ffffff;
+  --destructive: #b91c1c;
+  --destructive-foreground: #ffffff;
+  --warning: #b45309;
+  --warning-foreground: #ffffff;
+  --border: #e4dccb;
+  --border-strong: var(--lp-border-strong);
+  --input: #cdc3ae;
+  --ring: #1d4ed8;
+
+  /* Soft Stationery Radii */
+  --radius: 0.5rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+
+  /* Typography Variables */
+  --font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+  --font-display: var(--font-instrument-serif, "Instrument Serif", Georgia, serif);
+
+  /* Motion Physics */
+  --duration-fast: 150ms;
+  --duration-base: 280ms;
+  --duration-reveal: 460ms;
+  --duration-marker: 620ms;
+  --duration-signature: 1100ms;
+  --ease-ink: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-paper: cubic-bezier(0.16, 0.84, 0.44, 1);
+  --ease-marker: cubic-bezier(0.25, 0.9, 0.35, 1);
+
+  /* Interactive States */
+  --focus-ring: #1d4ed8;
+  --selection-bg: rgba(253, 224, 71, 0.45);
+  --disabled-opacity: 0.48;
+
+  /* Data Visualization Palette */
+  --chart-1: #1d4ed8;
+  --chart-2: #b45309;
+  --chart-3: #166534;
+  --chart-4: #7c3aed;
+  --chart-5: #b91c1c;
+  --chart-grid: rgba(31, 29, 26, 0.08);
+  --chart-axis: #5e5850;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #ede6d8;
+  --success: #166534;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Evening Folio Dark Paper Palette */
+  --lp-bg: #151412;
+  --lp-linen: #1b1916;
+  --lp-surface: #201e1b;
+  --lp-surface-2: #2a2723;
+  --lp-surface-selected: #1c273b;
+
+  --lp-pastel-mint: #18231c;
+  --lp-pastel-lilac: #221b29;
+  --lp-pastel-peach: #261e18;
+  --lp-pastel-sky: #17202c;
+
+  --lp-ink: #f5f1e8;
+  --lp-ink-soft: #dbd4c6;
+  --lp-muted: #aba498;
+  --lp-faint: #8b8478;
+
+  --lp-accent: #60a5fa;
+  --lp-accent-hover: #93c5fd;
+  --lp-accent-ink: #151412;
+  --lp-accent-tint: rgba(96, 165, 250, 0.16);
+  --lp-accent-border: rgba(96, 165, 250, 0.36);
+
+  /* Evening plum highlighter replaces glaring yellow in dark reading rooms */
+  --lp-highlight: #5b3e82;
+  --lp-highlight-ink: #f5f1e8;
+  --lp-marker-gold: #fde047;
+  --lp-marker-gold-ink: #151412;
+
+  --lp-verified: #4ade80;
+  --lp-verified-surface: rgba(74, 222, 128, 0.14);
+  --lp-verified-border: rgba(74, 222, 128, 0.34);
+  --lp-verified-ink: #dcfce7;
+
+  --lp-warning: #fbbf24;
+  --lp-warning-surface: rgba(251, 191, 36, 0.14);
+  --lp-warning-border: rgba(251, 191, 36, 0.34);
+  --lp-warning-ink: #fef3c7;
+
+  --lp-destructive: #f87171;
+  --lp-destructive-surface: rgba(248, 113, 113, 0.14);
+  --lp-destructive-border: rgba(248, 113, 113, 0.34);
+  --lp-destructive-ink: #fee2e2;
+
+  --lp-border: #34302a;
+  --lp-border-strong: #4a443c;
+  --lp-backdrop: rgba(8, 7, 6, 0.72);
+  --lp-shadow-sheet:
+    0 0 0 1px rgba(245, 241, 232, 0.08),
+    0 12px 28px -10px rgba(0, 0, 0, 0.48);
+  --lp-shadow-popover:
+    0 0 0 1px rgba(245, 241, 232, 0.12),
+    0 16px 36px -8px rgba(0, 0, 0, 0.62);
+  --lp-focus-ring: 0 0 0 3px rgba(96, 165, 250, 0.32);
+
+  /* Semantic Token Bridge (Dark) */
+  --background: #151412;
+  --app-bg: #1b1916;
+  --foreground: #f5f1e8;
+  --surface: #201e1b;
+  --card: #201e1b;
+  --card-foreground: #f5f1e8;
+  --popover: #201e1b;
+  --popover-foreground: #f5f1e8;
+  --primary: #60a5fa;
+  --primary-foreground: #151412;
+  --secondary: #2a2723;
+  --secondary-foreground: #f5f1e8;
+  --muted: #2a2723;
+  --muted-foreground: #aba498;
+  --accent: #60a5fa;
+  --accent-foreground: #151412;
+  --destructive: #f87171;
+  --destructive-foreground: #151412;
+  --warning: #fbbf24;
+  --warning-foreground: #151412;
+  --border: #34302a;
+  --border-strong: var(--lp-border-strong);
+  --input: #4a443c;
+  --ring: #60a5fa;
+
+  --focus-ring: #60a5fa;
+  --selection-bg: rgba(91, 62, 130, 0.52);
+
+  --chart-1: #60a5fa;
+  --chart-2: #fbbf24;
+  --chart-3: #4ade80;
+  --chart-4: #c4b5fd;
+  --chart-5: #f87171;
+  --chart-grid: rgba(245, 241, 232, 0.1);
+  --chart-axis: #aba498;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #2a2723;
+  --success: #4ade80;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Editorial Letter Utilities */
+.lp-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-feature-settings: "liga" 1, "lnum" 1;
+}
+
+.lp-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.lp-sheet {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--lp-shadow-sheet);
+}
+
+.lp-mark {
+  background-color: var(--lp-highlight);
+  color: var(--lp-highlight-ink);
+  font-weight: 600;
+  padding: 0.06em 0.28em;
+  border-radius: 0px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.lp-inline-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: max(1px, 0.07em);
+  text-underline-offset: 0.14em;
+}
+
+/* Motion Keyframes (Compositor-Friendly & Vector Stroke) */
+@keyframes lpMarkerSweep {
+  from {
+    transform: scaleX(0);
+    opacity: 0.35;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes lpPageSettle {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes lpSignatureTrace {
+  from {
+    stroke-dashoffset: 320;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes lpPastelFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes lpDrawerSlide {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes lpPulseDot {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.22);
+  }
+}
+
+/* Visible-by-default scroll reveal; animates only when .js-ready is applied */
+.lp-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .lp-reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity var(--duration-reveal) var(--ease-paper),
+    transform var(--duration-reveal) var(--ease-paper);
+  transition-delay: var(--lp-delay, 0ms);
+}
+
+.js-ready .lp-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.lp-page-settle {
+  animation: lpPageSettle var(--duration-base) var(--ease-paper) both;
+}
+
+.lp-pastel-fade {
+  animation: lpPastelFade var(--duration-reveal) var(--ease-paper) both;
+}
+
+.lp-drawer-slide {
+  animation: lpDrawerSlide 240ms var(--ease-ink) both;
+}
+
+.lp-signature-path {
+  stroke-dasharray: 320;
+  stroke-dashoffset: 0;
+  animation: lpSignatureTrace var(--duration-signature) var(--ease-ink) both;
+}
+
+.lp-pulse-dot {
+  animation: lpPulseDot 2.4s ease-in-out infinite;
+}
+
+/* Pause ambient animations when scrolled offscreen */
+[data-offscreen="true"] .lp-pulse-dot,
+[data-offscreen="true"] .lp-signature-path,
+.lp-pulse-dot[data-offscreen="true"],
+.lp-signature-path[data-offscreen="true"] {
+  animation-play-state: paused;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js-ready .lp-reveal,
+  .lp-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .lp-page-settle,
+  .lp-pastel-fade,
+  .lp-drawer-slide,
+  .lp-signature-path,
+  .lp-pulse-dot {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (scripting: none) {
+  .js-ready .lp-reveal,
+  .lp-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --border-strong: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --lp-highlight: Mark;
+    --lp-highlight-ink: MarkText;
+  }
+}

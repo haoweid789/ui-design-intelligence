@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Catalog — Component Workshop",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#0f1422" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f5f7fb", "Dark": "#0b101c" } },
+    { "name": "color/sidebar-bg", "type": "COLOR", "valuesByMode": { "Light": "#f5f7fb", "Dark": "#131a2b" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#171e30" } },
+    { "name": "color/surface-elevated", "type": "COLOR", "valuesByMode": { "Light": "#eef2f9", "Dark": "#1f2840" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#111827", "Dark": "#f4f6fc" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#4b5563", "Dark": "#9aa7c7" } },
+    { "name": "color/primary", "type": "COLOR", "valuesByMode": { "Light": "#be185d", "Dark": "#db2777" } },
+    { "name": "color/primary-foreground", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#ffffff" } },
+    { "name": "color/accent-coral", "type": "COLOR", "valuesByMode": { "Light": "#be185d", "Dark": "#f43f8e" } },
+    { "name": "color/highlight-cyan", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#38bdf8" } },
+    { "name": "color/emerald", "type": "COLOR", "valuesByMode": { "Light": "#047857", "Dark": "#34d399" } },
+    { "name": "color/amber", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/violet", "type": "COLOR", "valuesByMode": { "Light": "#6d28d9", "Dark": "#a78bfa" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#be123c", "Dark": "#e11d48" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#be185d", "Dark": "#f43f8e" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#38bdf8" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#047857", "Dark": "#34d399" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#6d28d9", "Dark": "#a78bfa" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 8, "Dark": 8 } },
+    { "name": "radius/device-frame", "type": "FLOAT", "valuesByMode": { "Light": 12, "Dark": 12 } }
+  ]
+}

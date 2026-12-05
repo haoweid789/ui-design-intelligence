@@ -1,0 +1,117 @@
+{
+  "id": "microfeed",
+  "name": "Microfeed — Social Stream",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "social-stream",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.75rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/microfeed-hero.webp"
+  },
+  "tagline": "Monochrome content-first social conversation shell with hairline post rows, centered reading rail, crisp black pill buttons, and instant reply composers.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#fafafa",
+    "ink": "#0a0a0a",
+    "accent": "#0a0a0a",
+    "highlight": "#2563eb"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1160px",
+    "appContainer": "1280px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (19.8:1 AAA jet ink on white, 19.8:1 AAA white ink on #0a0a0a pill CTAs, 5.17:1 AA cobalt verified accents)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables like heart pop, post row insert slides, repost spin snaps, composer sheet rises, and live pulse animations",
+    "keyboardNav": "Skip link to #main-content, nested Escape closes topmost dropdown/composer/palette layer, Cmd/Ctrl+K opens stream command palette, 2px cobalt focus rings"
+  },
+  "motionProfile": [
+    "like-heart-pop",
+    "post-row-insert",
+    "repost-spin-snap",
+    "composer-sheet-rise",
+    "tab-underline-glide"
+  ],
+  "recommendedFor": [
+    "Text-first public conversation feeds and micro-posting communities",
+    "Creator dispatches, product changelogs, and social reply chains",
+    "Minimalist monochrome community streams with verified member identities",
+    "High-signal mentions, moderation queues, and reader-first publishing apps"
+  ],
+  "keywords": [
+    "microfeed",
+    "social-stream",
+    "microblog",
+    "conversation",
+    "feed",
+    "hairline",
+    "monochrome",
+    "composer",
+    "replies",
+    "mentions",
+    "verified",
+    "minimalist",
+    "community",
+    "publishing"
+  ],
+  "files": [
+    "ACCESSIBILITY.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "CHANGELOG.md",
+    "CHECKLIST.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "DESIGN.md",
+    "EVALS.md",
+    "LICENSE.md",
+    "MOTION.md",
+    "NOTICE.md",
+    "README.md",
+    "SKILL.md",
+    "lint.json",
+    "meta.json",
+    "templates/CommandPalette.tsx",
+    "templates/HairlinePostFeed.tsx",
+    "templates/ReplyComposerModal.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/SocialStreamShell.tsx",
+    "templates/Sparkline.tsx",
+    "templates/StatusBadge.tsx",
+    "tokens.css",
+    "tokens/figma-variables.json",
+    "tokens/tailwind.css",
+    "tokens/tokens.json"
+  ]
+}

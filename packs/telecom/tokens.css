@@ -1,0 +1,519 @@
+/* Telecom — Global Carrier — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Global Carrier Chapter Palette (Default Light) */
+  --tc-bg: #ffffff;
+  --tc-app-bg: #f4f4f6;
+  --tc-surface: #f4f4f6;
+  --tc-surface-raised: #ffffff;
+  --tc-surface-hover: #eaeaef;
+  --tc-surface-active: #dcdce4;
+  --tc-panel-inset: #ededf1;
+
+  /* Inverted Charcoal Chapter Band Surfaces */
+  --tc-charcoal: #121216;
+  --tc-charcoal-surface: #1b1b21;
+  --tc-charcoal-ink: #ffffff;
+  --tc-charcoal-muted: #c8c8d2;
+  --tc-code-bg: #121216;
+  --tc-code-foreground: #f6f6f8;
+
+  /* Charcoal Ink Hierarchy */
+  --tc-ink: #121216;
+  --tc-ink-secondary: #2e2e36;
+  --tc-muted: #52525c;
+  --tc-faint: #6c6c78;
+
+  /* Decisive Signal Red Primary (#d9001b with #ffffff ink = 5.29:1 AA) */
+  --tc-red: #d9001b;
+  --tc-red-hover: #b00016;
+  --tc-red-active: #8a0011;
+  --tc-red-ink: #ffffff;
+  --tc-link: #b80017;
+
+  /* Operational Carrier SLA Semantics */
+  --tc-optimal: #0f7b4c;
+  --tc-degraded: #9a5b00;
+  --tc-outage: #c80018;
+  --tc-maintenance: #0b5ed7;
+
+  /* Semantic Washes & Crisp Hairline Borders */
+  --tc-red-wash: rgba(217, 0, 27, 0.09);
+  --tc-red-border: rgba(217, 0, 27, 0.38);
+  --tc-optimal-wash: rgba(15, 123, 76, 0.10);
+  --tc-optimal-border: rgba(15, 123, 76, 0.38);
+  --tc-degraded-wash: rgba(154, 91, 0, 0.10);
+  --tc-degraded-border: rgba(154, 91, 0, 0.38);
+  --tc-outage-wash: rgba(200, 0, 24, 0.10);
+  --tc-outage-border: rgba(200, 0, 24, 0.42);
+  --tc-maintenance-wash: rgba(11, 94, 215, 0.10);
+  --tc-maintenance-border: rgba(11, 94, 215, 0.38);
+
+  /* Crisp 1px Architectural Hairlines */
+  --tc-border: #d8d8e0;
+  --tc-border-strong: #121216;
+  --tc-border-charcoal: #2e2e38;
+  --backdrop: rgba(18, 18, 22, 0.62);
+  --tc-shadow-panel: inset 0 1px 0 rgba(255, 255, 255, 0.90);
+  --tc-shadow-drawer: 0 16px 36px rgba(18, 18, 22, 0.20);
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #ffffff;
+  --app-bg: #f4f4f6;
+  --foreground: #121216;
+  --surface: #f4f4f6;
+  --card: #ffffff;
+  --card-foreground: #121216;
+  --popover: #ffffff;
+  --popover-foreground: #121216;
+  --primary: #d9001b;
+  --primary-foreground: #ffffff;
+  --secondary: #121216;
+  --secondary-foreground: #ffffff;
+  --muted: #f4f4f6;
+  --muted-foreground: #52525c;
+  --accent: #d9001b;
+  --accent-foreground: #ffffff;
+  --highlight: #121216;
+  --highlight-foreground: #ffffff;
+  --success: #0f7b4c;
+  --warning: #9a5b00;
+  --destructive: #c80018;
+  --destructive-foreground: #ffffff;
+  --border: #d8d8e0;
+  --input: #52525c;
+  --ring: #d9001b;
+
+  /* Strict 0px Sharp Architectural Geometry */
+  --radius: 0px;
+  --radius-none: 0px;
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+
+  /* Typography */
+  --tc-font-display: var(--font-barlow-condensed, "Barlow Condensed", "Inter", ui-sans-serif, sans-serif);
+  --tc-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --tc-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--tc-font-display);
+  --font-sans: var(--tc-font-sans);
+  --font-mono: var(--tc-font-mono);
+
+  /* Carrier Broadcast & Zero-Bounce Motion Physics */
+  --duration-fast: 110ms;
+  --duration-base: 220ms;
+  --duration-slow: 360ms;
+  --ease-out: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --ease-snappy: cubic-bezier(0.2, 0, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #d9001b;
+  --selection-bg: rgba(217, 0, 27, 0.16);
+  --disabled-opacity: 0.45;
+
+  /* 5-Series Colorblind-Safe Carrier Telemetry Palette */
+  --chart-1: #d9001b;
+  --chart-2: #0f7b4c;
+  --chart-3: #0b5ed7;
+  --chart-4: #9a5b00;
+  --chart-5: #52525c;
+  --chart-grid: rgba(18, 18, 22, 0.12);
+  --chart-axis: #52525c;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f4f4f6;
+  --border-strong: #121216;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Dark Mode Charcoal Surfaces */
+  --tc-bg: #0d0d10;
+  --tc-app-bg: #08080a;
+  --tc-surface: #18181d;
+  --tc-surface-raised: #202028;
+  --tc-surface-hover: #282832;
+  --tc-surface-active: #32323e;
+  --tc-panel-inset: #131318;
+  --tc-charcoal: #08080a;
+  --tc-charcoal-surface: #18181d;
+  --tc-charcoal-ink: #f6f6f8;
+  --tc-charcoal-muted: #a8a8b5;
+  --tc-code-bg: #08080a;
+  --tc-code-foreground: #f6f6f8;
+
+  /* High-Contrast Dark Ink */
+  --tc-ink: #f6f6f8;
+  --tc-ink-secondary: #dedee6;
+  --tc-muted: #a8a8b5;
+  --tc-faint: #848494;
+
+  /* Accessible Signal Rose-Red (#f43f5e with #0d0d10 ink = 5.29:1 AA; hover #fb7185 = 7.21:1 AAA) */
+  --tc-red: #f43f5e;
+  --tc-red-hover: #fb7185;
+  --tc-red-active: #fda4af;
+  --tc-red-ink: #0d0d10;
+  --tc-link: #fb7185;
+
+  /* Dark Carrier SLA Semantics */
+  --tc-optimal: #34d399;
+  --tc-degraded: #fbbf24;
+  --tc-outage: #fb7185;
+  --tc-maintenance: #60a5fa;
+
+  /* Dark Semantic Washes */
+  --tc-red-wash: rgba(244, 63, 94, 0.16);
+  --tc-red-border: rgba(251, 113, 133, 0.44);
+  --tc-optimal-wash: rgba(52, 211, 153, 0.14);
+  --tc-optimal-border: rgba(52, 211, 153, 0.40);
+  --tc-degraded-wash: rgba(251, 191, 36, 0.14);
+  --tc-degraded-border: rgba(251, 191, 36, 0.40);
+  --tc-outage-wash: rgba(251, 113, 133, 0.16);
+  --tc-outage-border: rgba(251, 113, 133, 0.44);
+  --tc-maintenance-wash: rgba(96, 165, 250, 0.14);
+  --tc-maintenance-border: rgba(96, 165, 250, 0.40);
+
+  /* Dark Hairline Borders */
+  --tc-border: #2c2c35;
+  --tc-border-strong: #6c6c7c;
+  --tc-border-charcoal: #2c2c35;
+  --backdrop: rgba(0, 0, 0, 0.76);
+  --tc-shadow-panel: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  --tc-shadow-drawer: 0 20px 44px rgba(0, 0, 0, 0.62);
+
+  /* Complete Semantic UI Bridge (Dark) */
+  --background: #0d0d10;
+  --app-bg: #08080a;
+  --foreground: #f6f6f8;
+  --surface: #18181d;
+  --card: #18181d;
+  --card-foreground: #f6f6f8;
+  --popover: #202028;
+  --popover-foreground: #f6f6f8;
+  --primary: #f43f5e;
+  --primary-foreground: #0d0d10;
+  --secondary: #f6f6f8;
+  --secondary-foreground: #0d0d10;
+  --muted: #18181d;
+  --muted-foreground: #a8a8b5;
+  --accent: #f43f5e;
+  --accent-foreground: #0d0d10;
+  --highlight: #f6f6f8;
+  --highlight-foreground: #0d0d10;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #0d0d10;
+  --border: #2c2c35;
+  --input: #525260;
+  --ring: #f43f5e;
+
+  --focus-ring: #f43f5e;
+  --selection-bg: rgba(244, 63, 94, 0.24);
+
+  /* Dark 5-Series Telemetry Palette */
+  --chart-1: #f43f5e;
+  --chart-2: #34d399;
+  --chart-3: #60a5fa;
+  --chart-4: #fbbf24;
+  --chart-5: #a8a8b5;
+  --chart-grid: rgba(246, 246, 248, 0.14);
+  --chart-axis: #a8a8b5;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #18181d;
+  --border-strong: #6c6c7c;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Carrier Typography & Surface Primitives */
+.tc-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tc-display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.015em;
+  line-height: 0.94;
+}
+
+.tc-subdisplay {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  letter-spacing: -0.015em;
+  line-height: 1.18;
+}
+
+.tc-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tc-tile {
+  position: relative;
+  isolation: isolate;
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: 0px;
+}
+
+.tc-chapter-red {
+  background-color: var(--tc-red);
+  color: var(--tc-red-ink);
+  border-radius: 0px;
+}
+
+.tc-chapter-dark {
+  background-color: var(--tc-charcoal);
+  color: var(--tc-charcoal-ink);
+  border-radius: 0px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.tc-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1px solid var(--primary);
+  border-radius: 0px;
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 700;
+  font-size: 13.5px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transition: background-color var(--duration-fast) var(--ease-snappy),
+    color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.tc-btn-primary:hover:not(:disabled) {
+  background-color: var(--tc-red-hover);
+  border-color: var(--tc-red-hover);
+}
+
+.tc-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1px solid var(--secondary);
+  border-radius: 0px;
+  background-color: var(--secondary);
+  color: var(--secondary-foreground);
+  font-weight: 700;
+  font-size: 13.5px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transition: background-color var(--duration-fast) var(--ease-snappy),
+    color var(--duration-fast) var(--ease-snappy);
+}
+
+.tc-btn-secondary:hover:not(:disabled) {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.tc-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--tc-border-strong);
+  border-radius: 0px;
+  background-color: transparent;
+  color: var(--foreground);
+  font-weight: 600;
+  font-size: 13.5px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  transition: background-color var(--duration-fast) var(--ease-snappy),
+    color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.tc-btn-outline:hover:not(:disabled) {
+  background-color: var(--foreground);
+  color: var(--background);
+}
+
+/* 5 Registered Carrier Motion Primitives */
+@keyframes tcChapterBandSlide {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes tcSignalBarCalibrate {
+  from {
+    transform: scaleX(0.08);
+    opacity: 0.65;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes tcCtaInvertSnap {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(2px, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes tcAccordionCrispOpen {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes tcMetricTickIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes tcSignalBeacon {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.tc-chapter-slide {
+  animation: tcChapterBandSlide var(--duration-base) var(--ease-out) both;
+}
+
+.tc-signal-bar {
+  transform-origin: left center;
+  animation: tcSignalBarCalibrate var(--duration-slow) var(--ease-out) both;
+}
+
+.tc-cta-snap:active {
+  animation: tcCtaInvertSnap var(--duration-fast) var(--ease-snappy);
+}
+
+.tc-accordion-open {
+  animation: tcAccordionCrispOpen var(--duration-base) var(--ease-snappy) both;
+}
+
+.tc-metric-tick {
+  animation: tcMetricTickIn var(--duration-base) var(--ease-out) both;
+}
+
+.tc-signal-beacon {
+  animation: tcSignalBeacon 1.8s var(--ease-out) infinite;
+}
+
+[data-offscreen="true"] .tc-signal-beacon,
+[data-offscreen="true"].tc-signal-beacon {
+  animation-play-state: paused;
+}
+
+/* Progressive JS-Safe Scroll Reveal */
+.tc-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .tc-reveal {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition: opacity var(--duration-base) var(--ease-out) var(--reveal-delay, 0ms),
+    transform var(--duration-base) var(--ease-out) var(--reveal-delay, 0ms);
+}
+
+.js-ready .tc-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Reduced Motion, No-JS Safety & High Contrast */
+@media (prefers-reduced-motion: reduce) {
+  .tc-chapter-slide,
+  .tc-signal-bar,
+  .tc-cta-snap,
+  .tc-accordion-open,
+  .tc-metric-tick,
+  .tc-signal-beacon {
+    animation: none !important;
+  }
+
+  .js-ready .tc-reveal,
+  .js-ready .tc-reveal.is-in {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+@media (scripting: none) {
+  .tc-reveal,
+  .tc-chapter-slide,
+  .tc-metric-tick {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .tc-tile,
+  .tc-chapter-dark,
+  .tc-chapter-red,
+  .tc-btn-primary,
+  .tc-btn-secondary,
+  .tc-btn-outline {
+    border: 1px solid CanvasText;
+    forced-color-adjust: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

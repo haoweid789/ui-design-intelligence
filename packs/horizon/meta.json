@@ -1,0 +1,118 @@
+{
+  "id": "horizon",
+  "name": "Horizon — Optics & Drones",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "hardware-optics",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Precision aerial robotics and cinema camera storefront with crisp studio product tiles, engineering-blue pills, tight Inter telemetry, and lens spec sheets.",
+  "supports": [
+    "landing",
+    "storefront",
+    "workspace",
+    "dashboard",
+    "comparison",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f5f6f8",
+    "ink": "#14171c",
+    "accent": "#0066cc",
+    "highlight": "#14171c"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables horizon glide, telemetry pulses, and reveal transforms while keeping all imagery and specs visible",
+    "keyboardNav": "Tab-navigable spec comparators, capture-phase Esc closing dropdowns before command palettes, Cmd/Ctrl+K quick jump, focus-visible engineering-blue rings"
+  },
+  "motionProfile": [
+    "horizon-level-glide",
+    "tile-studio-lift",
+    "spec-bar-calibrate",
+    "pill-blue-press",
+    "telemetry-pulse"
+  ],
+  "recommendedFor": [
+    "Aerial cinema drones, gimbals, and optical hardware storefronts",
+    "Precision robotics product comparison and spec sheets",
+    "Flight telemetry dashboards and firmware release portals",
+    "Hardware care plans, studio kit configurators, and field documentation"
+  ],
+  "keywords": [
+    "horizon",
+    "optics",
+    "drones",
+    "cinema",
+    "camera",
+    "gimbal",
+    "hardware",
+    "robotics",
+    "telemetry",
+    "storefront",
+    "studio",
+    "light",
+    "engineering-blue",
+    "comparison",
+    "firmware"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/OpticsStoreShell.tsx",
+    "templates/FlightTelemetryPanel.tsx",
+    "templates/GimbalSpecComparator.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.5rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/horizon-hero.webp"
+  }
+}

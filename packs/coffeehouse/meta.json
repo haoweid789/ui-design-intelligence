@@ -1,0 +1,118 @@
+{
+  "id": "coffeehouse",
+  "name": "Coffeehouse — Craft Retail",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "retail-food",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Warm cream retail flagship built on a four-tier earth-green palette, friendly rounded menu cards, interactive roast/drink customizers, and loyalty star tiers.",
+  "supports": [
+    "landing",
+    "retail",
+    "menu-customizer",
+    "loyalty",
+    "commerce",
+    "forms",
+    "settings",
+    "docs",
+    "auth"
+  ],
+  "palette": {
+    "background": "#f7f5f0",
+    "surface": "#ffffff",
+    "ink": "#1e3932",
+    "accent": "#00754a",
+    "highlight": "#cba258"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1360px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce halts star meter fills, badge pops, and card reveals while preserving instant visibility",
+    "keyboardNav": "Full arrow-key listbox selects, Cmd/Ctrl+K command palette with nested Escape, tactile 50px pill buttons with 2px forest focus rings"
+  },
+  "motionProfile": [
+    "star-meter-fill",
+    "menu-card-rise",
+    "pill-toggle-spring",
+    "bag-badge-pop",
+    "warm-fade-in"
+  ],
+  "recommendedFor": [
+    "Artisanal coffee roasteries, specialty cafés, and beverage retail flagships",
+    "Interactive food & drink mobile ordering customizers with calorie/price telemetry",
+    "Loyalty star rewards programs, tier progress trackers, and subscription clubs",
+    "Warm editorial hospitality commerce storefronts with photographic hero bands"
+  ],
+  "keywords": [
+    "coffeehouse",
+    "retail",
+    "food",
+    "coffee",
+    "cafe",
+    "hospitality",
+    "botanical",
+    "earth-green",
+    "cream",
+    "loyalty",
+    "rewards",
+    "menu",
+    "commerce",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/FlagshipRetailShell.tsx",
+    "templates/RoastMenuCustomizer.tsx",
+    "templates/RewardsTierMeter.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.75rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/coffeehouse-hero.webp"
+  }
+}

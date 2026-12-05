@@ -1,0 +1,116 @@
+{
+  "id": "payflow",
+  "name": "Payflow — Global Payments",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "fintech-payments",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "1rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/payflow-hero.webp"
+  },
+  "tagline": "Monochrome-first digital payments network with colossal display headlines, warm cream orbital pill cards, instant peer-to-peer sends, and full-bleed color moments.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#faf7f2",
+    "surface": "#ffffff",
+    "ink": "#111111",
+    "accent": "#111111",
+    "highlight": "#ea580c"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1360px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (17.67:1 AAA #111111 on #faf7f2 cream, 18.88:1 AAA #ffffff on #111111 capsule CTA, 5.30:1 AA #111111 on #ea580c orbital highlight, 4.85:1 AA #c2410c signal text on #faf7f2, 17.65:1 AAA #faf7f2 on #121110 dark, 8.78:1 AAA #121110 on #f59e0b dark primary)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables orbital pill slides, headline bold rises, wallet card fanning, send confirmation pops, band reveals, and orbital telemetry pulses",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K global payments command palette with ArrowUp/ArrowDown/Enter and nested Escape, keyboard-accessible wallet & recipient filters, and focus-restoring receipt drawers"
+  },
+  "motionProfile": [
+    "orbital-pill-slide",
+    "headline-bold-rise",
+    "wallet-card-fan",
+    "send-confirm-pop",
+    "band-color-reveal"
+  ],
+  "recommendedFor": [
+    "Global consumer digital wallets, instant peer-to-peer sends, and group bill-split experiences",
+    "Card network flagships, merchant checkout pricing hubs, and cross-border payment portals",
+    "Editorial fintech campaigns with colossal weight-800 display typography and full-bleed contrast bands",
+    "Wallet activity ledgers, instant fee calculators, and multi-currency payout apps"
+  ],
+  "keywords": [
+    "payflow",
+    "global-payments",
+    "fintech-payments",
+    "digital-wallet",
+    "peer-to-peer",
+    "bill-split",
+    "orbital-cards",
+    "warm-cream",
+    "monochrome-pill",
+    "poster-typography",
+    "checkout",
+    "merchant-fees",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/PaymentsNetworkShell.tsx",
+    "templates/OrbitalCardWallet.tsx",
+    "templates/InstantSendWidget.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

@@ -1,0 +1,486 @@
+/* Synthesizer — AI Voice Lab — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Core Dark Cinematic Obsidian Voice Studio Palette (Default Dark) */
+  --sy-bg: #0c0c0e;
+  --sy-app-bg: #08080a;
+  --sy-surface: #16161a;
+  --sy-surface-raised: #1f1f25;
+  --sy-surface-hover: #26262e;
+  --sy-surface-active: #2e2e38;
+  --sy-panel-inset: #111115;
+  --sy-code-bg: #09090c;
+  --sy-code-foreground: #ececf0;
+  --sy-code-muted: #9898a6;
+  --sy-code-border: #26262e;
+
+  /* Editorial Ivory Ink Hierarchy */
+  --sy-ink: #f5f5f7;
+  --sy-ink-secondary: #d2d2da;
+  --sy-muted: #9c9ca8;
+  --sy-faint: #70707c;
+
+  /* Inverted Ivory Pill Primary CTA & Acoustic Sky Highlight */
+  --sy-primary: #f5f5f7;
+  --sy-primary-hover: #ffffff;
+  --sy-primary-ink: #0c0c0e;
+  --sy-accent: #f5f5f7;
+  --sy-accent-ink: #0c0c0e;
+  --sy-highlight: #38bdf8;
+  --sy-highlight-ink: #0c0c0e;
+  --sy-emerald: #34d399;
+  --sy-amber: #fbbf24;
+  --sy-violet: #c4b5fd;
+  --sy-crimson: #fb7185;
+
+  /* Purely Atmospheric Low-Opacity Radial Halo Stops */
+  --sy-orb-mint: rgba(167, 229, 211, 0.11);
+  --sy-orb-peach: rgba(244, 197, 168, 0.09);
+  --sy-orb-lavender: rgba(200, 184, 224, 0.10);
+  --sy-orb-sky: rgba(56, 189, 248, 0.12);
+
+  /* Tinted Semantic Badge & Channel Washes */
+  --sy-sky-wash: rgba(56, 189, 248, 0.14);
+  --sy-sky-border: rgba(56, 189, 248, 0.36);
+  --sy-emerald-wash: rgba(52, 211, 153, 0.14);
+  --sy-emerald-border: rgba(52, 211, 153, 0.34);
+  --sy-amber-wash: rgba(251, 191, 36, 0.14);
+  --sy-amber-border: rgba(251, 191, 36, 0.34);
+  --sy-violet-wash: rgba(196, 181, 253, 0.14);
+  --sy-violet-border: rgba(196, 181, 253, 0.34);
+  --sy-crimson-wash: rgba(251, 113, 133, 0.14);
+  --sy-crimson-border: rgba(251, 113, 133, 0.36);
+
+  /* Specular Top Hairlines & Studio Elevation */
+  --sy-border: #26262e;
+  --sy-border-strong: #3b3b47;
+  --sy-border-subtle: #1c1c22;
+  --backdrop: rgba(6, 6, 8, 0.78);
+  --sy-shadow-deck: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 16px 40px rgba(0, 0, 0, 0.48);
+  --sy-shadow-panel: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 8px 24px rgba(0, 0, 0, 0.36);
+  --sy-shadow-drawer: 0 24px 64px rgba(0, 0, 0, 0.72), 0 0 0 1px #3b3b47;
+  --sy-sky-glow: 0 0 0 1px rgba(56, 189, 248, 0.45), 0 0 24px rgba(56, 189, 248, 0.2);
+  --sy-stage-glow:
+    radial-gradient(46% 38% at 18% 8%, var(--sy-orb-sky) 0%, transparent 72%),
+    radial-gradient(40% 34% at 84% 12%, var(--sy-orb-lavender) 0%, transparent 72%);
+  --sy-focus-glow: 0 0 0 2px #0c0c0e, 0 0 0 4px #38bdf8;
+
+  /* Complete Semantic UI Bridge (Dark Default) */
+  --background: #0c0c0e;
+  --app-bg: #08080a;
+  --foreground: #f5f5f7;
+  --surface: #16161a;
+  --card: #16161a;
+  --card-foreground: #f5f5f7;
+  --popover: #1f1f25;
+  --popover-foreground: #f5f5f7;
+  --primary: #f5f5f7;
+  --primary-foreground: #0c0c0e;
+  --secondary: #1f1f25;
+  --secondary-foreground: #f5f5f7;
+  --muted: #1b1b21;
+  --muted-foreground: #9c9ca8;
+  --accent: #f5f5f7;
+  --accent-foreground: #0c0c0e;
+  --highlight: #38bdf8;
+  --highlight-foreground: #0c0c0e;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #0c0c0e;
+  --border: #26262e;
+  --input: #3b3b47;
+  --ring: #38bdf8;
+
+  /* Rounded 0.75rem Studio Geometry + Pill Primary CTAs */
+  --radius: 0.75rem;
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --sy-font-display: var(--font-instrument-serif, "Instrument Serif", Georgia, "Times New Roman", serif);
+  --sy-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --sy-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--sy-font-display);
+  --font-sans: var(--sy-font-sans);
+  --font-mono: var(--sy-font-mono);
+
+  /* Calibrated Acoustic Studio Motion Physics */
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snappy: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.33, 1, 0.68, 1);
+
+  /* Interactive States */
+  --focus-ring: #38bdf8;
+  --selection-bg: rgba(56, 189, 248, 0.24);
+  --disabled-opacity: 0.46;
+
+  /* 5-Series Acoustic Telemetry Palette */
+  --chart-1: #38bdf8;
+  --chart-2: #f5f5f7;
+  --chart-3: #34d399;
+  --chart-4: #fbbf24;
+  --chart-5: #c4b5fd;
+  --chart-grid: rgba(245, 245, 247, 0.09);
+  --chart-axis: #9c9ca8;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1b1b21;
+  --border-strong: #3b3b47;
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Warm Gallery Studio Paper Light Companion */
+  --sy-bg: #fafaf9;
+  --sy-app-bg: #f2f2ef;
+  --sy-surface: #ffffff;
+  --sy-surface-raised: #f7f7f5;
+  --sy-surface-hover: #efefec;
+  --sy-surface-active: #e6e6e1;
+  --sy-panel-inset: #f4f4f1;
+  --sy-code-bg: #121216;
+  --sy-code-foreground: #f5f5f7;
+  --sy-code-muted: #9c9ca8;
+  --sy-code-border: #26262e;
+
+  /* Warm Charcoal-Obsidian Ink Hierarchy */
+  --sy-ink: #101014;
+  --sy-ink-secondary: #383842;
+  --sy-muted: #555562;
+  --sy-faint: #737382;
+
+  /* Near-Black Ink Pill Primary CTA & Deep Acoustic Sky Highlight */
+  --sy-primary: #101014;
+  --sy-primary-hover: #23232b;
+  --sy-primary-ink: #ffffff;
+  --sy-accent: #101014;
+  --sy-accent-ink: #ffffff;
+  --sy-highlight: #0369a1;
+  --sy-highlight-ink: #ffffff;
+  --sy-emerald: #047857;
+  --sy-amber: #b45309;
+  --sy-violet: #6d28d9;
+  --sy-crimson: #be123c;
+
+  /* Soft Pastel Atmospheric Orbs on Paper */
+  --sy-orb-mint: rgba(167, 229, 211, 0.34);
+  --sy-orb-peach: rgba(244, 197, 168, 0.28);
+  --sy-orb-lavender: rgba(200, 184, 224, 0.26);
+  --sy-orb-sky: rgba(168, 200, 232, 0.32);
+
+  /* Light Tinted Semantic Washes */
+  --sy-sky-wash: rgba(3, 105, 161, 0.09);
+  --sy-sky-border: rgba(3, 105, 161, 0.28);
+  --sy-emerald-wash: rgba(4, 120, 87, 0.09);
+  --sy-emerald-border: rgba(4, 120, 87, 0.28);
+  --sy-amber-wash: rgba(180, 83, 9, 0.09);
+  --sy-amber-border: rgba(180, 83, 9, 0.28);
+  --sy-violet-wash: rgba(109, 40, 217, 0.09);
+  --sy-violet-border: rgba(109, 40, 217, 0.28);
+  --sy-crimson-wash: rgba(190, 18, 60, 0.09);
+  --sy-crimson-border: rgba(190, 18, 60, 0.30);
+
+  /* Light Hairlines & Soft Gallery Depth */
+  --sy-border: #e4e4e0;
+  --sy-border-strong: #c8c8c0;
+  --sy-border-subtle: #eeeeea;
+  --backdrop: rgba(16, 16, 20, 0.45);
+  --sy-shadow-deck: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 10px 28px rgba(16, 16, 20, 0.07);
+  --sy-shadow-panel: 0 1px 2px rgba(16, 16, 20, 0.04), 0 6px 18px rgba(16, 16, 20, 0.04);
+  --sy-shadow-drawer: 0 20px 50px rgba(16, 16, 20, 0.16), 0 0 0 1px #d6d6cf;
+  --sy-sky-glow: 0 0 0 1px rgba(3, 105, 161, 0.28), 0 6px 18px rgba(3, 105, 161, 0.12);
+  --sy-stage-glow:
+    radial-gradient(44% 36% at 16% 10%, var(--sy-orb-mint) 0%, transparent 70%),
+    radial-gradient(38% 32% at 86% 12%, var(--sy-orb-peach) 0%, transparent 70%);
+  --sy-focus-glow: 0 0 0 2px #fafaf9, 0 0 0 4px #0369a1;
+
+  /* Semantic UI Bridge (Light) */
+  --background: #fafaf9;
+  --app-bg: #f2f2ef;
+  --foreground: #101014;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #101014;
+  --popover: #ffffff;
+  --popover-foreground: #101014;
+  --primary: #101014;
+  --primary-foreground: #ffffff;
+  --secondary: #efefec;
+  --secondary-foreground: #101014;
+  --muted: #f2f2ef;
+  --muted-foreground: #555562;
+  --accent: #101014;
+  --accent-foreground: #ffffff;
+  --highlight: #0369a1;
+  --highlight-foreground: #ffffff;
+  --success: #047857;
+  --warning: #b45309;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #e4e4e0;
+  --input: #c8c8c0;
+  --ring: #0369a1;
+
+  /* Light Interactive States */
+  --focus-ring: #0369a1;
+  --selection-bg: rgba(3, 105, 161, 0.15);
+
+  /* Light 5-Series Telemetry Palette */
+  --chart-1: #0369a1;
+  --chart-2: #101014;
+  --chart-3: #047857;
+  --chart-4: #b45309;
+  --chart-5: #6d28d9;
+  --chart-grid: rgba(16, 16, 20, 0.08);
+  --chart-axis: #555562;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f2f2ef;
+  --border-strong: #c8c8c0;
+  --disabled-opacity: 0.45;
+}
+
+/* Structural & Typographic Primitives */
+.sy-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sy-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.06;
+}
+
+.sy-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.sy-stage {
+  background-color: var(--background);
+  background-image: var(--sy-stage-glow);
+}
+
+.sy-deck {
+  background-color: var(--surface);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--sy-shadow-deck);
+}
+
+.sy-panel {
+  background-color: var(--surface);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--sy-shadow-panel);
+}
+
+.sy-btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy),
+    opacity var(--duration-fast) var(--ease-snappy);
+}
+
+.sy-btn-pill:hover {
+  background-color: var(--sy-primary-hover);
+}
+
+.sy-btn-pill:active {
+  transform: scale(0.975);
+}
+
+.sy-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--input);
+  background-color: transparent;
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.sy-btn-outline:hover {
+  background-color: var(--sy-surface-hover);
+  border-color: var(--highlight);
+}
+
+/* Progressive Scroll Reveal (No-JS Safe) */
+html.js-ready .sy-reveal {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--sy-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .sy-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (scripting: none) {
+  .sy-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Signature Synthesizer Motion Keyframes (5 Compositor-Only Primitives) */
+@keyframes syWaveformOscillate {
+  0% {
+    transform: scaleY(0.38);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(0.54);
+    opacity: 0.85;
+  }
+}
+
+@keyframes syPlayheadSmoothFlow {
+  from {
+    opacity: 0;
+    transform: translate3d(-6px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes sySliderDetentSnap {
+  0% {
+    transform: scale(0.92);
+  }
+  60% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes syVoiceCardLift {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes syPillInvertPress {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.96);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.sy-waveform-bar {
+  transform-origin: center bottom;
+  animation: syWaveformOscillate 1.2s var(--ease-smooth) infinite alternate;
+}
+
+.sy-playhead-in {
+  animation: syPlayheadSmoothFlow 260ms var(--ease-out) both;
+}
+
+.sy-detent-snap {
+  animation: sySliderDetentSnap 180ms var(--ease-snappy) both;
+}
+
+.sy-voice-lift {
+  animation: syVoiceCardLift 240ms var(--ease-out) both;
+}
+
+.sy-pill-press:active {
+  animation: syPillInvertPress 150ms var(--ease-snappy);
+}
+
+/* Offscreen Animation Pause Guard */
+[data-offscreen="true"],
+[data-offscreen="true"] * {
+  animation-play-state: paused !important;
+}
+
+/* Strict Reduced-Motion Compliance */
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .sy-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .sy-waveform-bar,
+  .sy-playhead-in,
+  .sy-detent-snap,
+  .sy-voice-lift,
+  .sy-pill-press {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Forced Colors / High Contrast Support */
+@media (forced-colors: active) {
+  .sy-deck,
+  .sy-panel,
+  .sy-btn-pill,
+  .sy-btn-outline {
+    border: 1px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

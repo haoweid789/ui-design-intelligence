@@ -1,0 +1,121 @@
+{
+  "id": "monograph",
+  "name": "Monograph — Plain-Text DB",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-manual",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Plain-text engineering manual look with 0px sharp geometry, single-size IBM Plex Mono typography, crisp ASCII topology boxes, and restrained orange markers.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f5f5f4",
+    "ink": "#111111",
+    "accent": "#c2410c",
+    "highlight": "#111111"
+  },
+  "typography": {
+    "sans": "IBM Plex Mono",
+    "mono": "IBM Plex Mono",
+    "display": "IBM Plex Mono"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1088px",
+    "appContainer": "1360px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables horizontal rule draws, ASCII line fades, cursor block blink, and scroll reveals",
+    "keyboardNav": "Esc closes command palette and custom select dropdowns in capture order, Cmd/Ctrl+K opens branch manual palette, focus-visible burnt-orange rings"
+  },
+  "motionProfile": [
+    "rule-draw-horizontal",
+    "ascii-line-fade",
+    "spec-row-snap",
+    "cursor-block-blink",
+    "tab-underline-shift"
+  ],
+  "recommendedFor": [
+    "Serverless database consoles and schema branching platforms",
+    "Plain-text engineering manuals and reference documentation hubs",
+    "Developer infrastructure tools and CLI-first control planes",
+    "Query diagnostics, DDL diffing, and replication monitors"
+  ],
+  "keywords": [
+    "database",
+    "sql",
+    "branching",
+    "manual",
+    "monospace",
+    "plain-text",
+    "ascii",
+    "devtools",
+    "sharp",
+    "0px",
+    "schema",
+    "ddl",
+    "orange",
+    "minimalist",
+    "engineering",
+    "docs",
+    "dashboard",
+    "saas"
+  ],
+  "files": [
+    "ACCESSIBILITY.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "CHANGELOG.md",
+    "CHECKLIST.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "DESIGN.md",
+    "EVALS.md",
+    "LICENSE.md",
+    "MOTION.md",
+    "NOTICE.md",
+    "README.md",
+    "SKILL.md",
+    "lint.json",
+    "meta.json",
+    "templates/AsciiTopologyCard.tsx",
+    "templates/BranchSchemaDiffTable.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/ManualInfraShell.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx",
+    "templates/StatusBadge.tsx",
+    "tokens.css",
+    "tokens/figma-variables.json",
+    "tokens/tailwind.css",
+    "tokens/tokens.json"
+  ],
+  "radius": "0px",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/monograph-hero.webp"
+  }
+}

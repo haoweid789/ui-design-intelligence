@@ -1,0 +1,118 @@
+{
+  "id": "letterpress",
+  "name": "Letterpress — Editorial Docs",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "productivity-editorial",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Expressive single-page editorial letter and pastel document studio pairing warm Instrument Serif headlines, yellow highlighter washes, and human calm.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#fbf8f1",
+    "surface": "#ffffff",
+    "ink": "#1f1d1a",
+    "accent": "#1d4ed8",
+    "highlight": "#fde047"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Instrument Serif"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1080px",
+    "appContainer": "1320px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display; dark ink locked on yellow highlighter wash)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables marker sweeps, signature strokes, and sheet settle transitions",
+    "keyboardNav": "Cmd/Ctrl+K opens CommandPalette, ArrowUp/Down and Home/End navigate lists, capture-phase Escape closes select menus before dialogs, cobalt focus rings"
+  },
+  "motionProfile": [
+    "marker-highlight-draw",
+    "page-card-settle",
+    "signature-stroke-trace",
+    "pastel-band-fade",
+    "note-drawer-slide"
+  ],
+  "recommendedFor": [
+    "Long-form editorial project letters, company memos, and team check-in studios",
+    "Calm asynchronous document workspaces with pastel paper stock differentiation",
+    "Manifesto landing pages, release letters, and annotated customer quote walls",
+    "Knowledge archives, handbook portals, and low-noise collaborative writing tools"
+  ],
+  "keywords": [
+    "letterpress",
+    "editorial",
+    "docs",
+    "letter",
+    "paper",
+    "pastel",
+    "highlighter",
+    "serif",
+    "instrument-serif",
+    "calm",
+    "writing",
+    "check-in",
+    "archive",
+    "memo",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/EditorialDocShell.tsx",
+    "templates/HighlightLetterCard.tsx",
+    "templates/ProjectCheckinFeed.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.5rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/letterpress-hero.webp"
+  }
+}

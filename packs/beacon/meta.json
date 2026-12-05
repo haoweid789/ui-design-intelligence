@@ -1,0 +1,118 @@
+{
+  "id": "beacon",
+  "name": "Beacon — Glass Launcher",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "developer-tool",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Frosted obsidian launcher system crafted for command palettes, extensions, and hotkey workflows.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#07080a",
+    "surface": "#111215",
+    "ink": "#ffffff",
+    "accent": "#ff6363",
+    "highlight": "#58a6ff"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1152px",
+    "appContainer": "1280px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables launcher scale, keycap snap, and beam pulse",
+    "keyboardNav": "Cmd+Space launcher, Arrow keys navigate commands, Esc clears filters or closes dialogs, focus-visible crimson rings"
+  },
+  "motionProfile": [
+    "launcher-pop-in",
+    "crimson-beam-pulse",
+    "keycap-snap",
+    "extension-hover-lift",
+    "scroll-settle-reveal"
+  ],
+  "recommendedFor": [
+    "Desktop productivity tools & command launchers",
+    "Extension marketplaces & plugin directories",
+    "Developer utilities & keyboard-first apps",
+    "Dark-mode AI assistants & quick-action overlays"
+  ],
+  "keywords": [
+    "beacon",
+    "launcher",
+    "glass",
+    "frosted",
+    "obsidian",
+    "crimson",
+    "red",
+    "dark",
+    "hotkey",
+    "shortcut",
+    "extensions",
+    "command",
+    "desktop",
+    "developer",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ScrollReveal.tsx",
+    "templates/GlassLauncher.tsx",
+    "templates/ExtensionCard.tsx",
+    "templates/ProPricingGlass.tsx",
+    "templates/HotkeyChord.tsx",
+    "templates/Sparkline.tsx",
+    "templates/StatusBadge.tsx"
+  ],
+  "radius": "0.75rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/beacon-hero.webp"
+  }
+}

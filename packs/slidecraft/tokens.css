@@ -1,0 +1,438 @@
+/* uikit-slidecraft v2.2.0 — Slidecraft AI Decks Design Tokens, Surfaces & Motion Primitives
+ * Starry twilight-navy (#0c1024) canvas, 16px rounded deck cards (#161c3a),
+ * luminous sky (#38bdf8) primary paired with deep #081521 ink (8.60:1 AAA),
+ * soft lavender (#a78bfa) highlights, full Dark/Light dual-mode parity,
+ * and compositor-only GPU motion keyframes.
+ */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Core Twilight Studio Palette */
+  --sc-bg: #0c1024;
+  --sc-app-bg: #090c1c;
+  --sc-surface: #161c3a;
+  --sc-surface-elevated: #1e264d;
+  --sc-surface-glass: rgba(22, 28, 58, 0.82);
+  --sc-surface-hover: rgba(245, 247, 255, 0.07);
+  --sc-surface-active: rgba(56, 189, 248, 0.16);
+  --sc-ink: #f5f7ff;
+  --sc-ink-secondary: #d2dcf2;
+  --sc-ink-muted: #a9b7d6;
+  --sc-ink-faint: #7d8eb3;
+  --sc-border: rgba(186, 206, 255, 0.16);
+  --sc-border-strong: rgba(186, 206, 255, 0.30);
+  --sc-border-top: rgba(255, 255, 255, 0.18);
+
+  /* Luminous Sky & Lavender Accents */
+  --sc-sky: #38bdf8;
+  --sc-sky-hover: #60ccf9;
+  --sc-sky-ink: #081521;
+  --sc-lavender: #a78bfa;
+  --sc-lavender-soft: rgba(167, 139, 250, 0.18);
+  --sc-lavender-ink: #c4b5fd;
+  --sc-emerald: #4ade80;
+  --sc-amber: #fbbf24;
+  --sc-rose: #fb7185;
+
+  /* Twilight Atmosphere & Specular Elevation */
+  --sc-sky-horizon: radial-gradient(85% 65% at 50% 0%, rgba(56, 189, 248, 0.20) 0%, rgba(167, 139, 250, 0.10) 44%, rgba(12, 16, 36, 0) 100%);
+  --sc-deck-gradient-twilight: linear-gradient(155deg, #161c3a 0%, #10254a 52%, #1d3668 100%);
+  --sc-deck-gradient-dawn: linear-gradient(155deg, #1b2448 0%, #243b6b 55%, #1e4d7a 100%);
+  --sc-deck-gradient-nebula: linear-gradient(155deg, #1a183c 0%, #2a245c 55%, #1c3460 100%);
+  --sc-deck-gradient-ice: linear-gradient(155deg, #11223d 0%, #153559 55%, #12486b 100%);
+  --sc-specular: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  --sc-shadow-card: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 18px 42px rgba(4, 7, 18, 0.50);
+  --sc-shadow-stage: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 26px 64px rgba(3, 6, 16, 0.64);
+  --sc-shadow-pill: 0 8px 24px rgba(56, 189, 248, 0.24);
+  --sc-topbar-bg: rgba(12, 16, 36, 0.84);
+  --sc-backdrop: rgba(6, 9, 22, 0.74);
+
+  /* Semantic Status Washes */
+  --accent-wash: rgba(56, 189, 248, 0.16);
+  --success: #4ade80;
+  --success-wash: rgba(74, 222, 128, 0.15);
+  --success-border: rgba(74, 222, 128, 0.34);
+  --warning: #fbbf24;
+  --warning-wash: rgba(251, 191, 36, 0.15);
+  --warning-border: rgba(251, 191, 36, 0.34);
+  --destructive-wash: rgba(251, 113, 133, 0.15);
+  --destructive-border: rgba(251, 113, 133, 0.34);
+  --highlight-wash: rgba(167, 139, 250, 0.16);
+  --highlight-border: rgba(167, 139, 250, 0.34);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --bg: #0c1024;
+  --background: #0c1024;
+  --app-bg: #090c1c;
+  --foreground: #f5f7ff;
+  --surface: #161c3a;
+  --card: #161c3a;
+  --card-foreground: #f5f7ff;
+  --popover: #1e264d;
+  --popover-foreground: #f5f7ff;
+  --primary: #38bdf8;
+  --primary-foreground: #081521;
+  --secondary: #1e264d;
+  --secondary-foreground: #f5f7ff;
+  --ink: #f5f7ff;
+  --muted: #1b2245;
+  --muted-foreground: #a9b7d6;
+  --accent: #38bdf8;
+  --accent-foreground: #081521;
+  --highlight: #a78bfa;
+  --highlight-foreground: #0c1024;
+  --danger: #fb7185;
+  --destructive: #fb7185;
+  --destructive-foreground: #0c1024;
+  --border: rgba(186, 206, 255, 0.16);
+  --input: rgba(186, 206, 255, 0.24);
+  --ring: #38bdf8;
+
+  /* Geometry */
+  --radius: 1rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --sc-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --sc-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+  --font-sans: var(--sc-font-sans);
+  --font-mono: var(--sc-font-mono);
+  --font-display: var(--sc-font-sans);
+
+  /* Motion Tokens */
+  --sc-ease-glide: cubic-bezier(0.22, 1, 0.36, 1);
+  --sc-ease-snap: cubic-bezier(0.16, 1, 0.3, 1);
+  --sc-ease-lift: cubic-bezier(0.34, 1.45, 0.64, 1);
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --duration-slow: 440ms;
+  --ease-out: var(--sc-ease-glide);
+
+  /* Interactive States */
+  --focus-ring: #38bdf8;
+  --selection-bg: rgba(56, 189, 248, 0.28);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Deck Analytics Palette */
+  --chart-1: #38bdf8;
+  --chart-2: #a78bfa;
+  --chart-3: #4ade80;
+  --chart-4: #fbbf24;
+  --chart-5: #fb7185;
+  --chart-grid: rgba(186, 206, 255, 0.10);
+  --chart-axis: #a9b7d6;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1b2245;
+  --border-strong: rgba(186, 206, 255, 0.30);
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Light Sky-Paper Studio Palette */
+  --sc-bg: #f7f9ff;
+  --sc-app-bg: #eef3fe;
+  --sc-surface: #ffffff;
+  --sc-surface-elevated: #f0f5ff;
+  --sc-surface-glass: rgba(255, 255, 255, 0.88);
+  --sc-surface-hover: rgba(17, 22, 43, 0.05);
+  --sc-surface-active: rgba(3, 105, 161, 0.10);
+  --sc-ink: #11162b;
+  --sc-ink-secondary: #2c3554;
+  --sc-ink-muted: #4d5878;
+  --sc-ink-faint: #677294;
+  --sc-border: rgba(17, 22, 43, 0.12);
+  --sc-border-strong: rgba(17, 22, 43, 0.24);
+  --sc-border-top: rgba(255, 255, 255, 0.92);
+
+  /* Light-Calibrated Accessible Accents (5.93:1 AA & 7.10:1 AAA on white) */
+  --sc-sky: #0369a1;
+  --sc-sky-hover: #075985;
+  --sc-sky-ink: #ffffff;
+  --sc-lavender: #6d28d9;
+  --sc-lavender-soft: rgba(109, 40, 217, 0.10);
+  --sc-lavender-ink: #5b21b6;
+  --sc-emerald: #15803d;
+  --sc-amber: #b45309;
+  --sc-rose: #be123c;
+
+  /* Sky-Paper Atmosphere & Elevation */
+  --sc-sky-horizon: radial-gradient(85% 65% at 50% 0%, rgba(56, 189, 248, 0.18) 0%, rgba(167, 139, 250, 0.08) 46%, rgba(247, 249, 255, 0) 100%);
+  --sc-deck-gradient-twilight: linear-gradient(155deg, #ffffff 0%, #eef5ff 55%, #e1edff 100%);
+  --sc-deck-gradient-dawn: linear-gradient(155deg, #ffffff 0%, #f1f5ff 55%, #e6eeff 100%);
+  --sc-deck-gradient-nebula: linear-gradient(155deg, #ffffff 0%, #f4f1ff 55%, #ebe6ff 100%);
+  --sc-deck-gradient-ice: linear-gradient(155deg, #ffffff 0%, #ebf7ff 55%, #dcf0ff 100%);
+  --sc-specular: inset 0 1px 0 rgba(255, 255, 255, 0.96);
+  --sc-shadow-card: inset 0 1px 0 rgba(255, 255, 255, 0.94), 0 10px 28px rgba(17, 22, 43, 0.08);
+  --sc-shadow-stage: inset 0 1px 0 rgba(255, 255, 255, 0.96), 0 20px 48px rgba(17, 22, 43, 0.12);
+  --sc-shadow-pill: 0 6px 18px rgba(3, 105, 161, 0.20);
+  --sc-topbar-bg: rgba(247, 249, 255, 0.88);
+  --sc-backdrop: rgba(17, 22, 43, 0.48);
+
+  /* Light Semantic Status Washes */
+  --accent-wash: rgba(3, 105, 161, 0.10);
+  --success: #15803d;
+  --success-wash: rgba(21, 128, 61, 0.11);
+  --success-border: rgba(21, 128, 61, 0.28);
+  --warning: #b45309;
+  --warning-wash: rgba(180, 83, 9, 0.11);
+  --warning-border: rgba(180, 83, 9, 0.28);
+  --destructive-wash: rgba(190, 18, 60, 0.10);
+  --destructive-border: rgba(190, 18, 60, 0.28);
+  --highlight-wash: rgba(109, 40, 217, 0.10);
+  --highlight-border: rgba(109, 40, 217, 0.26);
+
+  /* Light Semantic Bridge */
+  --bg: #f7f9ff;
+  --background: #f7f9ff;
+  --app-bg: #eef3fe;
+  --foreground: #11162b;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #11162b;
+  --popover: #ffffff;
+  --popover-foreground: #11162b;
+  --primary: #0369a1;
+  --primary-foreground: #ffffff;
+  --secondary: #eef3fe;
+  --secondary-foreground: #11162b;
+  --ink: #11162b;
+  --muted: #eaf0fd;
+  --muted-foreground: #4d5878;
+  --accent: #0369a1;
+  --accent-foreground: #ffffff;
+  --highlight: #6d28d9;
+  --highlight-foreground: #ffffff;
+  --danger: #be123c;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: rgba(17, 22, 43, 0.12);
+  --input: rgba(17, 22, 43, 0.20);
+  --ring: #0369a1;
+  --focus-ring: #0369a1;
+  --selection-bg: rgba(3, 105, 161, 0.18);
+
+  /* Light 5-Series Deck Analytics Palette */
+  --chart-1: #0369a1;
+  --chart-2: #6d28d9;
+  --chart-3: #15803d;
+  --chart-4: #b45309;
+  --chart-5: #be123c;
+  --chart-grid: rgba(17, 22, 43, 0.08);
+  --chart-axis: #4d5878;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eaf0fd;
+  --border-strong: rgba(17, 22, 43, 0.24);
+  --disabled-opacity: 0.45;
+}
+
+/* Base Root & Typography Helpers */
+.sc-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sc-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.sc-deck-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--sc-shadow-card);
+  transition:
+    transform var(--duration-base) var(--sc-ease-glide),
+    border-color var(--duration-fast) var(--sc-ease-snap);
+}
+
+.sc-deck-card:hover {
+  transform: translate3d(0, -2px, 0);
+  border-color: var(--sc-border-strong);
+}
+
+.sc-pill-cta {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--sc-shadow-pill);
+  transition:
+    transform var(--duration-fast) var(--sc-ease-lift),
+    opacity var(--duration-fast) var(--sc-ease-snap);
+}
+
+.sc-pill-cta:hover {
+  transform: translate3d(0, -1px, 0);
+  opacity: 0.94;
+}
+
+.sc-pill-cta:active {
+  transform: translate3d(0, 0, 0) scale(0.98);
+}
+
+/* Compositor-Only Motion Keyframes */
+@keyframes scSlideCardGlide {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes scSkyGradientDrift {
+  0%, 100% {
+    opacity: 0.78;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate3d(0, -6px, 0) scale(1.02);
+  }
+}
+
+@keyframes scOutlineReorderSnap {
+  0% {
+    transform: translate3d(-4px, 0, 0);
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes scPresentCurtainFade {
+  0% {
+    opacity: 0;
+    transform: scale(0.975);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes scPillGlowLift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -2px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.sc-slide-glide {
+  animation: scSlideCardGlide var(--duration-base) var(--sc-ease-glide) both;
+}
+
+.sc-sky-drift {
+  animation: scSkyGradientDrift 7.2s ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
+.sc-outline-snap {
+  animation: scOutlineReorderSnap var(--duration-fast) var(--sc-ease-snap) both;
+}
+
+.sc-present-fade {
+  animation: scPresentCurtainFade var(--duration-base) var(--sc-ease-glide) both;
+}
+
+.sc-pill-lift {
+  animation: scPillGlowLift 260ms var(--sc-ease-lift);
+}
+
+/* Progressive JS-Ready Safe Scroll Reveal */
+html.js-ready .sc-reveal {
+  opacity: 0;
+  transform: translate3d(0, 12px, 0);
+  transition:
+    opacity var(--duration-slow) var(--sc-ease-glide),
+    transform var(--duration-slow) var(--sc-ease-glide);
+  transition-delay: var(--sc-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .sc-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Pause Ambient Animations When Offscreen */
+[data-offscreen="true"] *,
+[data-offscreen="true"] *::before,
+[data-offscreen="true"] *::after {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sc-slide-glide,
+  .sc-sky-drift,
+  .sc-outline-snap,
+  .sc-present-fade,
+  .sc-pill-lift,
+  .sc-deck-card,
+  .sc-pill-cta {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+
+  .sc-reveal,
+  html.js-ready .sc-reveal,
+  html.js-ready .sc-reveal.is-in {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+@media (scripting: none) {
+  .sc-reveal,
+  html.js-ready .sc-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="dark"],
+  .dark,
+  [data-theme="light"],
+  .light {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

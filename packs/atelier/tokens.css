@@ -1,0 +1,489 @@
+/* Atelier — Luxury Gallery — Design Tokens, Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Luxury Gallery Palette */
+  --at-bg: #ffffff;
+  --at-app-bg: #fcfbf9;
+  --at-packshot: #f8f7f5;
+  --at-plinth-elevated: #f1efe9;
+  --at-ink: #0a0a0a;
+  --at-ink-secondary: #383735;
+  --at-muted: #6e6c68;
+  --at-highlight: #8a7967;
+  --at-highlight-ink: #6d5e4e;
+  --at-border: #e6e3dd;
+  --at-border-strong: #c9c5bc;
+  --at-underline: #0a0a0a;
+
+  /* Architectural Swatches & Photographic Overlays */
+  --at-swatch-obsidian: #141413;
+  --at-swatch-chalk: #efede8;
+  --at-swatch-bronze: #8a7967;
+  --at-swatch-espresso: #3b2f26;
+  --at-swatch-slate: #4e5256;
+  --at-packshot-wash-1: radial-gradient(circle at 50% 38%, rgba(138, 121, 103, 0.14) 0%, transparent 72%);
+  --at-packshot-wash-2: radial-gradient(circle at 50% 42%, rgba(10, 10, 10, 0.08) 0%, transparent 70%);
+  --at-overlay-scrim: rgba(10, 10, 10, 0.44);
+  --at-overlay-scrim-hover: rgba(10, 10, 10, 0.68);
+  --at-overlay-ink: #ffffff;
+  --topbar-bg: rgba(255, 255, 255, 0.92);
+  --backdrop: rgba(10, 10, 10, 0.46);
+
+  /* Subtle Architectural Overlays (Cards & Tiles Stay Strictly Flat) */
+  --at-shadow-drawer: -12px 0 36px rgba(10, 10, 10, 0.10);
+  --at-shadow-plinth: 0 12px 30px rgba(10, 10, 10, 0.08);
+  --at-focus-outline: 0 0 0 2px #ffffff, 0 0 0 4px #0a0a0a;
+
+  /* Semantic Status & Editorial Washes */
+  --accent-wash: rgba(138, 121, 103, 0.14);
+  --success: #2d5a3d;
+  --success-wash: rgba(45, 90, 61, 0.10);
+  --success-border: rgba(45, 90, 61, 0.30);
+  --warning: #8a5a18;
+  --warning-wash: rgba(138, 90, 24, 0.10);
+  --warning-border: rgba(138, 90, 24, 0.30);
+  --destructive: #9e2a2b;
+  --destructive-foreground: #ffffff;
+  --destructive-wash: rgba(158, 42, 43, 0.10);
+  --destructive-border: rgba(158, 42, 43, 0.32);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #ffffff;
+  --app-bg: #fcfbf9;
+  --foreground: #0a0a0a;
+  --surface: #f8f7f5;
+  --card: #f8f7f5;
+  --card-foreground: #0a0a0a;
+  --popover: #ffffff;
+  --popover-foreground: #0a0a0a;
+  --primary: #0a0a0a;
+  --primary-foreground: #ffffff;
+  --secondary: #f8f7f5;
+  --secondary-foreground: #0a0a0a;
+  --muted: #f1efe9;
+  --muted-foreground: #6e6c68;
+  --accent: #0a0a0a;
+  --accent-foreground: #ffffff;
+  --highlight: #8a7967;
+  --border: #e6e3dd;
+  --input: #0a0a0a;
+  --ring: #0a0a0a;
+
+  /* Radical 0px Razor-Sharp Geometry */
+  --radius: 0px;
+  --radius-btn: 0px;
+  --radius-pill: 0px;
+
+  /* Typography */
+  --at-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --at-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+  --at-font-display: var(--font-cormorant-garamond, "Cormorant Garamond", Georgia, serif);
+  --font-sans: var(--at-font-sans);
+  --font-mono: var(--at-font-mono);
+  --font-display: var(--at-font-display);
+
+  /* Motion Choreography Tokens */
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-drawer: 380ms;
+  --duration-slow: 620ms;
+  --duration-zoom: 700ms;
+  --ease-silk: cubic-bezier(0.28, 0.11, 0.32, 1);
+  --ease-curtain: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-drawer: cubic-bezier(0.6, 0, 0.1, 1);
+  --ease-settle: cubic-bezier(0.25, 0.1, 0.3, 1);
+  --ease-out: var(--ease-curtain);
+
+  /* Interactive States */
+  --focus-ring: #0a0a0a;
+  --selection-bg: rgba(138, 121, 103, 0.24);
+  --disabled-opacity: 0.42;
+
+  /* Data Visualization (5-Series Gallery & Atelier Analytics Palette) */
+  --chart-1: #0a0a0a;
+  --chart-2: #8a7967;
+  --chart-3: #4b5563;
+  --chart-4: #2d5a3d;
+  --chart-5: #9e2a2b;
+  --chart-grid: rgba(10, 10, 10, 0.10);
+  --chart-axis: #6e6c68;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f1efe9;
+  --border-strong: #c9c5bc;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Gallery Night Dark Palette */
+  --at-bg: #0a0a0a;
+  --at-app-bg: #050505;
+  --at-packshot: #141413;
+  --at-plinth-elevated: #1c1b19;
+  --at-ink: #f8f7f5;
+  --at-ink-secondary: #d6d3cd;
+  --at-muted: #a6a29a;
+  --at-highlight: #b8a692;
+  --at-highlight-ink: #c8b7a4;
+  --at-border: rgba(248, 247, 245, 0.14);
+  --at-border-strong: rgba(248, 247, 245, 0.28);
+  --at-underline: #f8f7f5;
+
+  /* Dark Swatches & Overlays */
+  --at-packshot-wash-1: radial-gradient(circle at 50% 38%, rgba(184, 166, 146, 0.16) 0%, transparent 72%);
+  --at-packshot-wash-2: radial-gradient(circle at 50% 42%, rgba(248, 247, 245, 0.08) 0%, transparent 70%);
+  --at-overlay-scrim: rgba(5, 5, 5, 0.62);
+  --at-overlay-scrim-hover: rgba(5, 5, 5, 0.84);
+  --at-overlay-ink: #f8f7f5;
+  --topbar-bg: rgba(10, 10, 10, 0.90);
+  --backdrop: rgba(0, 0, 0, 0.72);
+  --at-shadow-drawer: -12px 0 36px rgba(0, 0, 0, 0.58);
+  --at-shadow-plinth: 0 12px 30px rgba(0, 0, 0, 0.48);
+  --at-focus-outline: 0 0 0 2px #0a0a0a, 0 0 0 4px #f8f7f5;
+
+  /* Dark Semantic Washes */
+  --accent-wash: rgba(184, 166, 146, 0.16);
+  --success: #7db892;
+  --success-wash: rgba(125, 184, 146, 0.14);
+  --success-border: rgba(125, 184, 146, 0.34);
+  --warning: #d9a760;
+  --warning-wash: rgba(217, 167, 96, 0.14);
+  --warning-border: rgba(217, 167, 96, 0.34);
+  --destructive: #e07a7b;
+  --destructive-foreground: #0a0a0a;
+  --destructive-wash: rgba(224, 122, 123, 0.15);
+  --destructive-border: rgba(224, 122, 123, 0.36);
+
+  /* Dark Semantic Bridge */
+  --background: #0a0a0a;
+  --app-bg: #050505;
+  --foreground: #f8f7f5;
+  --surface: #141413;
+  --card: #141413;
+  --card-foreground: #f8f7f5;
+  --popover: #1c1b19;
+  --popover-foreground: #f8f7f5;
+  --primary: #f8f7f5;
+  --primary-foreground: #0a0a0a;
+  --secondary: #1c1b19;
+  --secondary-foreground: #f8f7f5;
+  --muted: #1c1b19;
+  --muted-foreground: #a6a29a;
+  --accent: #f8f7f5;
+  --accent-foreground: #0a0a0a;
+  --highlight: #b8a692;
+  --border: rgba(248, 247, 245, 0.14);
+  --input: #f8f7f5;
+  --ring: #f8f7f5;
+
+  /* Dark Interactive States */
+  --focus-ring: #f8f7f5;
+  --selection-bg: rgba(184, 166, 146, 0.30);
+
+  /* Dark Data Visualization */
+  --chart-1: #f8f7f5;
+  --chart-2: #b8a692;
+  --chart-3: #9ca3af;
+  --chart-4: #7db892;
+  --chart-5: #e07a7b;
+  --chart-grid: rgba(248, 247, 245, 0.12);
+  --chart-axis: #a6a29a;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1c1b19;
+  --border-strong: rgba(248, 247, 245, 0.28);
+  --disabled-opacity: 0.45;
+}
+
+/* Base Gallery Typography & Surface Utilities */
+.at-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.at-editorial-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.04;
+}
+
+.at-micro-label {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.at-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Warm Stone Packshot Tile & Subtle Optical Zoom */
+.at-packshot-tile {
+  background-color: var(--at-packshot);
+  border-radius: 0px;
+  overflow: hidden;
+  position: relative;
+}
+
+.at-packshot-media {
+  transition: transform var(--duration-zoom) var(--ease-silk);
+  will-change: transform;
+}
+
+.at-packshot-tile:hover .at-packshot-media,
+.at-packshot-tile:focus-within .at-packshot-media {
+  transform: scale(1.035);
+}
+
+/* Primary & Text Luxury Controls (Strict 0px Sharp Rectangles) */
+.at-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border: 1px solid var(--primary);
+  border-radius: 0px;
+  transition:
+    opacity var(--duration-fast) var(--ease-settle),
+    background-color var(--duration-fast) var(--ease-settle),
+    color var(--duration-fast) var(--ease-settle);
+}
+
+.at-btn-primary:hover {
+  opacity: 0.88;
+}
+
+.at-btn-primary:active {
+  opacity: 0.78;
+}
+
+.at-btn-outline {
+  background-color: transparent;
+  color: var(--foreground);
+  border: 1px solid var(--at-underline);
+  border-radius: 0px;
+  transition:
+    background-color var(--duration-fast) var(--ease-settle),
+    color var(--duration-fast) var(--ease-settle);
+}
+
+.at-btn-outline:hover {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+/* Hairline Underline-Only Input (No Fill, No Box) */
+.at-input-underline {
+  background-color: transparent;
+  color: var(--foreground);
+  border: 0;
+  border-bottom: 1px solid var(--at-border-strong);
+  border-radius: 0px;
+  transition: border-color var(--duration-fast) var(--ease-silk);
+}
+
+.at-input-underline:focus {
+  border-bottom-color: var(--at-underline);
+  outline: none;
+}
+
+/* Signature Underline Hairline Draw Interaction */
+.at-hairline-link {
+  position: relative;
+  display: inline-block;
+}
+
+.at-hairline-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 260ms var(--ease-silk);
+}
+
+.at-hairline-link:hover::after,
+.at-hairline-link:focus-visible::after,
+.at-hairline-link[data-active="true"]::after {
+  transform: scaleX(1);
+}
+
+/* CSS Grid Disclosure Accordion */
+.at-accordion-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--duration-base) var(--ease-silk),
+    opacity 240ms var(--ease-silk);
+}
+
+.at-accordion-body[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.at-accordion-body > div {
+  overflow: hidden;
+}
+
+/* Compositor-Only Editorial Curtain Reveal (No-JS Safe) */
+html.js-ready .at-reveal {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-curtain),
+    transform var(--duration-slow) var(--ease-curtain);
+  transition-delay: var(--at-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .at-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Compositor-Only Keyframes */
+@keyframes atCurtainReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes atDrawerSlide {
+  from {
+    transform: translate3d(100%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes atHairlineDraw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes atLookbookFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes atPlinthPulse {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.90;
+  }
+}
+
+.at-curtain-enter {
+  animation: atCurtainReveal var(--duration-slow) var(--ease-curtain) both;
+}
+
+.at-drawer-enter {
+  animation: atDrawerSlide var(--duration-drawer) var(--ease-drawer) both;
+}
+
+.at-hairline-draw {
+  transform-origin: left center;
+  animation: atHairlineDraw 360ms var(--ease-silk) both;
+}
+
+.at-lookbook-fade {
+  animation: atLookbookFade 420ms var(--ease-silk) both;
+}
+
+.at-skeleton-plinth {
+  background-color: var(--at-packshot);
+  animation: atPlinthPulse 1.8s var(--ease-settle) infinite;
+}
+
+/* Pause ambient animations when containers are marked offscreen */
+[data-offscreen="true"] *,
+[data-offscreen="true"] *::before,
+[data-offscreen="true"] *::after,
+.at-skeleton-plinth[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .at-reveal,
+  html.js-ready .at-reveal.is-in,
+  .at-reveal,
+  .at-reveal.is-in,
+  .at-packshot-media,
+  .at-btn-primary,
+  .at-btn-outline,
+  .at-hairline-link::after,
+  .at-accordion-body,
+  .at-curtain-enter,
+  .at-drawer-enter,
+  .at-hairline-draw,
+  .at-lookbook-fade,
+  .at-skeleton-plinth {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .at-reveal,
+  .at-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --at-underline: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

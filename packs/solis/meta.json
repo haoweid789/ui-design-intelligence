@@ -1,0 +1,117 @@
+{
+  "id": "solis",
+  "name": "Solis — Biometric Wellness",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "health-wellness",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "1rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/solis-hero.webp"
+  },
+  "tagline": "Warm cream-parchment biometric wellness system pairing Instrument Serif display headings, earth clay/olive surfaces, cobalt CTAs, and live recovery rings.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#f7f1e8",
+    "surface": "#ffffff",
+    "ink": "#2f241f",
+    "accent": "#2a72de",
+    "highlight": "#224228"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Instrument Serif"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1400px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (13.43:1 AAA espresso ink on warm parchment, 4.61:1 AA white on cobalt CTA, 16.35:1 AAA warm ivory on espresso-night dark canvas)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables ring arc sweep, respiratory halo pulse, parchment scroll reveals, and metric ease transitions",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K opens biometric command palette, ArrowUp/Down navigates options, nested Escape closes topmost dialog or mobile drawer, 2px cobalt focus-visible rings"
+  },
+  "motionProfile": [
+    "ring-arc-sweep",
+    "parchment-drift-in",
+    "breath-halo-pulse",
+    "card-gentle-settle",
+    "metric-count-ease"
+  ],
+  "recommendedFor": [
+    "Personal biometric wellness & sleep-recovery dashboards",
+    "Wearable sensor companions, HRV telemetry & readiness tracking",
+    "Calm editorial health journals, preventive longevity portals & clinic intake apps",
+    "Mindfulness, breathwork, circadian rhythm & restorative habit trackers"
+  ],
+  "keywords": [
+    "solis",
+    "health",
+    "wellness",
+    "biometric",
+    "sleep",
+    "recovery",
+    "hrv",
+    "readiness",
+    "wearable",
+    "parchment",
+    "serif",
+    "botanical",
+    "cobalt",
+    "circadian"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/WellnessAppShell.tsx",
+    "templates/BiometricScoreRing.tsx",
+    "templates/SleepStagesPanel.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

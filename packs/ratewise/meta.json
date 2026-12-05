@@ -1,0 +1,115 @@
+{
+  "id": "ratewise",
+  "name": "Ratewise — Finance Compare",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "fintech-compare",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.25rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/ratewise-hero.webp"
+  },
+  "tagline": "Deep spruce-green personal finance comparison platform with mint-wash editorial banners, crisp 4px comparison matrices, and live APR/yield calculators.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#eef6f2",
+    "ink": "#102820",
+    "accent": "#0c6b48",
+    "highlight": "#10b981"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (15.53:1 AAA #102820 on #ffffff light, 6.34:1 AA+ #ffffff on #0c6b48 spruce CTA, 16.72:1 AAA #edf7f2 on #0b1411 dark, 10.64:1 AAA #0b1411 on #34d399 dark primary)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes live rate pulses and skeletons, and disables row settles, slider glides, badge pops, and scroll reveals",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K rate lookup palette with ArrowUp/ArrowDown/Enter and nested Escape, keyboard-sortable APR comparison matrices, mobile drawer Escape focus restoration"
+  },
+  "motionProfile": [
+    "rank-row-settle",
+    "slider-bar-glide",
+    "mint-wash-fade",
+    "badge-pick-pop",
+    "filter-tab-snap"
+  ],
+  "recommendedFor": [
+    "Personal finance, high-yield savings, CD & mortgage APR comparison portals",
+    "Editorial financial rate guides, partner disclosure disclosures & break-even calculators",
+    "Interactive APY compound yield estimators & side-by-side institution matrices",
+    "Consumer credit scoring, fee-transparency & banking comparison dashboards"
+  ],
+  "keywords": [
+    "ratewise",
+    "finance-compare",
+    "fintech",
+    "apr-matrix",
+    "apy-calculator",
+    "savings",
+    "mortgages",
+    "spruce-green",
+    "mint-wash",
+    "editorial",
+    "comparison",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ComparePortalShell.tsx",
+    "templates/AprComparisonMatrix.tsx",
+    "templates/YieldEstimatorCard.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

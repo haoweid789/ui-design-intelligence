@@ -1,0 +1,118 @@
+{
+  "id": "tempo",
+  "name": "Tempo — Audio Studio",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "media-streaming",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.75rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/tempo-hero.webp"
+  },
+  "tagline": "Dark listening-room streaming and AI audio studio with #1ed760 playback voltage, pill controls, album-art ambient glow, and live equalizer canvas.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#101012",
+    "surface": "#18181c",
+    "ink": "#f5f5f7",
+    "accent": "#1ed760",
+    "highlight": "#2a2a32"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display; 9.82:1 AAA #07140b ink on #1ed760 playback voltage)",
+    "reducedMotion": "prefers-reduced-motion: reduce renders static equalizer bars, pauses canvas animation loop, and disables cover lifts, play-orb springs, and scroll reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K audio command palette, ArrowUp/ArrowDown track queue and palette navigation, nested Esc clears search or closes topmost dialog, focus-visible emerald rings"
+  },
+  "motionProfile": [
+    "equalizer-bar-pulse",
+    "cover-art-lift",
+    "play-orb-spring",
+    "queue-row-glide",
+    "transport-progress-flow"
+  ],
+  "recommendedFor": [
+    "Music streaming web players & spatial listening rooms",
+    "AI stem separation, voice synthesis & generative audio studios",
+    "Podcast production workspaces, episode queues & loudness monitors",
+    "Record label catalogs, mastering dashboards & creator audio storefronts"
+  ],
+  "keywords": [
+    "tempo",
+    "audio",
+    "studio",
+    "music",
+    "streaming",
+    "listening-room",
+    "waveform",
+    "equalizer",
+    "stems",
+    "podcast",
+    "emerald",
+    "dark",
+    "transport",
+    "playlist",
+    "media-streaming"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ListeningRoomShell.tsx",
+    "templates/AudioWaveformCanvas.tsx",
+    "templates/TrackQueueTable.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

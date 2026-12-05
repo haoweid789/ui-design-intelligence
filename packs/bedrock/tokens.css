@@ -1,0 +1,470 @@
+/* Bedrock — Carbon Infra — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Enterprise Carbon Grid Palette (Default Light) */
+  --bd-bg: #ffffff;
+  --bd-app-bg: #f4f4f4;
+  --bd-surface: #f4f4f4;
+  --bd-surface-raised: #ffffff;
+  --bd-surface-hover: #e8e8e8;
+  --bd-surface-active: #dcdcdc;
+  --bd-panel-inset: #ededed;
+  --bd-carbon: #161616;
+  --bd-carbon-surface: #262626;
+  --bd-carbon-ink: #f4f4f4;
+  --bd-carbon-muted: #c6c6c6;
+  --bd-code-bg: #161616;
+  --bd-code-foreground: #f4f4f4;
+
+  /* Architectural Charcoal Ink Hierarchy */
+  --bd-ink: #161616;
+  --bd-ink-secondary: #393939;
+  --bd-muted: #525252;
+  --bd-faint: #6f6f6f;
+
+  /* Decisive Engineering Blue Primary & Declarative Plan Diff Semantics */
+  --bd-blue: #0f62fe;
+  --bd-blue-hover: #0353e9;
+  --bd-blue-active: #002d9c;
+  --bd-blue-ink: #ffffff;
+  --bd-link: #0f62fe;
+  --bd-add: #198038;
+  --bd-change: #8e6a00;
+  --bd-destroy: #da1e28;
+  --bd-info: #0f62fe;
+
+  /* Semantic Washes & Diff Borders */
+  --bd-blue-wash: rgba(15, 98, 254, 0.10);
+  --bd-blue-border: rgba(15, 98, 254, 0.42);
+  --bd-add-wash: rgba(25, 128, 56, 0.11);
+  --bd-add-border: rgba(25, 128, 56, 0.42);
+  --bd-change-wash: rgba(142, 106, 0, 0.11);
+  --bd-change-border: rgba(142, 106, 0, 0.42);
+  --bd-destroy-wash: rgba(218, 30, 40, 0.11);
+  --bd-destroy-border: rgba(218, 30, 40, 0.42);
+
+  /* Crisp 1px Structural Grid Hairlines */
+  --bd-border: #e0e0e0;
+  --bd-border-strong: #8d8d8d;
+  --bd-border-carbon: #161616;
+  --backdrop: rgba(22, 22, 22, 0.56);
+  --bd-shadow-panel: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --bd-shadow-drawer: 0 12px 32px rgba(22, 22, 22, 0.18);
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #ffffff;
+  --app-bg: #f4f4f4;
+  --foreground: #161616;
+  --surface: #f4f4f4;
+  --card: #ffffff;
+  --card-foreground: #161616;
+  --popover: #ffffff;
+  --popover-foreground: #161616;
+  --primary: #0f62fe;
+  --primary-foreground: #ffffff;
+  --secondary: #161616;
+  --secondary-foreground: #ffffff;
+  --muted: #f4f4f4;
+  --muted-foreground: #525252;
+  --accent: #0f62fe;
+  --accent-foreground: #ffffff;
+  --highlight: #161616;
+  --highlight-foreground: #ffffff;
+  --success: #198038;
+  --warning: #8e6a00;
+  --destructive: #da1e28;
+  --destructive-foreground: #ffffff;
+  --border: #e0e0e0;
+  --input: #8d8d8d;
+  --ring: #0f62fe;
+
+  /* Strict 0px Architectural Geometry */
+  --radius: 0px;
+  --radius-none: 0px;
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+
+  /* Typography */
+  --bd-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --bd-font-mono: var(--font-ibm-plex-mono, "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--bd-font-sans);
+  --font-sans: var(--bd-font-sans);
+  --font-mono: var(--bd-font-mono);
+
+  /* Rigid Architectural Grid Motion Physics */
+  --duration-fast: 110ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+  --ease-out: cubic-bezier(0.2, 0, 0.38, 0.9);
+  --ease-snappy: cubic-bezier(0.2, 0, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #0f62fe;
+  --selection-bg: rgba(15, 98, 254, 0.18);
+  --disabled-opacity: 0.45;
+
+  /* 5-Series Colorblind-Safe Infrastructure Telemetry Palette */
+  --chart-1: #0f62fe;
+  --chart-2: #198038;
+  --chart-3: #8e6a00;
+  --chart-4: #da1e28;
+  --chart-5: #525252;
+  --chart-grid: rgba(22, 22, 22, 0.12);
+  --chart-axis: #525252;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f4f4f4;
+  --border-strong: #8d8d8d;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Dark Carbon Architectural Grid Surfaces */
+  --bd-bg: #161616;
+  --bd-app-bg: #111111;
+  --bd-surface: #262626;
+  --bd-surface-raised: #333333;
+  --bd-surface-hover: #393939;
+  --bd-surface-active: #474747;
+  --bd-panel-inset: #1e1e1e;
+  --bd-carbon: #0f0f0f;
+  --bd-carbon-surface: #262626;
+  --bd-carbon-ink: #f4f4f4;
+  --bd-carbon-muted: #c6c6c6;
+  --bd-code-bg: #0f0f0f;
+  --bd-code-foreground: #f4f4f4;
+
+  /* Crisp Light-on-Carbon Ink */
+  --bd-ink: #f4f4f4;
+  --bd-ink-secondary: #e0e0e0;
+  --bd-muted: #c6c6c6;
+  --bd-faint: #8d8d8d;
+
+  /* Accessible Dark Engineering Blue (#4589ff with #161616 ink = 5.39:1 AA) */
+  --bd-blue: #4589ff;
+  --bd-blue-hover: #78a9ff;
+  --bd-blue-active: #a6c8ff;
+  --bd-blue-ink: #161616;
+  --bd-link: #78a9ff;
+  --bd-add: #42be65;
+  --bd-change: #f1c21b;
+  --bd-destroy: #ff8389;
+  --bd-info: #78a9ff;
+
+  /* Dark Semantic Washes */
+  --bd-blue-wash: rgba(69, 137, 255, 0.16);
+  --bd-blue-border: rgba(120, 169, 255, 0.44);
+  --bd-add-wash: rgba(66, 190, 101, 0.15);
+  --bd-add-border: rgba(66, 190, 101, 0.42);
+  --bd-change-wash: rgba(241, 194, 27, 0.15);
+  --bd-change-border: rgba(241, 194, 27, 0.42);
+  --bd-destroy-wash: rgba(255, 131, 137, 0.16);
+  --bd-destroy-border: rgba(255, 131, 137, 0.44);
+
+  /* Dark Carbon Borders */
+  --bd-border: #393939;
+  --bd-border-strong: #6f6f6f;
+  --bd-border-carbon: #525252;
+  --backdrop: rgba(0, 0, 0, 0.72);
+  --bd-shadow-panel: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  --bd-shadow-drawer: 0 16px 40px rgba(0, 0, 0, 0.56);
+
+  /* Complete Semantic UI Bridge (Dark) */
+  --background: #161616;
+  --app-bg: #111111;
+  --foreground: #f4f4f4;
+  --surface: #262626;
+  --card: #262626;
+  --card-foreground: #f4f4f4;
+  --popover: #333333;
+  --popover-foreground: #f4f4f4;
+  --primary: #4589ff;
+  --primary-foreground: #161616;
+  --secondary: #393939;
+  --secondary-foreground: #f4f4f4;
+  --muted: #262626;
+  --muted-foreground: #c6c6c6;
+  --accent: #4589ff;
+  --accent-foreground: #161616;
+  --highlight: #f4f4f4;
+  --highlight-foreground: #161616;
+  --success: #42be65;
+  --warning: #f1c21b;
+  --destructive: #ff8389;
+  --destructive-foreground: #161616;
+  --border: #393939;
+  --input: #6f6f6f;
+  --ring: #78a9ff;
+
+  /* Dark Interactive States */
+  --focus-ring: #78a9ff;
+  --selection-bg: rgba(69, 137, 255, 0.28);
+
+  /* Dark 5-Series Telemetry Palette */
+  --chart-1: #4589ff;
+  --chart-2: #42be65;
+  --chart-3: #f1c21b;
+  --chart-4: #ff8389;
+  --chart-5: #a8a8a8;
+  --chart-grid: rgba(244, 244, 244, 0.12);
+  --chart-axis: #c6c6c6;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #262626;
+  --border-strong: #6f6f6f;
+  --disabled-opacity: 0.45;
+}
+
+/* Structural & Architectural Primitives */
+.bd-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bd-display {
+  font-family: var(--font-display);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.16;
+}
+
+.bd-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.bd-tile {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: 0px;
+  box-shadow: var(--bd-shadow-panel);
+}
+
+.bd-tile-surface {
+  background-color: var(--surface);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: 0px;
+}
+
+.bd-carbon-panel {
+  background-color: var(--bd-carbon);
+  color: var(--bd-carbon-ink);
+  border: 1px solid var(--bd-border-carbon);
+  border-radius: 0px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.bd-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0px;
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 500;
+  transition: background-color var(--duration-fast) var(--ease-snappy);
+}
+
+.bd-btn-primary:hover {
+  background-color: var(--bd-blue-hover);
+}
+
+.bd-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0px;
+  background-color: var(--secondary);
+  color: var(--secondary-foreground);
+  font-weight: 500;
+  transition: opacity var(--duration-fast) var(--ease-snappy);
+}
+
+.bd-btn-secondary:hover {
+  opacity: 0.9;
+}
+
+.bd-btn-tertiary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0px;
+  border: 1px solid var(--accent);
+  background-color: transparent;
+  color: var(--bd-link);
+  font-weight: 500;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    color var(--duration-fast) var(--ease-snappy);
+}
+
+.bd-btn-tertiary:hover {
+  background-color: var(--bd-blue-wash);
+}
+
+/* Progressive Scroll Reveal (No-JS Safe) */
+html.js-ready .bd-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--bd-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .bd-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* 5 Signature Bedrock Architectural Motion Keyframes (Compositor-Only) */
+@keyframes bdGridTileSnap {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bdPlanBarExpand {
+  from {
+    opacity: 0.4;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes bdHairlineSweep {
+  from {
+    opacity: 0.3;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes bdStatusSquarePulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@keyframes bdDrawerRigidSlide {
+  from {
+    opacity: 0;
+    transform: translate3d(16px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.bd-tile-snap {
+  animation: bdGridTileSnap 180ms var(--ease-out) both;
+  animation-delay: var(--bd-stagger, 0ms);
+}
+
+.bd-plan-bar {
+  transform-origin: left center;
+  animation: bdPlanBarExpand 240ms var(--ease-out) both;
+}
+
+.bd-hairline-sweep {
+  transform-origin: left center;
+  animation: bdHairlineSweep 280ms var(--ease-out) both;
+}
+
+.bd-status-pulse {
+  animation: bdStatusSquarePulse 1.8s ease-in-out infinite;
+}
+
+.bd-drawer-slide {
+  animation: bdDrawerRigidSlide 200ms var(--ease-snappy) both;
+}
+
+/* Pause Repeating Status Pulse Offscreen */
+[data-offscreen="true"] .bd-status-pulse,
+.bd-status-pulse[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .bd-reveal,
+  html.js-ready .bd-reveal.is-in,
+  .bd-reveal,
+  .bd-reveal.is-in,
+  .bd-btn-primary,
+  .bd-btn-secondary,
+  .bd-btn-tertiary,
+  .bd-tile-snap,
+  .bd-plan-bar,
+  .bd-hairline-sweep,
+  .bd-status-pulse,
+  .bd-drawer-slide {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .bd-reveal,
+  .bd-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

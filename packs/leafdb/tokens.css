@@ -1,0 +1,568 @@
+/* Leafdb — Document Database — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Deep Evergreen-Slate Canopy Surface Ladder (Default Dark) */
+  --lf-bg: #001e2b;
+  --lf-app-bg: #001620;
+  --lf-gutter: #032433;
+  --lf-surface: #062a3a;
+  --lf-surface-raised: #0a3548;
+  --lf-surface-hover: #0d3e54;
+  --lf-surface-active: #124861;
+
+  /* Top Studio Chrome & JSON Pipeline Code Wells */
+  --lf-chrome: #001620;
+  --lf-chrome-ink: #f2f8f5;
+  --lf-chrome-muted: #8faab0;
+  --lf-chrome-border: #133b4d;
+  --lf-code-bg: #001620;
+  --lf-code-foreground: #f2f8f5;
+  --lf-code-muted: #8faab0;
+  --lf-code-border: #133b4d;
+
+  /* Frost-Mint & Slate Ink Hierarchy */
+  --lf-ink: #f2f8f5;
+  --lf-ink-secondary: #c4d7d0;
+  --lf-muted: #8faab0;
+  --lf-faint: #63828a;
+
+  /* Spring-Leaf Primary (#00ed64 ALWAYS paired with #001e2b AAA ink) & Forest Badges */
+  --lf-spring: #00ed64;
+  --lf-spring-hover: #2df580;
+  --lf-spring-pressed: #00b545;
+  --lf-spring-ink: #001e2b;
+  --lf-forest: #00684a;
+  --lf-forest-soft: #003b30;
+  --lf-forest-ink: #f2f8f5;
+
+  /* Pipeline Stage & Shard Telemetry Signals */
+  --lf-cyan: #38bdf8;
+  --lf-cyan-ink: #38bdf8;
+  --lf-amber: #fbbf24;
+  --lf-amber-ink: #fbbf24;
+  --lf-violet: #c084fc;
+  --lf-violet-ink: #c084fc;
+  --lf-orange: #ff8a5b;
+  --lf-orange-ink: #ff8a5b;
+  --lf-coral: #fb7185;
+  --lf-coral-ink: #fb7185;
+
+  /* Tinted Semantic Washes & Hairline Rims */
+  --lf-spring-wash: rgba(0, 237, 100, 0.12);
+  --lf-spring-border: rgba(0, 237, 100, 0.34);
+  --lf-forest-wash: rgba(0, 104, 74, 0.28);
+  --lf-forest-border: rgba(0, 237, 100, 0.24);
+  --lf-cyan-wash: rgba(56, 189, 248, 0.14);
+  --lf-cyan-border: rgba(56, 189, 248, 0.34);
+  --lf-amber-wash: rgba(251, 191, 36, 0.14);
+  --lf-amber-border: rgba(251, 191, 36, 0.34);
+  --lf-violet-wash: rgba(192, 132, 252, 0.14);
+  --lf-violet-border: rgba(192, 132, 252, 0.34);
+  --lf-orange-wash: rgba(255, 138, 91, 0.14);
+  --lf-orange-border: rgba(255, 138, 91, 0.34);
+  --lf-coral-wash: rgba(251, 113, 133, 0.14);
+  --lf-coral-border: rgba(251, 113, 133, 0.36);
+
+  /* Canopy Borders, Backdrop & Elevation */
+  --lf-border: #133b4d;
+  --lf-border-strong: #1f5166;
+  --lf-border-subtle: #0c2f40;
+  --backdrop: rgba(0, 18, 26, 0.76);
+  --lf-shadow-card: 0 1px 0 rgba(242, 248, 245, 0.05) inset, 0 8px 24px rgba(0, 12, 18, 0.42);
+  --lf-shadow-drawer: 0 22px 54px rgba(0, 10, 16, 0.72), 0 0 0 1px #1f5166;
+  --lf-canopy-glow: radial-gradient(
+    60% 50% at 50% 0%,
+    rgba(0, 237, 100, 0.08) 0%,
+    rgba(0, 30, 43, 0) 85%
+  );
+  --lf-focus-glow: 0 0 0 2px #001e2b, 0 0 0 4px #00ed64;
+
+  /* Semantic UI Bridge (Dark Default) */
+  --background: #001e2b;
+  --app-bg: #001620;
+  --foreground: #f2f8f5;
+  --surface: #062a3a;
+  --card: #062a3a;
+  --card-foreground: #f2f8f5;
+  --popover: #0a3548;
+  --popover-foreground: #f2f8f5;
+  --primary: #00ed64;
+  --primary-foreground: #001e2b;
+  --secondary: #0d3e54;
+  --secondary-foreground: #f2f8f5;
+  --muted: #0a3548;
+  --muted-foreground: #8faab0;
+  --accent: #00ed64;
+  --accent-foreground: #001e2b;
+  --highlight: #00684a;
+  --highlight-foreground: #f2f8f5;
+  --success: #00ed64;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #001e2b;
+  --border: #133b4d;
+  --input: #1f5166;
+  --ring: #00ed64;
+
+  /* Rounded 0.5rem (8px) Geometry + Pill Action Scale */
+  --radius: 0.5rem;
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Typography Stack */
+  --lf-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --lf-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --lf-font-display: var(--font-instrument-serif, "Instrument Serif", Georgia, "Times New Roman", serif);
+  --font-sans: var(--lf-font-sans);
+  --font-mono: var(--lf-font-mono);
+  --font-display: var(--lf-font-display);
+
+  /* Motion Physics */
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-decel: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-settle: cubic-bezier(0.24, 0.01, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #00ed64;
+  --selection-bg: rgba(0, 237, 100, 0.24);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Colorblind-Safe Database & Vector Telemetry Palette */
+  --chart-1: #00ed64;
+  --chart-2: #38bdf8;
+  --chart-3: #c084fc;
+  --chart-4: #fbbf24;
+  --chart-5: #fb7185;
+  --chart-grid: rgba(242, 248, 245, 0.09);
+  --chart-axis: #8faab0;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #0a3548;
+  --border-strong: #1f5166;
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Crisp Documentation & Botanical Light Surface Ladder */
+  --lf-bg: #ffffff;
+  --lf-app-bg: #eff6f2;
+  --lf-gutter: #f5f9f7;
+  --lf-surface: #f5f9f7;
+  --lf-surface-raised: #ffffff;
+  --lf-surface-hover: #e6f2ec;
+  --lf-surface-active: #d6ece1;
+
+  /* Signature Evergreen-Slate Top Chrome & Code Wells Preserved in Light Mode */
+  --lf-chrome: #001e2b;
+  --lf-chrome-ink: #f2f8f5;
+  --lf-chrome-muted: #8faab0;
+  --lf-chrome-border: #133b4d;
+  --lf-code-bg: #001e2b;
+  --lf-code-foreground: #f2f8f5;
+  --lf-code-muted: #8faab0;
+  --lf-code-border: #133b4d;
+
+  /* Deep Evergreen-Slate Ink Hierarchy */
+  --lf-ink: #001e2b;
+  --lf-ink-secondary: #2c434f;
+  --lf-muted: #4e6672;
+  --lf-faint: #637a86;
+
+  /* Accessible Deep Forest Primary (#00684a with #ffffff ink, 6.82:1 AA) */
+  --lf-spring: #00684a;
+  --lf-spring-hover: #00573e;
+  --lf-spring-pressed: #004430;
+  --lf-spring-ink: #ffffff;
+  --lf-forest: #00ed64;
+  --lf-forest-soft: #e3fcef;
+  --lf-forest-ink: #001e2b;
+
+  /* Light Pipeline & Shard Telemetry Signals */
+  --lf-cyan: #0369a1;
+  --lf-cyan-ink: #0369a1;
+  --lf-amber: #b45309;
+  --lf-amber-ink: #b45309;
+  --lf-violet: #6d28d9;
+  --lf-violet-ink: #6d28d9;
+  --lf-orange: #c2410c;
+  --lf-orange-ink: #c2410c;
+  --lf-coral: #be123c;
+  --lf-coral-ink: #be123c;
+
+  /* Light Semantic Pill & Banner Washes */
+  --lf-spring-wash: rgba(0, 104, 74, 0.10);
+  --lf-spring-border: rgba(0, 104, 74, 0.28);
+  --lf-forest-wash: #e3fcef;
+  --lf-forest-border: rgba(0, 104, 74, 0.24);
+  --lf-cyan-wash: rgba(3, 105, 161, 0.10);
+  --lf-cyan-border: rgba(3, 105, 161, 0.28);
+  --lf-amber-wash: rgba(180, 83, 9, 0.10);
+  --lf-amber-border: rgba(180, 83, 9, 0.28);
+  --lf-violet-wash: rgba(109, 40, 217, 0.10);
+  --lf-violet-border: rgba(109, 40, 217, 0.28);
+  --lf-orange-wash: rgba(194, 65, 12, 0.10);
+  --lf-orange-border: rgba(194, 65, 12, 0.28);
+  --lf-coral-wash: rgba(190, 18, 60, 0.10);
+  --lf-coral-border: rgba(190, 18, 60, 0.30);
+
+  /* Crisp Sage Hairlines & Light Elevation */
+  --lf-border: #d4e2dc;
+  --lf-border-strong: #b3c9bf;
+  --lf-border-subtle: #e6f0eb;
+  --backdrop: rgba(0, 30, 43, 0.48);
+  --lf-shadow-card: 0 1px 2px rgba(0, 30, 43, 0.05), 0 4px 12px rgba(0, 30, 43, 0.04);
+  --lf-shadow-drawer: 0 18px 44px rgba(0, 30, 43, 0.16), 0 2px 8px rgba(0, 30, 43, 0.06);
+  --lf-canopy-glow: radial-gradient(
+    60% 50% at 50% 0%,
+    rgba(0, 104, 74, 0.06) 0%,
+    rgba(255, 255, 255, 0) 85%
+  );
+  --lf-focus-glow: 0 0 0 2px #ffffff, 0 0 0 4px #00684a;
+
+  /* Semantic UI Bridge (Light) */
+  --background: #ffffff;
+  --app-bg: #eff6f2;
+  --foreground: #001e2b;
+  --surface: #f5f9f7;
+  --card: #f5f9f7;
+  --card-foreground: #001e2b;
+  --popover: #ffffff;
+  --popover-foreground: #001e2b;
+  --primary: #00684a;
+  --primary-foreground: #ffffff;
+  --secondary: #e6f2ec;
+  --secondary-foreground: #001e2b;
+  --muted: #eff6f2;
+  --muted-foreground: #4e6672;
+  --accent: #00684a;
+  --accent-foreground: #ffffff;
+  --highlight: #00ed64;
+  --highlight-foreground: #001e2b;
+  --success: #00684a;
+  --warning: #b45309;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #d4e2dc;
+  --input: #b3c9bf;
+  --ring: #00684a;
+
+  /* Light Interactive States */
+  --focus-ring: #00684a;
+  --selection-bg: rgba(0, 104, 74, 0.18);
+
+  /* Light 5-Series Database & Vector Telemetry Palette */
+  --chart-1: #00684a;
+  --chart-2: #0369a1;
+  --chart-3: #6d28d9;
+  --chart-4: #b45309;
+  --chart-5: #be123c;
+  --chart-grid: rgba(0, 30, 43, 0.09);
+  --chart-axis: #4e6672;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eff6f2;
+  --border-strong: #b3c9bf;
+  --disabled-opacity: 0.45;
+}
+
+/* Structural & Typographic Primitives */
+.lf-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.lf-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+.lf-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.lf-canopy-stage {
+  background-color: var(--background);
+  background-image: var(--lf-canopy-glow);
+}
+
+.lf-card {
+  background-color: var(--surface);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--lf-shadow-card);
+}
+
+.lf-chrome {
+  background-color: var(--lf-chrome);
+  color: var(--lf-chrome-ink);
+  border-bottom: 1px solid var(--lf-chrome-border);
+}
+
+.lf-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy);
+}
+
+.lf-btn-primary:hover {
+  background-color: var(--lf-spring-hover);
+}
+
+.lf-btn-primary:active {
+  background-color: var(--lf-spring-pressed);
+  transform: scale(0.98);
+}
+
+.lf-btn-highlight {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--highlight);
+  color: var(--highlight-foreground);
+  font-weight: 600;
+  transition:
+    opacity var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy);
+}
+
+.lf-btn-highlight:hover {
+  opacity: 0.92;
+}
+
+.lf-btn-highlight:active {
+  transform: scale(0.98);
+}
+
+.lf-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius-pill);
+  background-color: transparent;
+  color: var(--foreground);
+  border: 1px solid var(--input);
+  font-weight: 500;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.lf-btn-outline:hover {
+  background-color: var(--secondary);
+  border-color: var(--lf-border-strong);
+}
+
+.lf-row-interactive {
+  position: relative;
+  transition: background-color var(--duration-fast) var(--ease-snappy);
+}
+
+.lf-row-interactive:hover {
+  background-color: var(--lf-surface-hover);
+}
+
+/* Progressive Scroll Reveal (No-JS Safe) */
+html.js-ready .lf-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--lf-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .lf-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Leafdb Compositor Keyframes */
+@keyframes lfStagePipeFlow {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scaleX(0.28);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes lfLeafPulseGlow {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.36;
+    transform: scale(0.84);
+  }
+}
+
+@keyframes lfDocTreeExpand {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -4px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes lfShardBarCalibrate {
+  from {
+    opacity: 0.55;
+    transform: scaleX(0.18);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes lfDrawerSmoothSlide {
+  from {
+    opacity: 0;
+    transform: translate3d(14px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes lfSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.42;
+  }
+  50% {
+    opacity: 0.82;
+  }
+}
+
+.lf-pipe-flow {
+  transform-origin: left center;
+  animation: lfStagePipeFlow 1.4s var(--ease-out) infinite;
+}
+
+.lf-leaf-pulse {
+  animation: lfLeafPulseGlow 2s var(--ease-out) infinite;
+}
+
+.lf-doc-expand {
+  animation: lfDocTreeExpand 200ms var(--ease-decel) both;
+}
+
+.lf-shard-bar {
+  transform-origin: left center;
+  animation: lfShardBarCalibrate 380ms var(--ease-settle) both;
+}
+
+.lf-drawer-slide {
+  animation: lfDrawerSmoothSlide var(--duration-base) var(--ease-decel) both;
+}
+
+.lf-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius-sm);
+  animation: lfSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations Whenever Container Scrolls Offscreen */
+[data-offscreen="true"] .lf-pipe-flow,
+[data-offscreen="true"] .lf-leaf-pulse,
+[data-offscreen="true"] .lf-skeleton,
+.lf-pipe-flow[data-offscreen="true"],
+.lf-leaf-pulse[data-offscreen="true"],
+.lf-skeleton[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .lf-reveal,
+  html.js-ready .lf-reveal.is-in,
+  .lf-reveal,
+  .lf-reveal.is-in,
+  .lf-btn-primary,
+  .lf-btn-highlight,
+  .lf-btn-outline,
+  .lf-row-interactive,
+  .lf-pipe-flow,
+  .lf-leaf-pulse,
+  .lf-doc-expand,
+  .lf-shard-bar,
+  .lf-drawer-slide,
+  .lf-skeleton {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .lf-reveal,
+  .lf-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="dark"],
+  .dark,
+  [data-theme="light"],
+  .light {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+    --highlight: Highlight;
+  }
+}

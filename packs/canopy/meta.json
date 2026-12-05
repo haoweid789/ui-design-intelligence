@@ -1,0 +1,121 @@
+{
+  "id": "canopy",
+  "name": "Canopy — Forest Technical",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-ai",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Technical editorial design for AI devtools, code graphs, and developer consoles.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f6fbf8",
+    "ink": "#062314",
+    "accent": "#118d4f",
+    "highlight": "#4dea9c"
+  },
+  "typography": {
+    "sans": "Geist",
+    "mono": "Geist Mono",
+    "display": "Bricolage Grotesque"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1156px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables glitch, parallax, canvas rotation, and reveal transforms",
+    "keyboardNav": "Esc closes modals/drawers, focus trap in mobile drawer, Cmd/Ctrl+K opens command palette, focus-visible emerald rings"
+  },
+  "motionProfile": [
+    "scroll-blur-reveal",
+    "typewriter-glitch",
+    "sticky-3d-wireframe",
+    "css-grid-accordion",
+    "dashed-contour"
+  ],
+  "recommendedFor": [
+    "AI coding tools & developer platforms",
+    "Code intelligence, observability & knowledge graphs",
+    "Technical B2B SaaS dashboards & consoles",
+    "Security, compliance & infrastructure apps"
+  ],
+  "keywords": [
+    "devtools",
+    "ai",
+    "agent",
+    "graph",
+    "code",
+    "technical",
+    "dashboard",
+    "saas",
+    "landing",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "observability",
+    "green",
+    "forest",
+    "monospaced",
+    "swiss"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ScrollReveal.tsx",
+    "templates/TypewriterHeading.tsx",
+    "templates/WireframeCanvas.tsx",
+    "templates/AppShell.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/Sparkline.tsx",
+    "templates/NodeGraph.tsx"
+  ],
+  "radius": "0.125rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/canopy-hero.webp"
+  }
+}

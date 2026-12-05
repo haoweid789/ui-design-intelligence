@@ -1,0 +1,24 @@
+{
+  "geometry": "pill-and-24",
+  "bannedClasses": [
+    "rounded-3xl",
+    "font-extrabold",
+    "font-black",
+    "bg-gradient-to-r from-indigo-500",
+    "bg-gradient-to-r from-purple-500",
+    "bg-slate-900",
+    "bg-zinc-950"
+  ],
+  "requiredTokens": [
+    "--background",
+    "--foreground",
+    "--surface",
+    "--primary",
+    "--accent",
+    "--border",
+    "--ae-radius-lg"
+  ],
+  "forbidVibecodeGradients": true,
+  "forbidPlaceholders": true,
+  "requireIconLibrary": "@phosphor-icons/react"
+}

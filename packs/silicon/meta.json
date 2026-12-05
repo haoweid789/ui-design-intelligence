@@ -1,0 +1,120 @@
+{
+  "id": "silicon",
+  "name": "Silicon — GPU Compute",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "hardware-gpu",
+  "tone": "dark",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "High-energy GPU compute and AI datacenter showcase on pure dark carbon with #76b900 kinetic lime accents, sharp 2px geometry, and live TFLOPS charts.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "benchmarks",
+    "docs",
+    "pricing",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0a0c0a",
+    "surface": "#141814",
+    "ink": "#f4f7f4",
+    "accent": "#76b900",
+    "highlight": "#a3e635"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Barlow Condensed"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA/AAA (18.4:1 body ink on dark carbon; 8.6:1 dark ink on #76b900 kinetic lime; 5.1:1 white ink on #4d7c0f light mode)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables benchmark bar surges, lime edge scan beams, metric snap transforms, and reveal transitions",
+    "keyboardNav": "Skip link, Esc closes nested dropdowns/drawers/palette, Cmd/Ctrl+K opens compute command palette, Arrow/Home/End navigation, focus-visible rings"
+  },
+  "motionProfile": [
+    "benchmark-bar-surge",
+    "lime-edge-scan",
+    "metric-counter-snap",
+    "rack-tile-rise",
+    "tab-block-shift"
+  ],
+  "recommendedFor": [
+    "GPU compute accelerators, AI inference clouds & HPC clusters",
+    "Semiconductor architecture launches & benchmark portals",
+    "Datacenter telemetry consoles & driver/SDK release registries",
+    "Hardware engineering workstations & simulation platforms"
+  ],
+  "keywords": [
+    "gpu",
+    "compute",
+    "silicon",
+    "datacenter",
+    "hardware",
+    "tflops",
+    "benchmark",
+    "ai-infrastructure",
+    "dark",
+    "sharp",
+    "lime",
+    "hpc",
+    "drivers",
+    "sdk",
+    "telemetry",
+    "cluster"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ComputeRackShell.tsx",
+    "templates/TflopsBenchmarkStage.tsx",
+    "templates/ArchitectureSpecTable.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.125rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/silicon-hero.webp"
+  }
+}

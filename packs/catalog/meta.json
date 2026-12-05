@@ -1,0 +1,118 @@
+{
+  "id": "catalog",
+  "name": "Catalog — Component Workshop",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-ui",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Interactive UI component workshop and cross-platform preview deck with midnight-navy chrome, coral-pink highlight pins, and live prop controls.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0f1422",
+    "surface": "#171e30",
+    "ink": "#f4f6fc",
+    "accent": "#f43f8e",
+    "highlight": "#38bdf8"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables stage resize glides, prop knob snaps, tree reveals, and glow pulses",
+    "keyboardNav": "Cmd+K component quick-jump, Arrow keys navigate stories and commands, Esc clears filters before closing dialogs, focus-visible cyan rings"
+  },
+  "motionProfile": [
+    "stage-resize-glide",
+    "prop-knob-snap",
+    "story-tree-reveal",
+    "glow-accent-pulse",
+    "inspector-tab-shift"
+  ],
+  "recommendedFor": [
+    "Interactive UI component workshops & design-system sandboxes",
+    "Cross-platform web and mobile device preview decks",
+    "Live prop inspector docks, visual diff dashboards & addon catalogs",
+    "Developer documentation portals & token explorer studios"
+  ],
+  "keywords": [
+    "catalog",
+    "workshop",
+    "components",
+    "design-system",
+    "props",
+    "viewport",
+    "simulator",
+    "midnight-navy",
+    "coral",
+    "cyan",
+    "devtools-ui",
+    "dark",
+    "inspector",
+    "stories",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/WorkshopShell.tsx",
+    "templates/ComponentPropStage.tsx",
+    "templates/ViewportDeviceFrame.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.5rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/catalog-hero.webp"
+  }
+}

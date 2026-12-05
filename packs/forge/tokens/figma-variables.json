@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Forge — AI Code IDE",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#f7f7f5", "Dark": "#111113" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#efefeb", "Dark": "#0c0c0e" } },
+    { "name": "color/gutter", "type": "COLOR", "valuesByMode": { "Light": "#f1f1ed", "Dark": "#141417" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#18181c" } },
+    { "name": "color/surface-raised", "type": "COLOR", "valuesByMode": { "Light": "#f3f2ee", "Dark": "#1f1f25" } },
+    { "name": "color/surface-hover", "type": "COLOR", "valuesByMode": { "Light": "#eae9e4", "Dark": "#26262e" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#141416", "Dark": "#ededf0" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#575764", "Dark": "#8e8e9a" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#f59e0b" } },
+    { "name": "color/accent-ink", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#111113" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#38bdf8" } },
+    { "name": "color/diff-add", "type": "COLOR", "valuesByMode": { "Light": "#15803d", "Dark": "#22c55e" } },
+    { "name": "color/diff-remove", "type": "COLOR", "valuesByMode": { "Light": "#be123c", "Dark": "#f43f5e" } },
+    { "name": "color/violet", "type": "COLOR", "valuesByMode": { "Light": "#6d28d9", "Dark": "#a78bfa" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#1414161c", "Dark": "#ffffff17" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#f59e0b" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#38bdf8" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#15803d", "Dark": "#22c55e" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#6d28d9", "Dark": "#a78bfa" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#be123c", "Dark": "#f43f5e" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 8, "Dark": 8 } }
+  ]
+}

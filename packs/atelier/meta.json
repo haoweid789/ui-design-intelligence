@@ -1,0 +1,119 @@
+{
+  "id": "atelier",
+  "name": "Atelier — Luxury Gallery",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "luxury-fashion",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0px",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/atelier-hero.webp"
+  },
+  "tagline": "Severe black-on-white luxury gallery storefront with 0px corners, warm packshot tiles (#f8f7f5), Cormorant Garamond editorial titles, and micro-uppercase labels.",
+  "supports": [
+    "landing",
+    "ecommerce",
+    "lookbook",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f8f7f5",
+    "ink": "#0a0a0a",
+    "accent": "#0a0a0a",
+    "highlight": "#8a7967"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Cormorant Garamond"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1440px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (19.80:1 AAA jet ink on white, 18.49:1 AAA on #f8f7f5 packshot, 5.24:1 AA muted ink)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables curtain reveals, packshot zooms, drawer slides, hairline draws, and plinth pulses",
+    "keyboardNav": "Skip link to #main-content, nested Esc closes topmost drawer or palette, Cmd/Ctrl+K opens catalog search, focus-visible 2px solid rings"
+  },
+  "motionProfile": [
+    "editorial-curtain-reveal",
+    "packshot-subtle-zoom",
+    "drawer-silk-slide",
+    "underline-hairline-draw",
+    "lookbook-crossfade"
+  ],
+  "recommendedFor": [
+    "Luxury fashion houses, bespoke tailoring & seasonal runway lookbooks",
+    "Flagship hardware galleries, architectural objects & design monographs",
+    "Minimalist capsule storefronts, private clienteling & edition waitlists",
+    "Gallery exhibition catalogs, collector archives & curation consoles"
+  ],
+  "keywords": [
+    "atelier",
+    "luxury",
+    "fashion",
+    "gallery",
+    "editorial",
+    "storefront",
+    "lookbook",
+    "packshot",
+    "minimalist",
+    "monochrome",
+    "sharp",
+    "serif",
+    "capsule",
+    "maison",
+    "ecommerce"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/MaisonStorefrontShell.tsx",
+    "templates/LookbookPackshotGrid.tsx",
+    "templates/SlideOverBagDrawer.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

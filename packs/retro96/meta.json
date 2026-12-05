@@ -1,0 +1,121 @@
+{
+  "id": "retro96",
+  "name": "Retro96 — 1996 Web Catalog",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "retro-web",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Period-accurate 1996 enterprise hardware catalog web with literal black page frame, flat sage/salmon/sky ribbon cards, serif body copy, and bold NEW seals.",
+  "supports": [
+    "landing",
+    "catalog",
+    "configurator",
+    "dashboard",
+    "pricing",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#e8ebd5",
+    "ink": "#000000",
+    "accent": "#d61f2c",
+    "highlight": "#0000cc"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1080px",
+    "appContainer": "1280px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 7.5:1+ AAA on all pastel catalog ribbons)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables sticker bursts, frame flashes, ribbon snaps, and reveal transforms",
+    "keyboardNav": "Esc closes select menus before dialogs/palettes, Cmd/Ctrl+K opens catalog finder, 2px solid focus-visible rings"
+  },
+  "motionProfile": [
+    "sticker-badge-pop",
+    "ribbon-row-snap",
+    "frame-border-flash",
+    "link-underline-toggle",
+    "catalog-tab-shift"
+  ],
+  "recommendedFor": [
+    "Direct-order hardware catalogs and system configurators",
+    "Editorial retro-web showcases and archival portals",
+    "High-contrast technical SKU directories and specification sheets",
+    "Bespoke indie commerce and nostalgic 1990s web applications"
+  ],
+  "keywords": [
+    "retro",
+    "1996",
+    "catalog",
+    "hardware",
+    "sharp",
+    "brutalist-web",
+    "ribbon-cards",
+    "page-frame",
+    "hypertext",
+    "configurator",
+    "sku-table",
+    "pricing",
+    "docs",
+    "settings",
+    "high-contrast",
+    "zero-radius"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/CatalogFrameShell.tsx",
+    "templates/RibbonProductGrid.tsx",
+    "templates/SpecOrderTable.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0px",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/retro96-hero.webp"
+  }
+}

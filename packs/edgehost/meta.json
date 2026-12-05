@@ -1,0 +1,116 @@
+{
+  "id": "edgehost",
+  "name": "Edgehost — Web Edge Cloud",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "cloud-edge",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "1rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/edgehost-hero.webp"
+  },
+  "tagline": "Large rounded white deployment stages paired with deep teal-slate contrast cards, electric-cyan pill actions, and atomic edge preview URLs.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#f3f7f8",
+    "surface": "#ffffff",
+    "ink": "#0f2228",
+    "accent": "#0e7490",
+    "highlight": "#14b8a6"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (16.41:1 AAA #0f2228 ink on #ffffff stage, 5.36:1 AA #ffffff ink on #0e7490 primary, 10.43:1 AAA #071317 ink on #22d3ee dark & electric-cyan pills)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes deploy-progress-sweep and region-dot-pulse, disables stage-card-glide, cyan-pill-spring, tab-rail-shift, and scroll reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K edge command palette with ArrowUp/ArrowDown/Enter and nested Escape, focus restoration on mobile nav drawer dismissal, focus-visible cyan-teal rings"
+  },
+  "motionProfile": [
+    "stage-card-glide",
+    "cyan-pill-spring",
+    "deploy-progress-sweep",
+    "region-dot-pulse",
+    "tab-rail-shift"
+  ],
+  "recommendedFor": [
+    "Global web deployment platforms, atomic release pipelines & preview URL consoles",
+    "Edge function workbenches, PoP latency monitors & serverless runtime inspectors",
+    "Developer cloud marketing pages, pricing calculators & CLI documentation portals",
+    "DNS, TLS certificate, environment variable & multi-region traffic management dashboards"
+  ],
+  "keywords": [
+    "edgehost",
+    "cloud-edge",
+    "web-cloud",
+    "deployments",
+    "atomic-previews",
+    "edge-functions",
+    "cdn",
+    "serverless",
+    "cyan",
+    "teal-slate",
+    "developer-platform",
+    "rounded-stages",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/EdgeDeployShell.tsx",
+    "templates/AtomicPreviewList.tsx",
+    "templates/EdgeFunctionInspector.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

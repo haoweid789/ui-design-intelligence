@@ -1,0 +1,393 @@
+/* Workgrid — Multi-Status OS — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Crisp White Grid Canvas & Deep Navy-Ink Hierarchy (Default Light) */
+  --wg-bg: #ffffff;
+  --wg-app-bg: #f5f6fa;
+  --wg-surface: #f5f6fa;
+  --wg-surface-raised: #ffffff;
+  --wg-surface-hover: #eceef7;
+  --wg-surface-active: #e2e6f5;
+  --wg-panel-inset: #eef0f8;
+  --wg-code-bg: #1b1f3b;
+  --wg-code-foreground: #f2f4fb;
+  --wg-code-muted: #9fa6c3;
+  --wg-code-border: #2e345c;
+
+  --wg-ink: #1b1f3b;
+  --wg-ink-secondary: #3f4563;
+  --wg-muted: #5b617d;
+  --wg-faint: #7d839e;
+
+  /* Electric Indigo Primary CTA & Vibrant Emerald Highlight */
+  --wg-indigo: #4f46e5;
+  --wg-indigo-hover: #4338ca;
+  --wg-indigo-ink: #ffffff;
+  --wg-highlight: #00a878;
+  --wg-highlight-ink: #07261c;
+  --wg-emerald-text: #007a55;
+
+  /* Vibrant Multi-Status Semantic Fills (WCAG 2.2 AA >= 5.0:1 with white ink) */
+  --wg-status-done: #007a55;
+  --wg-status-working: #b45309;
+  --wg-status-stuck: #cc294b;
+  --wg-status-review: #0267a8;
+  --wg-status-planned: #5b3fd6;
+  --wg-status-ink: #ffffff;
+
+  /* Soft Group Band Accents & Pastel Washes */
+  --wg-indigo-wash: rgba(79, 70, 229, 0.11);
+  --wg-indigo-border: rgba(79, 70, 229, 0.34);
+  --wg-emerald-wash: rgba(0, 122, 85, 0.11);
+  --wg-emerald-border: rgba(0, 122, 85, 0.34);
+  --wg-amber-wash: rgba(180, 83, 9, 0.12);
+  --wg-amber-border: rgba(180, 83, 9, 0.34);
+  --wg-rose-wash: rgba(204, 41, 75, 0.11);
+  --wg-rose-border: rgba(204, 41, 75, 0.34);
+  --wg-sky-wash: rgba(2, 103, 168, 0.11);
+  --wg-sky-border: rgba(2, 103, 168, 0.34);
+
+  /* Crisp Grid Hairlines & Soft Blue-Tinted Elevation */
+  --wg-border: #dfe2ee;
+  --wg-border-strong: #c5cade;
+  --wg-border-subtle: #ebedf5;
+  --backdrop: rgba(27, 31, 59, 0.52);
+  --wg-shadow-card: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 2px 10px rgba(27, 31, 59, 0.05);
+  --wg-shadow-elevated: 0 1px 0 rgba(255, 255, 255, 0.98) inset, 0 14px 34px rgba(27, 31, 59, 0.11);
+  --wg-focus-ring: 0 0 0 2px #ffffff, 0 0 0 4px #4f46e5;
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #ffffff;
+  --app-bg: #f5f6fa;
+  --foreground: #1b1f3b;
+  --surface: #f5f6fa;
+  --card: #ffffff;
+  --card-foreground: #1b1f3b;
+  --popover: #ffffff;
+  --popover-foreground: #1b1f3b;
+  --primary: #4f46e5;
+  --primary-foreground: #ffffff;
+  --secondary: #eceef7;
+  --secondary-foreground: #1b1f3b;
+  --muted: #eef0f8;
+  --muted-foreground: #5b617d;
+  --accent: #4f46e5;
+  --accent-foreground: #ffffff;
+  --highlight: #00a878;
+  --highlight-foreground: #07261c;
+  --success: #007a55;
+  --warning: #b45309;
+  --destructive: #cc294b;
+  --destructive-foreground: #ffffff;
+  --border: #dfe2ee;
+  --border-strong: var(--wg-border-strong);
+  --border-subtle: var(--wg-border-subtle);
+  --input: #c5cade;
+  --ring: #4f46e5;
+
+  /* Chart Series Palette */
+  --chart-1: #4f46e5;
+  --chart-2: #007a55;
+  --chart-3: #b45309;
+  --chart-4: #cc294b;
+  --chart-5: #0267a8;
+
+  /* 0.5rem (8px) Relational Grid Geometry */
+  --radius: 0.5rem;
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --wg-font-display: var(--font-plus-jakarta, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --wg-font-sans: var(--font-plus-jakarta, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --wg-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--wg-font-display);
+  --font-sans: var(--wg-font-sans);
+  --font-mono: var(--wg-font-mono);
+
+  /* Work OS Motion Physics */
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 360ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.44, 0.64, 1);
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eef0f8;
+  --focus-ring: #4f46e5;
+  --disabled-opacity: 0.45;
+  --chart-grid: rgba(27, 31, 59, 0.08);
+  --chart-axis: #5b617d;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --wg-bg: #0f111c;
+  --wg-app-bg: #0b0d16;
+  --wg-surface: #181b2b;
+  --wg-surface-raised: #1f2336;
+  --wg-surface-hover: #262b42;
+  --wg-surface-active: #2e3452;
+  --wg-panel-inset: #131624;
+  --wg-code-bg: #090b13;
+  --wg-code-foreground: #f2f4fb;
+  --wg-code-muted: #9fa6c3;
+  --wg-code-border: #2b3048;
+
+  --wg-ink: #f2f4fb;
+  --wg-ink-secondary: #d4daf0;
+  --wg-muted: #9fa6c3;
+  --wg-faint: #737b9c;
+
+  /* Luminous Periwinkle-Indigo Primary in Dark Mode (6.9:1 AA+ with #0f111c ink) */
+  --wg-indigo: #818cf8;
+  --wg-indigo-hover: #a5b4fc;
+  --wg-indigo-ink: #0f111c;
+  --wg-highlight: #34d399;
+  --wg-highlight-ink: #081e16;
+  --wg-emerald-text: #34d399;
+
+  /* Dark-Mode Status Pill Fills (High-Contrast Dark Ink on Luminous Fills) */
+  --wg-status-done: #34d399;
+  --wg-status-working: #fbbf24;
+  --wg-status-stuck: #fb7185;
+  --wg-status-review: #38bdf8;
+  --wg-status-planned: #a78bfa;
+  --wg-status-ink: #0f111c;
+
+  --wg-indigo-wash: rgba(129, 140, 248, 0.16);
+  --wg-indigo-border: rgba(129, 140, 248, 0.42);
+  --wg-emerald-wash: rgba(52, 211, 153, 0.14);
+  --wg-emerald-border: rgba(52, 211, 153, 0.36);
+  --wg-amber-wash: rgba(251, 191, 36, 0.14);
+  --wg-amber-border: rgba(251, 191, 36, 0.36);
+  --wg-rose-wash: rgba(251, 113, 133, 0.16);
+  --wg-rose-border: rgba(251, 113, 133, 0.4);
+  --wg-sky-wash: rgba(56, 189, 248, 0.14);
+  --wg-sky-border: rgba(56, 189, 248, 0.36);
+
+  --wg-border: #2b3048;
+  --wg-border-strong: #3e4566;
+  --wg-border-subtle: #1f2336;
+  --backdrop: rgba(6, 7, 13, 0.78);
+  --wg-shadow-card: 0 1px 0 rgba(242, 244, 251, 0.08) inset, 0 8px 24px rgba(0, 0, 0, 0.38);
+  --wg-shadow-elevated: 0 1px 0 rgba(242, 244, 251, 0.12) inset, 0 20px 44px rgba(0, 0, 0, 0.56);
+  --wg-focus-ring: 0 0 0 2px #0f111c, 0 0 0 4px #818cf8;
+
+  --background: #0f111c;
+  --app-bg: #0b0d16;
+  --foreground: #f2f4fb;
+  --surface: #181b2b;
+  --card: #1f2336;
+  --card-foreground: #f2f4fb;
+  --popover: #1f2336;
+  --popover-foreground: #f2f4fb;
+  --primary: #818cf8;
+  --primary-foreground: #0f111c;
+  --secondary: #262b42;
+  --secondary-foreground: #f2f4fb;
+  --muted: #181b2b;
+  --muted-foreground: #9fa6c3;
+  --accent: #818cf8;
+  --accent-foreground: #0f111c;
+  --highlight: #34d399;
+  --highlight-foreground: #081e16;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #0f111c;
+  --border: #2b3048;
+  --border-strong: var(--wg-border-strong);
+  --border-subtle: var(--wg-border-subtle);
+  --input: #3e4566;
+  --ring: #818cf8;
+
+  --chart-1: #818cf8;
+  --chart-2: #34d399;
+  --chart-3: #fbbf24;
+  --chart-4: #fb7185;
+  --chart-5: #38bdf8;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #181b2b;
+  --focus-ring: #818cf8;
+  --disabled-opacity: 0.45;
+  --chart-grid: rgba(242, 244, 251, 0.10);
+  --chart-axis: #9fa6c3;
+}
+
+.wg-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.wg-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Registered 5-Profile Motion Keyframes */
+@keyframes wgStatusPillFlip {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  65% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes wgGridRowInsert {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wgViewTabGlide {
+  from {
+    opacity: 0.4;
+    transform: translateX(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes wgCellFocusSnap {
+  0% {
+    box-shadow: 0 0 0 0 var(--wg-indigo-wash);
+  }
+  100% {
+    box-shadow: 0 0 0 2px var(--primary);
+  }
+}
+
+@keyframes wgProgressBarFill {
+  from {
+    transform: scaleX(0.35);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes wgShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.wg-pill-flip {
+  animation: wgStatusPillFlip var(--duration-base) var(--ease-spring) both;
+}
+
+.wg-row-insert {
+  animation: wgGridRowInsert var(--duration-base) var(--ease-out) both;
+}
+
+.wg-tab-glide {
+  animation: wgViewTabGlide var(--duration-fast) var(--ease-snappy) both;
+}
+
+.wg-cell-snap {
+  animation: wgCellFocusSnap var(--duration-fast) var(--ease-snappy) both;
+}
+
+.wg-progress-fill {
+  transform-origin: left center;
+  transition: width var(--duration-base) var(--ease-out);
+  animation: wgProgressBarFill var(--duration-slow) var(--ease-out) both;
+}
+
+.wg-skeleton {
+  background: linear-gradient(90deg, var(--surface) 25%, var(--wg-surface-hover) 50%, var(--surface) 75%);
+  background-size: 200% 100%;
+  animation: wgShimmer 1.5s linear infinite;
+}
+
+[data-offscreen="true"],
+[data-offscreen="true"] * {
+  animation-play-state: paused !important;
+}
+
+/* Mount-Safe Scroll Reveal */
+.wg-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .wg-reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity var(--duration-slow) var(--ease-out) var(--wg-delay, 0ms),
+    transform var(--duration-slow) var(--ease-out) var(--wg-delay, 0ms);
+}
+
+.js-ready .wg-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (scripting: none) {
+  .wg-reveal,
+  .js-ready .wg-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .wg-reveal,
+  .js-ready .wg-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  table,
+  tr,
+  button,
+  input {
+    border: 1px solid CanvasText;
+  }
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

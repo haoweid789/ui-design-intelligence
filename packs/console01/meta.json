@@ -1,0 +1,117 @@
+{
+  "id": "console01",
+  "name": "Console01 — Y2K Chrome Web",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "retro-y2k",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Y2K 2001 console-chrome gaming portal with brushed-periwinkle beveled metal panels, halftone carbon nav glowing amber, and circuit-board hero grids.",
+  "supports": [
+    "landing",
+    "gaming-portal",
+    "catalog",
+    "dashboard",
+    "guides",
+    "settings",
+    "docs",
+    "pricing",
+    "auth"
+  ],
+  "palette": {
+    "background": "#151724",
+    "surface": "#23283d",
+    "ink": "#f2f5ff",
+    "accent": "#f59e0b",
+    "highlight": "#818cf8"
+  },
+  "typography": {
+    "sans": "Space Grotesk",
+    "mono": "JetBrains Mono",
+    "display": "Barlow Condensed"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1360px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce halts amber LED blink, circuit trace pulses, and marquee motion while keeping HUD legible",
+    "keyboardNav": "Full arrow-key listbox selects, Cmd/Ctrl+K command palette with nested Escape, 2px amber focus outlines"
+  },
+  "motionProfile": [
+    "bevel-press-detent",
+    "amber-led-blink",
+    "circuit-trace-flow",
+    "cartridge-slot-slide",
+    "marquee-pixel-scroll"
+  ],
+  "recommendedFor": [
+    "Retro Y2K gaming portals, cartridge libraries, and collector archives",
+    "Tactile beveled hardware control panels and nostalgic cyber-chrome web apps",
+    "Strategy guide databases, speedrun scoreboards, and club membership storefronts",
+    "Interactive 2001-era microsites requiring modern WCAG 2.2 AA accessibility"
+  ],
+  "keywords": [
+    "console01",
+    "y2k",
+    "2001",
+    "retro",
+    "chrome",
+    "bevel",
+    "periwinkle",
+    "amber",
+    "gaming",
+    "cartridge",
+    "halftone",
+    "circuit",
+    "dark"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ChromePortalShell.tsx",
+    "templates/BevelCartridgeGrid.tsx",
+    "templates/CircuitStatusHud.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.25rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/console01-hero.webp"
+  }
+}

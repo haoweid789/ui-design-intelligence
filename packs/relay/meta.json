@@ -1,0 +1,120 @@
+{
+  "id": "relay",
+  "name": "Relay — AI Chatbot & Support",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ai-chatbot",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "radius": "0.5rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/relay-hero.webp"
+  },
+  "tagline": "Sky-blue omnichannel AI chatbot and support inbox with illustrated customer avatars, workflow pills, and 3-pane live chat.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#fcfcfd",
+    "ink": "#242f47",
+    "accent": "#0d66e9",
+    "highlight": "#22c55e"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables directional message streams, pill pops, typing pulses, drawer slides, and reveal transforms",
+    "keyboardNav": "Esc closes overlays and nested modals, focus trap in mobile drawer, Cmd/Ctrl+K opens support command palette, focus-visible cobalt rings"
+  },
+  "motionProfile": [
+    "message-stream-in",
+    "workflow-pill-pop",
+    "typing-dot-pulse",
+    "copilot-drawer-slide",
+    "source-card-lift"
+  ],
+  "recommendedFor": [
+    "Omnichannel AI customer support consoles & shared inboxes",
+    "AI copilot live-chat widgets & automated ticket triage workspaces",
+    "Help center knowledge-base grounding & confidence management portals",
+    "SLA monitoring, deflection telemetry, and customer operations SaaS"
+  ],
+  "keywords": [
+    "relay",
+    "chatbot",
+    "ai-agent",
+    "support",
+    "inbox",
+    "live-chat",
+    "helpdesk",
+    "copilot",
+    "knowledge-base",
+    "omnichannel",
+    "customer-ops",
+    "sky-blue",
+    "sla",
+    "tickets",
+    "saas",
+    "dashboard",
+    "landing"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ChatbotInboxShell.tsx",
+    "templates/AiSupportCopilotThread.tsx",
+    "templates/KnowledgeBaseSources.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "newswire",
+  "name": "Newswire — Global News",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "media-news",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Flat white global news network with high-density scannable headlines, warm signature-amber section dividers, live crimson broadcast badges, and clean columns.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f6f6f6",
+    "ink": "#111111",
+    "accent": "#c81e1e",
+    "highlight": "#d97706"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Instrument Serif"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1360px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 5.96:1 live crimson on white, 18.9:1 primary ink)",
+    "reducedMotion": "prefers-reduced-motion: reduce halts live beacon pulses, ticker glides, and section rule sweeps",
+    "keyboardNav": "Skip link to main dispatch, Tab-navigable desk filters, Cmd/Ctrl+K newsroom command search, capture-phase Esc"
+  },
+  "motionProfile": [
+    "live-dot-beacon",
+    "headline-row-fade",
+    "ticker-smooth-glide",
+    "section-rule-draw",
+    "reader-drawer-slide"
+  ],
+  "recommendedFor": [
+    "Global breaking-news portals and live dispatch wires",
+    "Multi-desk editorial broadsheets and investigative journals",
+    "Real-time broadcast newsrooms and correspondent dashboards",
+    "Subscriber editions, regional desks, and archival press hubs"
+  ],
+  "keywords": [
+    "newswire",
+    "news",
+    "broadsheet",
+    "journalism",
+    "editorial",
+    "breaking",
+    "live-wire",
+    "press",
+    "media",
+    "crimson",
+    "amber",
+    "light",
+    "high-density",
+    "dispatch"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/NewsroomShell.tsx",
+    "templates/LiveWireFeedList.tsx",
+    "templates/BroadsheetLeadGrid.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.25rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/newswire-hero.webp"
+  }
+}

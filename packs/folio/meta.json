@@ -1,0 +1,111 @@
+{
+  "id": "folio",
+  "name": "Folio — Block Workspace",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "productivity-docs",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.375rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/folio-hero.webp"
+  },
+  "tagline": "Warm paper block-based workspace and knowledge base inspired by collaborative document studios.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f7f6f3",
+    "ink": "#191918",
+    "accent": "#2383e2",
+    "highlight": "#eb5757"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables reveal, pop-in, shimmer, and caret animations",
+    "keyboardNav": "Esc closes overlays and slash popovers, Cmd/Ctrl+K opens quick search, focus-visible blue rings"
+  },
+  "motionProfile": [
+    "slash-menu-pop",
+    "block-drag-settle",
+    "sidebar-collapse",
+    "arrow-cta-slide",
+    "editor-caret-blink"
+  ],
+  "recommendedFor": [
+    "Collaborative wikis, team knowledge bases & docs",
+    "Block-based editors & AI writing assistants",
+    "Project roadmaps, databases & notes apps"
+  ],
+  "keywords": [
+    "folio",
+    "workspace",
+    "docs",
+    "wiki",
+    "blocks",
+    "notes",
+    "database",
+    "slash-menu",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/BlockWorkspaceShell.tsx",
+    "templates/BlockSlashEditor.tsx",
+    "templates/DatabaseRollupView.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

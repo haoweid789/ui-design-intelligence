@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Slidecraft — AI Decks",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#f7f9ff", "Dark": "#0c1024" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#eef3fe", "Dark": "#090c1c" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#161c3a" } },
+    { "name": "color/surface-elevated", "type": "COLOR", "valuesByMode": { "Light": "#f0f5ff", "Dark": "#1e264d" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#11162b", "Dark": "#f5f7ff" } },
+    { "name": "color/ink-secondary", "type": "COLOR", "valuesByMode": { "Light": "#2c3554", "Dark": "#d2dcf2" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#4d5878", "Dark": "#a9b7d6" } },
+    { "name": "color/primary", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#38bdf8" } },
+    { "name": "color/primary-foreground", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#081521" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#6d28d9", "Dark": "#a78bfa" } },
+    { "name": "color/success", "type": "COLOR", "valuesByMode": { "Light": "#15803d", "Dark": "#4ade80" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#be123c", "Dark": "#fb7185" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#38bdf8" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#6d28d9", "Dark": "#a78bfa" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#15803d", "Dark": "#4ade80" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#be123c", "Dark": "#fb7185" } },
+    { "name": "radius/card", "type": "FLOAT", "valuesByMode": { "Light": 16, "Dark": 16 } },
+    { "name": "radius/pill", "type": "FLOAT", "valuesByMode": { "Light": 9999, "Dark": 9999 } }
+  ]
+}

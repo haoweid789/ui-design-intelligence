@@ -1,0 +1,116 @@
+{
+  "id": "blitz",
+  "name": "Blitz — Browser Game Portal",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "gaming-arcade",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.75rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/blitz-hero.webp"
+  },
+  "tagline": "OLED-dark browser game portal with bento discovery grids, instant-play iframe wrapper, theater/fullscreen bar, and multiplayer lobby HUD.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0f1117",
+    "surface": "#17191f",
+    "ink": "#f8fafc",
+    "accent": "#00e5ff",
+    "highlight": "#c7ff5b"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables card hover pop, pulse loops, shimmer sweeps, and entrance transforms",
+    "keyboardNav": "Esc exits theater/modals/drawers with nested layer discipline, Cmd/Ctrl+K opens quick game search, focus trap in mobile drawer"
+  },
+  "motionProfile": [
+    "card-hover-pop",
+    "instant-play-reveal",
+    "loot-drop-pulse",
+    "theater-frame-snap",
+    "lobby-drawer-slide"
+  ],
+  "recommendedFor": [
+    "Browser game portals & instant-play HTML5/WebGL arcades",
+    "Multiplayer .io lobbies, tournament brackets & squad matchmaking HUDs",
+    "Interactive web playgrounds, live leaderboards & player XP dashboards"
+  ],
+  "keywords": [
+    "blitz",
+    "browser-game",
+    "arcade",
+    "portal",
+    "html5",
+    "webgl",
+    "multiplayer",
+    "lobby",
+    "dark-mode",
+    "gaming",
+    "oled",
+    "hud",
+    "leaderboard",
+    "tournaments"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/GamePortalShell.tsx",
+    "templates/ArcadeGameTileGrid.tsx",
+    "templates/LobbyMatchmakingDrawer.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

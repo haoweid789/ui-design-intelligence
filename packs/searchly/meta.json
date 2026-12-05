@@ -1,0 +1,117 @@
+{
+  "id": "searchly",
+  "name": "Searchly — Search API",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "cloud-search",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/searchly-hero.webp"
+  },
+  "tagline": "Midnight-navy instant search and discovery API platform with tightly tracked Space Grotesk headings, electric-blue CTAs, and sub-10ms latency gauges.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0a1026",
+    "surface": "#131c3d",
+    "ink": "#f1f5ff",
+    "accent": "#3b82f6",
+    "highlight": "#38bdf8"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1328px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (17.26:1 AAA #f1f5ff on #0a1026 dark, 5.17:1 AA #ffffff on #2563eb CTA, 8.79:1 AAA #38bdf8 telemetry on #0a1026, 6.70:1 AA+ #ffffff on #1d4ed8 light)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes telemetry pulses and skeletons, and disables hit-row cascades, latency snaps, facet pops, score fills, and scroll reveals",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K search command palette with ArrowUp/ArrowDown/Enter and nested Escape, keyboard-reorderable relevance criteria, mobile drawer Escape focus restoration"
+  },
+  "motionProfile": [
+    "hit-row-cascade",
+    "latency-bar-snap",
+    "facet-chip-pop",
+    "stage-band-fade",
+    "score-meter-fill"
+  ],
+  "recommendedFor": [
+    "Hosted instant search & AI discovery API platforms",
+    "Hybrid keyword + semantic vector search playgrounds & relevance tuners",
+    "Edge search analytics consoles, query latency monitors & index managers",
+    "Developer API documentation portals, pricing calculators & SaaS search hubs"
+  ],
+  "keywords": [
+    "searchly",
+    "search-api",
+    "cloud-search",
+    "instant-search",
+    "discovery",
+    "hybrid-search",
+    "vector-search",
+    "relevance-ranking",
+    "midnight-navy",
+    "electric-blue",
+    "latency-gauge",
+    "facets",
+    "devtools",
+    "dark"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/SearchPlatformShell.tsx",
+    "templates/InstantSearchPlayground.tsx",
+    "templates/RelevanceRankingPanel.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

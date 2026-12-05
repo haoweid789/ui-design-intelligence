@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Hypercar — Bespoke Cathedral",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#f7f6f2", "Dark": "#050506" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f1efe9", "Dark": "#08080a" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#101013" } },
+    { "name": "color/surface-raised", "type": "COLOR", "valuesByMode": { "Light": "#efede6", "Dark": "#18181d" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#09090b", "Dark": "#f6f5f0" } },
+    { "name": "color/ink-soft", "type": "COLOR", "valuesByMode": { "Light": "#2e2d2a", "Dark": "#cfcdc4" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#55534d", "Dark": "#a5a299" } },
+    { "name": "color/primary", "type": "COLOR", "valuesByMode": { "Light": "#7c6112", "Dark": "#d4af37" } },
+    { "name": "color/primary-hover", "type": "COLOR", "valuesByMode": { "Light": "#634d0d", "Dark": "#e2c158" } },
+    { "name": "color/primary-foreground", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#050506" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#9a7b1c", "Dark": "#ffffff" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#09090b24", "Dark": "#f6f5f024" } },
+    { "name": "color/ok", "type": "COLOR", "valuesByMode": { "Light": "#15803d", "Dark": "#4ade80" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#9a5b06", "Dark": "#f5b942" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#b91c1c", "Dark": "#f87171" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#7c6112", "Dark": "#d4af37" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#09090b", "Dark": "#f6f5f0" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#7dd3fc" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#55534d", "Dark": "#a5a299" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 0, "Dark": 0 } }
+  ]
+}

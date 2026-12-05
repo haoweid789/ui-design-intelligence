@@ -1,0 +1,117 @@
+{
+  "id": "vault",
+  "name": "Vault — Crypto Exchange",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "crypto-trading",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.25rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/vault-hero.webp"
+  },
+  "tagline": "Institutional trading-floor exchange interface on #0b0e11 slate with #f0b90b bullion-gold actions, #0ecb81/#f6465d orderbook depth, and zero-latency tickets.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0b0e11",
+    "surface": "#161a1e",
+    "ink": "#eaecef",
+    "accent": "#f0b90b",
+    "highlight": "#0ecb81"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display; 10.74:1 AAA #0b0e11 ink on #f0b90b bullion gold, 7.11:1 AAA on light #c99400)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables depth bar scaling, tick flashes, row snaps, toast motion, live beacons, and reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K market switcher with ArrowUp/Down/Enter, nested Esc closes topmost overlay, bullion focus-visible rings"
+  },
+  "motionProfile": [
+    "depth-bar-scale",
+    "price-tick-flash",
+    "order-fill-toast",
+    "book-row-snap",
+    "ticket-tab-shift"
+  ],
+  "recommendedFor": [
+    "Institutional crypto exchanges, spot orderbooks & perpetual futures terminals",
+    "Multi-venue liquidity depth desks, OTC RFQ counters & prime execution UIs",
+    "Qualified custody dashboards, proof-of-reserves portals & treasury vaults",
+    "Market-maker API consoles, latency telemetry views & programmatic trading workspaces"
+  ],
+  "keywords": [
+    "vault",
+    "crypto",
+    "exchange",
+    "trading",
+    "orderbook",
+    "spot",
+    "perpetuals",
+    "custody",
+    "liquidity",
+    "bullion-gold",
+    "slate",
+    "terminal",
+    "tabular",
+    "fintech"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ExchangeTerminalShell.tsx",
+    "templates/OrderBookDepthPanel.tsx",
+    "templates/SpotTradeTicket.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "erpgrid",
+  "name": "Erpgrid — Enterprise Suite",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "enterprise-erp",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.25rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/erpgrid-hero.webp"
+  },
+  "tagline": "Enterprise cloud ERP and application-frame console pairing warm neutral ladders, flat cobalt bands, charcoal-only primary actions, and dense audit tables.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#f8f7f5",
+    "surface": "#ffffff",
+    "ink": "#1a1918",
+    "accent": "#0a6ed1",
+    "highlight": "#c73828"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (16.40:1 AAA #1a1918 on #f8f7f5 light, 17.56:1 AAA on #ffffff, 5.04:1 AA #ffffff on #0a6ed1 cobalt, 5.22:1 AA #ffffff on #c73828 crimson, 16.90:1 AAA #f4f3f1 on #121211 dark, 7.37:1 AAA #121211 on #60a5fa dark cobalt)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables frame snaps, row focus glides, KPI tile settles, tab shifts, drawer openings, and ambient close-readiness pulses while keeping full visibility",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K ledger command palette with ArrowUp/ArrowDown/Enter and nested Escape, custom entity Select with capture-phase Escape, and keyboard-accessible approval rows"
+  },
+  "motionProfile": [
+    "frame-panel-snap",
+    "row-focus-glide",
+    "kpi-tile-settle",
+    "tab-bar-shift",
+    "drawer-steady-open"
+  ],
+  "recommendedFor": [
+    "Enterprise cloud ERP, general ledger & multi-entity consolidation suites",
+    "Procurement approval workflows, purchase-order consoles & cost-center trackers",
+    "SOX compliance audit trails, journal entry inspectors & treasury operations",
+    "High-density B2B supply chain and organizational hierarchy workspaces"
+  ],
+  "keywords": [
+    "erpgrid",
+    "erp",
+    "enterprise",
+    "finance",
+    "procurement",
+    "ledger",
+    "audit",
+    "compliance",
+    "supply-chain",
+    "cobalt",
+    "warm-neutral",
+    "charcoal",
+    "application-frame",
+    "light"
+  ],
+  "files": [
+    "ACCESSIBILITY.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "CHANGELOG.md",
+    "CHECKLIST.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "DESIGN.md",
+    "EVALS.md",
+    "LICENSE.md",
+    "MOTION.md",
+    "NOTICE.md",
+    "README.md",
+    "SKILL.md",
+    "lint.json",
+    "meta.json",
+    "templates/CommandPalette.tsx",
+    "templates/EnterpriseFrameShell.tsx",
+    "templates/OrgHierarchyInspector.tsx",
+    "templates/ProcurementLedgerGrid.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx",
+    "templates/StatusBadge.tsx",
+    "tokens.css",
+    "tokens/figma-variables.json",
+    "tokens/tailwind.css",
+    "tokens/tokens.json"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "synthesizer",
+  "name": "Synthesizer — AI Voice Lab",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ai-voice",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.75rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/synthesizer-hero.webp"
+  },
+  "tagline": "Dark cinematic AI voice synthesis and dubbing studio featuring procedural audio waveforms, voice-clone timbre sliders, and low-latency streaming previews.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0c0c0e",
+    "surface": "#16161a",
+    "ink": "#f5f5f7",
+    "accent": "#f5f5f7",
+    "highlight": "#38bdf8"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Instrument Serif"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (18.63:1 AAA #f5f5f7 on #0c0c0e dark, 18.63:1 AAA #0c0c0e on #f5f5f7 ivory CTA pill, 9.75:1 AAA #38bdf8 sky highlight on #0c0c0e, 18.42:1 AAA #101014 on #fafaf9 light)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes procedural waveform oscillation into crisp static harmonic bars and disables playhead sweeps, card lifts, and scroll reveals",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K studio command palette with ArrowUp/ArrowDown/Enter and nested Escape, Space playback toggle, keyboard range sliders for Stability/Clarity/Pace"
+  },
+  "motionProfile": [
+    "waveform-oscillate",
+    "playhead-smooth-flow",
+    "slider-detent-snap",
+    "voice-card-lift",
+    "pill-invert-press"
+  ],
+  "recommendedFor": [
+    "AI voice synthesis, text-to-speech studios, and multilingual dubbing platforms",
+    "Procedural audio waveform workbenches and real-time voice cloning consoles",
+    "Low-latency streaming audio API portals, developer docs, and credit calculators",
+    "Editorial audio storytelling tools combining serene display serif with dark studio chrome"
+  ],
+  "keywords": [
+    "synthesizer",
+    "ai-voice",
+    "voice-lab",
+    "text-to-speech",
+    "audio-waveform",
+    "dubbing",
+    "voice-cloning",
+    "streaming-audio",
+    "instrument-serif",
+    "obsidian",
+    "ivory-pill",
+    "studio",
+    "dark"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/VoiceStudioShell.tsx",
+    "templates/WaveformSynthesisCanvas.tsx",
+    "templates/VoiceTimbreControls.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

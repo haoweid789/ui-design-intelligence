@@ -1,0 +1,117 @@
+{
+  "id": "haven",
+  "name": "Haven — Hospitality & Stays",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "travel-hospitality",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.875rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/haven-hero.webp"
+  },
+  "tagline": "Warm photography-led hospitality marketplace with pill search bars, #e63956 coral-rose primary CTAs, 14px stay cards, and transparent nightly pricing.",
+  "supports": [
+    "landing",
+    "marketplace",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f7f7f7",
+    "ink": "#222222",
+    "accent": "#e63956",
+    "highlight": "#1f2937"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (15.9:1 AAA charcoal ink on pure white, 5.4:1 AA muted metadata, 14.7:1 AAA deep dusk highlight, 5.3:1 AA coral hover CTA)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables stay card lift, wishlist heart pop, gallery crossfade, sheet glide, shimmer sweeps, and reveal transforms",
+    "keyboardNav": "Skip link to #main-content, nested Esc closes topmost popover or palette, Cmd/Ctrl+K opens destination command palette, focus-visible coral rings"
+  },
+  "motionProfile": [
+    "stay-card-lift",
+    "pill-search-expand",
+    "wishlist-heart-pop",
+    "gallery-crossfade",
+    "sheet-glide-up"
+  ],
+  "recommendedFor": [
+    "Vacation rental & boutique hospitality stay marketplaces",
+    "Retreat booking portals, wellness getaways & local guide directories",
+    "Host revenue consoles, seasonal pricing calendars & reservation managers",
+    "Travel discovery grids with transparent total-with-taxes pricing toggles"
+  ],
+  "keywords": [
+    "haven",
+    "travel",
+    "hospitality",
+    "stays",
+    "retreats",
+    "local-guides",
+    "booking",
+    "marketplace",
+    "pill-search",
+    "wishlist",
+    "nightly-pricing",
+    "coral-rose",
+    "vacation-rentals",
+    "host-console"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/StayMarketplaceShell.tsx",
+    "templates/PillSearchBar.tsx",
+    "templates/StayListingCard.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

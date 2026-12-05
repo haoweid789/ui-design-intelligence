@@ -1,0 +1,289 @@
+/* Hypercar — Bespoke Cathedral Design Tokens, Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Hypercar Cathedral Core Tokens (Dark Default) */
+  --hc-void: #050506;
+  --hc-plinth: #101013;
+  --hc-plinth-raised: #18181d;
+  --hc-plinth-hover: #202026;
+  --hc-ivory: #f6f5f0;
+  --hc-ivory-soft: #cfcdc4;
+  --hc-muted-ink: #a5a299;
+  --hc-gold: #d4af37;
+  --hc-gold-hover: #e2c158;
+  --hc-gold-ink: #050506;
+  --hc-gold-wash: rgba(212, 175, 55, 0.14);
+  --hc-gold-border: rgba(212, 175, 55, 0.42);
+  --hc-hairline: rgba(246, 245, 240, 0.12);
+  --hc-hairline-strong: rgba(246, 245, 240, 0.28);
+  --hc-specular: inset 0 1px 0 rgba(246, 245, 240, 0.14);
+  --hc-scrim: rgba(5, 5, 6, 0.78);
+
+  /* Semantic Status Tokens */
+  --hc-ok: #4ade80;
+  --hc-ok-wash: rgba(74, 222, 128, 0.14);
+  --hc-warn: #f5b942;
+  --hc-warn-wash: rgba(245, 185, 66, 0.15);
+  --hc-danger: #f87171;
+  --hc-danger-wash: rgba(248, 113, 113, 0.15);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #050506;
+  --foreground: #f6f5f0;
+  --app-bg: #08080a;
+  --surface: #101013;
+  --card: #101013;
+  --card-foreground: #f6f5f0;
+  --popover: #141418;
+  --popover-foreground: #f6f5f0;
+  --primary: #d4af37;
+  --primary-foreground: #050506;
+  --secondary: #18181d;
+  --secondary-foreground: #f6f5f0;
+  --muted: #141418;
+  --muted-foreground: #a5a299;
+  --accent: #d4af37;
+  --accent-foreground: #050506;
+  --highlight: #ffffff;
+  --destructive: #f87171;
+  --destructive-foreground: #050506;
+  --warning: #f5b942;
+  --border: rgba(246, 245, 240, 0.14);
+  --input: rgba(246, 245, 240, 0.24);
+  --ring: #d4af37;
+  --radius: 0px;
+
+  /* Typography */
+  --font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --font-display: var(--font-barlow-condensed, "Barlow Condensed", "Inter", sans-serif);
+  --font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+
+  /* Motion Curves & Durations */
+  --hc-dur-fast: 160ms;
+  --hc-dur-base: 320ms;
+  --hc-dur-slow: 680ms;
+  --hc-ease-cathedral: cubic-bezier(0.16, 1, 0.3, 1);
+  --hc-ease-machined: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* Data Visualization (5-Series Wind-Tunnel & Telemetry Palette) */
+  --chart-1: #d4af37;
+  --chart-2: #f6f5f0;
+  --chart-3: #7dd3fc;
+  --chart-4: #a5a299;
+  --chart-5: #f87171;
+  --chart-grid: rgba(246, 245, 240, 0.10);
+  --chart-axis: #a5a299;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #141418;
+  --border-strong: rgba(246, 245, 240, 0.24);
+  --success: #34d399;
+  --focus-ring: #d4af37;
+  --disabled-opacity: 0.45;
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Limestone Gallery Light Companion */
+  --hc-void: #f7f6f2;
+  --hc-plinth: #ffffff;
+  --hc-plinth-raised: #efede6;
+  --hc-plinth-hover: #e7e4db;
+  --hc-ivory: #09090b;
+  --hc-ivory-soft: #2e2d2a;
+  --hc-muted-ink: #55534d;
+  --hc-gold: #7c6112;
+  --hc-gold-hover: #634d0d;
+  --hc-gold-ink: #ffffff;
+  --hc-gold-wash: rgba(124, 97, 18, 0.10);
+  --hc-gold-border: rgba(154, 123, 28, 0.48);
+  --hc-hairline: rgba(9, 9, 11, 0.12);
+  --hc-hairline-strong: rgba(9, 9, 11, 0.28);
+  --hc-specular: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --hc-scrim: rgba(9, 9, 11, 0.62);
+
+  /* Light Semantic Status Tokens */
+  --hc-ok: #15803d;
+  --hc-ok-wash: rgba(21, 128, 61, 0.10);
+  --hc-warn: #9a5b06;
+  --hc-warn-wash: rgba(154, 91, 6, 0.12);
+  --hc-danger: #b91c1c;
+  --hc-danger-wash: rgba(185, 28, 28, 0.10);
+
+  /* Light Semantic Bridge */
+  --background: #f7f6f2;
+  --foreground: #09090b;
+  --app-bg: #f1efe9;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #09090b;
+  --popover: #ffffff;
+  --popover-foreground: #09090b;
+  --primary: #7c6112;
+  --primary-foreground: #ffffff;
+  --secondary: #efede6;
+  --secondary-foreground: #09090b;
+  --muted: #efede6;
+  --muted-foreground: #55534d;
+  --accent: #7c6112;
+  --accent-foreground: #ffffff;
+  --highlight: #09090b;
+  --destructive: #b91c1c;
+  --destructive-foreground: #ffffff;
+  --warning: #9a5b06;
+  --border: rgba(9, 9, 11, 0.14);
+  --input: rgba(9, 9, 11, 0.28);
+  --ring: #7c6112;
+
+  /* Light Data Visualization */
+  --chart-1: #7c6112;
+  --chart-2: #09090b;
+  --chart-3: #0369a1;
+  --chart-4: #55534d;
+  --chart-5: #b91c1c;
+  --chart-grid: rgba(9, 9, 11, 0.10);
+  --chart-axis: #55534d;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #efede6;
+  --border-strong: rgba(9, 9, 11, 0.28);
+  --success: #047857;
+  --focus-ring: #7c6112;
+  --disabled-opacity: 0.45;
+}
+
+/* Monolith Architectural Surfaces */
+.hc-plinth {
+  background-color: var(--hc-plinth);
+  border: 1px solid var(--hc-hairline);
+  box-shadow: var(--hc-specular);
+  border-radius: 0px;
+}
+
+.hc-hairline-b {
+  border-bottom: 1px solid var(--hc-hairline);
+}
+
+.hc-hairline-t {
+  border-top: 1px solid var(--hc-hairline);
+}
+
+.hc-gold-rule {
+  height: 1px;
+  background-color: var(--hc-gold);
+  transform-origin: left center;
+}
+
+/* Keyframe Motion Vocabulary */
+@keyframes hc-monolith-curtain-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hc-gold-hairline-draw {
+  from {
+    transform: scaleX(0);
+    opacity: 0.4;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes hc-aero-curve-trace {
+  from {
+    stroke-dashoffset: 620;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes hc-chassis-serial-reveal {
+  from {
+    opacity: 0;
+    letter-spacing: 0.34em;
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0.18em;
+  }
+}
+
+@keyframes hc-cta-austere-invert {
+  from {
+    opacity: 0.85;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Progressive-Enhancement Scroll Reveal (Visible Without JS) */
+.hc-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .hc-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity var(--hc-dur-slow) var(--hc-ease-cathedral) var(--hc-reveal-delay, 0ms),
+    transform var(--hc-dur-slow) var(--hc-ease-cathedral) var(--hc-reveal-delay, 0ms);
+}
+
+.js-ready .hc-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Offscreen Ambient Pause */
+[data-offscreen="true"],
+[data-offscreen="true"] * {
+  animation-play-state: paused !important;
+}
+
+/* Accessibility: Reduced Motion & Forced Colors */
+@media (prefers-reduced-motion: reduce) {
+  .js-ready .hc-reveal,
+  .js-ready .hc-reveal.is-in {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .hc-plinth,
+  .hc-gold-rule {
+    border-color: CanvasText;
+    forced-color-adjust: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

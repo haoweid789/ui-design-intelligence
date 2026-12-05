@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Estate — Real Estate & Property",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#0f1219" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f7f7f7", "Dark": "#0b0e14" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#f7f7f7", "Dark": "#181d29" } },
+    { "name": "color/card", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#181d29" } },
+    { "name": "color/navy-hero", "type": "COLOR", "valuesByMode": { "Light": "#1e2340", "Dark": "#1e2340" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#222222", "Dark": "#f8fafc" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#6c6c6c", "Dark": "#94a3b8" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#00deb6", "Dark": "#00deb6" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#1e2340", "Dark": "#f8fafc" } },
+    { "name": "color/teal-link", "type": "COLOR", "valuesByMode": { "Light": "#11828d", "Dark": "#2dd4bf" } },
+    { "name": "color/coral", "type": "COLOR", "valuesByMode": { "Light": "#ff385c", "Dark": "#ff385c" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#da1249", "Dark": "#fb7185" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#dddddd", "Dark": "#f8fafc24" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#00deb6", "Dark": "#00deb6" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#ff385c", "Dark": "#ff385c" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#1e2340", "Dark": "#93c5fd" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#f59e0b", "Dark": "#fbbf24" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#da1249", "Dark": "#fb7185" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 12, "Dark": 12 } }
+  ]
+}

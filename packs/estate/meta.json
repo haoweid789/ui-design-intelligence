@@ -1,0 +1,117 @@
+{
+  "id": "estate",
+  "name": "Estate — Real Estate & Property",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "real-estate",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.75rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/estate-hero.webp"
+  },
+  "tagline": "Modern property marketplace pairing deep #1e2340 search cards with #00deb6 mint-teal CTAs, AI home search, and listing grids.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f7f7f7",
+    "ink": "#222222",
+    "accent": "#00deb6",
+    "highlight": "#1e2340"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display; 10.6:1 AAA dark ink on #00deb6 mint)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables card hover springs, heart pop, shimmer sweeps, bar settles, and reveal transforms",
+    "keyboardNav": "Skip link to #main-content, nested Esc closes topmost overlay, Cmd/Ctrl+K opens neighborhood command palette, focus-visible mint rings"
+  },
+  "motionProfile": [
+    "listing-card-rise",
+    "map-pan-glide",
+    "heart-toggle-pop",
+    "shimmer-skeleton",
+    "mortgage-bar-settle"
+  ],
+  "recommendedFor": [
+    "Residential property marketplaces & home discovery portals",
+    "Mortgage calculators, affordability tools & lending dashboards",
+    "Brokerage agent consoles, viewing schedulers & saved shortlists",
+    "Rental discovery grids, neighborhood analytics & lease workflows"
+  ],
+  "keywords": [
+    "estate",
+    "real-estate",
+    "property",
+    "homes",
+    "rent",
+    "buy",
+    "mortgage",
+    "listings",
+    "brokerage",
+    "marketplace",
+    "neighborhood",
+    "affordability",
+    "mint",
+    "navy"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/PropertyPortalShell.tsx",
+    "templates/PropertyListingFilterGrid.tsx",
+    "templates/MortgageCalculatorCard.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

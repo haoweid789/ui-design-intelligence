@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Coffeehouse — Craft Retail",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#f7f5f0", "Dark": "#111c19" } },
+    { "name": "color/ceramic", "type": "COLOR", "valuesByMode": { "Light": "#eeebe4", "Dark": "#162420" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#182924" } },
+    { "name": "color/surface-raised", "type": "COLOR", "valuesByMode": { "Light": "#fcfbf9", "Dark": "#203630" } },
+    { "name": "color/house-green", "type": "COLOR", "valuesByMode": { "Light": "#1e3932", "Dark": "#0c1613" } },
+    { "name": "color/apron-green", "type": "COLOR", "valuesByMode": { "Light": "#006241", "Dark": "#22c58b" } },
+    { "name": "color/primary", "type": "COLOR", "valuesByMode": { "Light": "#00754a", "Dark": "#34d399" } },
+    { "name": "color/primary-ink", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#0c1a16" } },
+    { "name": "color/sage-light", "type": "COLOR", "valuesByMode": { "Light": "#d4e9e2", "Dark": "#1e3932" } },
+    { "name": "color/roast-gold", "type": "COLOR", "valuesByMode": { "Light": "#cba258", "Dark": "#dfc49d" } },
+    { "name": "color/gold-wash", "type": "COLOR", "valuesByMode": { "Light": "#faf6ee", "Dark": "#203630" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#1e3932", "Dark": "#f4f1ea" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#526861", "Dark": "#a4b9b1" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#9a6700", "Dark": "#fbbf24" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#b91c1c", "Dark": "#f87171" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#ddd8ce", "Dark": "#264038" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#00754a", "Dark": "#34d399" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#cba258", "Dark": "#dfc49d" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#1e3932", "Dark": "#6ee7b7" } },
+    { "name": "radius/card", "type": "FLOAT", "valuesByMode": { "Light": 12, "Dark": 12 } }
+  ]
+}

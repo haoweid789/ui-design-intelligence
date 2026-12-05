@@ -1,0 +1,118 @@
+{
+  "id": "arena",
+  "name": "Arena — Console Store",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "gaming-console",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Three-surface gaming console storefront pairing midnight-navy theater bands, cobalt-cyan hover-scale game tiles, and tactile haptic controller feature strips.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "ecommerce",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0a0f1c",
+    "surface": "#131c31",
+    "ink": "#f2f6ff",
+    "accent": "#0070d1",
+    "highlight": "#38bdf8"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1280px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables tile ring scale, channel glide, backdrop fade, and live pulse animations",
+    "keyboardNav": "Cmd+K storefront palette, Arrow keys navigate tiles and listbox options, nested Esc clears filters before closing dialogs, focus-visible cyan rings"
+  },
+  "motionProfile": [
+    "tile-cyan-ring-scale",
+    "channel-band-glide",
+    "hero-backdrop-fade",
+    "badge-live-pulse",
+    "tab-pill-shift"
+  ],
+  "recommendedFor": [
+    "Console hardware storefronts & interactive launch showcases",
+    "Digital game libraries, release calendars & bundle configurators",
+    "Subscription pass tier comparisons & media hubs",
+    "Esports hardware telemetry & tactile controller spec portals"
+  ],
+  "keywords": [
+    "arena",
+    "console",
+    "gaming",
+    "storefront",
+    "cobalt",
+    "cyan",
+    "midnight",
+    "haptic",
+    "controller",
+    "library",
+    "releases",
+    "esports",
+    "dark",
+    "ecommerce",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ConsoleHubShell.tsx",
+    "templates/GameTileCarouselRail.tsx",
+    "templates/ControllerSpecPanel.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.75rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/arena-hero.webp"
+  }
+}

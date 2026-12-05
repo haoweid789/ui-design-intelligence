@@ -1,0 +1,567 @@
+/* Gitforge — Code Platform — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Graph-Paper Engineering Palette (Default Light) */
+  --gf-bg: #ffffff;
+  --gf-app-bg: #f6f8fa;
+  --gf-surface: #f6f8fa;
+  --gf-surface-raised: #eff2f5;
+  --gf-surface-hover: #eaeef2;
+  --gf-surface-active: #e2e7ec;
+  --gf-ink: #1f2328;
+  --gf-ink-secondary: #32383f;
+  --gf-muted: #59636e;
+  --gf-faint: #656d76;
+
+  /* Pure-Black Showcase & Terminal Well Surfaces */
+  --gf-void: #000000;
+  --gf-void-surface: #0d1117;
+  --gf-void-raised: #161b22;
+  --gf-void-ink: #e6edf3;
+  --gf-void-muted: #8b949e;
+  --gf-void-border: #30363d;
+
+  /* Engineering Blue Primary, Emerald Merge-Ready Highlight & DevSecOps Signals */
+  --gf-blue: #0969da;
+  --gf-blue-hover: #0550ae;
+  --gf-blue-ink: #ffffff;
+  --gf-link: #0969da;
+  --gf-emerald: #1a7f37;
+  --gf-emerald-hover: #116329;
+  --gf-emerald-ink: #ffffff;
+  --gf-purple: #8250df;
+  --gf-purple-ink: #ffffff;
+  --gf-amber: #9a6700;
+  --gf-crimson: #cf222e;
+  --gf-crimson-hover: #a40e26;
+  --gf-crimson-ink: #ffffff;
+
+  /* Tinted Status & Check Washes */
+  --accent-wash: #ddf4ff;
+  --accent-border: rgba(9, 105, 218, 0.32);
+  --success: #1a7f37;
+  --success-wash: #dafbe1;
+  --success-border: rgba(26, 127, 55, 0.34);
+  --purple-wash: #fbefff;
+  --purple-border: rgba(130, 80, 223, 0.32);
+  --warning: #9a6700;
+  --warning-wash: #fff8c5;
+  --warning-border: rgba(154, 103, 0, 0.34);
+  --destructive-wash: #ffebe9;
+  --destructive-border: rgba(207, 34, 46, 0.34);
+
+  /* Pull-Request Diff Syntax Surfaces */
+  --gf-diff-add-bg: #e6ffec;
+  --gf-diff-add-gutter: #ccffd8;
+  --gf-diff-add-bar: #1a7f37;
+  --gf-diff-del-bg: #ffebe9;
+  --gf-diff-del-gutter: #ffd7d5;
+  --gf-diff-del-bar: #cf222e;
+  --gf-diff-hunk-bg: #ddf4ff;
+  --gf-diff-hunk-ink: #0969da;
+
+  /* Crisp 1px Hairlines, Graph-Paper Grid & Restrained Elevation */
+  --gf-border: #d0d7de;
+  --gf-border-muted: #d8dee4;
+  --gf-border-strong: #afb8c1;
+  --gf-grid-line: rgba(208, 215, 222, 0.55);
+  --gf-topbar-bg: rgba(246, 248, 250, 0.94);
+  --backdrop: rgba(31, 35, 40, 0.48);
+  --gf-shadow-btn: 0 1px 0 rgba(31, 35, 40, 0.04);
+  --gf-shadow-card: 0 1px 2px rgba(31, 35, 40, 0.05);
+  --gf-shadow-elevated: 0 6px 18px rgba(31, 35, 40, 0.09), 0 1px 2px rgba(31, 35, 40, 0.06);
+  --gf-shadow-palette: 0 20px 48px rgba(31, 35, 40, 0.18), 0 0 0 1px rgba(31, 35, 40, 0.08);
+  --gf-focus-glow: 0 0 0 2px #ffffff, 0 0 0 4px #0969da;
+
+  /* shadcn/ui & Tailwind CSS v4 Semantic Token Bridge */
+  --background: #ffffff;
+  --app-bg: #f6f8fa;
+  --foreground: #1f2328;
+  --surface: #f6f8fa;
+  --card: #ffffff;
+  --card-foreground: #1f2328;
+  --popover: #ffffff;
+  --popover-foreground: #1f2328;
+  --primary: #0969da;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f8fa;
+  --secondary-foreground: #1f2328;
+  --muted: #eff2f5;
+  --muted-foreground: #59636e;
+  --accent: #0969da;
+  --accent-foreground: #ffffff;
+  --highlight: #1a7f37;
+  --highlight-foreground: #ffffff;
+  --destructive: #cf222e;
+  --destructive-foreground: #ffffff;
+  --border: #d0d7de;
+  --input: #d0d7de;
+  --ring: #0969da;
+
+  /* Engineering Rounded Geometry (0.375rem Default) */
+  --radius: 0.375rem;
+  --radius-xs: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --gf-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --gf-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-sans: var(--gf-font-sans);
+  --font-mono: var(--gf-font-mono);
+  --font-display: var(--gf-font-sans);
+
+  /* Empirically Calibrated Motion Durations & Easing */
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+  --duration-slow: 420ms;
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-crisp: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.33, 1, 0.68, 1);
+
+  /* Interactive States */
+  --focus-ring: #0969da;
+  --selection-bg: rgba(9, 105, 218, 0.18);
+  --disabled-opacity: 0.5;
+
+  /* 5-Series DevSecOps & Delivery Data Visualization Palette */
+  --chart-1: #0969da;
+  --chart-2: #1a7f37;
+  --chart-3: #8250df;
+  --chart-4: #9a6700;
+  --chart-5: #cf222e;
+  --chart-grid: rgba(31, 35, 40, 0.08);
+  --chart-axis: #59636e;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eff2f5;
+  --border-strong: #afb8c1;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Deep Charcoal & Pure-Black Dark Mode Surface Ladder */
+  --gf-bg: #0d1117;
+  --gf-app-bg: #010409;
+  --gf-surface: #161b22;
+  --gf-surface-raised: #21262d;
+  --gf-surface-hover: #292f38;
+  --gf-surface-active: #30363d;
+  --gf-ink: #e6edf3;
+  --gf-ink-secondary: #c9d1d9;
+  --gf-muted: #8b949e;
+  --gf-faint: #9198a1;
+
+  /* Pure-Black Showcase & Terminal Well Surfaces */
+  --gf-void: #000000;
+  --gf-void-surface: #010409;
+  --gf-void-raised: #0d1117;
+  --gf-void-ink: #e6edf3;
+  --gf-void-muted: #8b949e;
+  --gf-void-border: #30363d;
+
+  /* Dark Luminous Blue Primary, Emerald Merge & DevSecOps Signals */
+  --gf-blue: #2f81f7;
+  --gf-blue-hover: #58a6ff;
+  --gf-blue-ink: #0d1117;
+  --gf-link: #58a6ff;
+  --gf-emerald: #238636;
+  --gf-emerald-hover: #2ea043;
+  --gf-emerald-ink: #ffffff;
+  --gf-purple: #bc8cff;
+  --gf-purple-ink: #0d1117;
+  --gf-amber: #e3b341;
+  --gf-crimson: #da3633;
+  --gf-crimson-hover: #f85149;
+  --gf-crimson-ink: #ffffff;
+
+  /* Dark Tinted Status & Check Washes */
+  --accent-wash: #122238;
+  --accent-border: rgba(88, 166, 255, 0.36);
+  --success: #3fb950;
+  --success-wash: #12261e;
+  --success-border: rgba(63, 185, 80, 0.36);
+  --purple-wash: #211936;
+  --purple-border: rgba(188, 140, 255, 0.36);
+  --warning: #e3b341;
+  --warning-wash: #2b2111;
+  --warning-border: rgba(227, 179, 65, 0.36);
+  --destructive-wash: #2c1619;
+  --destructive-border: rgba(255, 123, 114, 0.38);
+
+  /* Dark Pull-Request Diff Syntax Surfaces */
+  --gf-diff-add-bg: #12261e;
+  --gf-diff-add-gutter: #1b3d2b;
+  --gf-diff-add-bar: #3fb950;
+  --gf-diff-del-bg: #2c1619;
+  --gf-diff-del-gutter: #492024;
+  --gf-diff-del-bar: #f85149;
+  --gf-diff-hunk-bg: #122238;
+  --gf-diff-hunk-ink: #58a6ff;
+
+  /* Dark 1px Hairlines & Graph-Paper Grid */
+  --gf-border: #30363d;
+  --gf-border-muted: #21262d;
+  --gf-border-strong: #484f58;
+  --gf-grid-line: rgba(230, 237, 243, 0.06);
+  --gf-topbar-bg: rgba(13, 17, 23, 0.92);
+  --backdrop: rgba(1, 4, 9, 0.76);
+  --gf-shadow-btn: 0 1px 0 rgba(1, 4, 9, 0.35);
+  --gf-shadow-card: 0 1px 0 rgba(230, 237, 243, 0.03) inset, 0 4px 12px rgba(0, 0, 0, 0.42);
+  --gf-shadow-elevated: 0 12px 30px rgba(0, 0, 0, 0.58), 0 0 0 1px #30363d;
+  --gf-shadow-palette: 0 24px 60px rgba(0, 0, 0, 0.72), 0 0 0 1px #30363d;
+  --gf-focus-glow: 0 0 0 2px #0d1117, 0 0 0 4px #2f81f7;
+
+  /* Dark Semantic Token Bridge */
+  --background: #0d1117;
+  --app-bg: #010409;
+  --foreground: #e6edf3;
+  --surface: #161b22;
+  --card: #161b22;
+  --card-foreground: #e6edf3;
+  --popover: #161b22;
+  --popover-foreground: #e6edf3;
+  --primary: #2f81f7;
+  --primary-foreground: #0d1117;
+  --secondary: #21262d;
+  --secondary-foreground: #e6edf3;
+  --muted: #21262d;
+  --muted-foreground: #8b949e;
+  --accent: #2f81f7;
+  --accent-foreground: #0d1117;
+  --highlight: #238636;
+  --highlight-foreground: #ffffff;
+  --destructive: #ff7b72;
+  --destructive-foreground: #0d1117;
+  --border: #30363d;
+  --input: #30363d;
+  --ring: #2f81f7;
+
+  /* Dark Interactive States */
+  --focus-ring: #58a6ff;
+  --selection-bg: rgba(47, 129, 247, 0.30);
+
+  /* Dark 5-Series DevSecOps Data Visualization Palette */
+  --chart-1: #58a6ff;
+  --chart-2: #3fb950;
+  --chart-3: #bc8cff;
+  --chart-4: #e3b341;
+  --chart-5: #ff7b72;
+  --chart-grid: rgba(230, 237, 243, 0.08);
+  --chart-axis: #8b949e;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #21262d;
+  --border-strong: #484f58;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Engineering Platform Surfaces & Utilities */
+.gf-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.gf-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle 24px Engineering Graph-Paper Backdrop */
+.gf-graph-paper {
+  background-color: var(--surface);
+  background-image:
+    linear-gradient(to right, var(--gf-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--gf-grid-line) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.gf-grid-frame {
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+}
+
+.gf-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--gf-shadow-card);
+}
+
+.gf-card-header {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.gf-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 600;
+  box-shadow: var(--gf-shadow-btn);
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    transform var(--duration-fast) var(--ease-snap);
+}
+
+.gf-btn-primary:hover {
+  background-color: var(--gf-blue-hover);
+}
+
+.gf-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.gf-btn-merge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius);
+  background-color: var(--highlight);
+  color: var(--highlight-foreground);
+  font-weight: 600;
+  box-shadow: var(--gf-shadow-btn);
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    transform var(--duration-fast) var(--ease-snap);
+}
+
+.gf-btn-merge:hover {
+  background-color: var(--gf-emerald-hover);
+}
+
+.gf-btn-merge:active {
+  transform: scale(0.98);
+}
+
+.gf-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  font-weight: 500;
+  box-shadow: var(--gf-shadow-btn);
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    border-color var(--duration-fast) var(--ease-snap);
+}
+
+.gf-btn-secondary:hover {
+  background-color: var(--gf-surface-hover);
+  border-color: var(--gf-border-strong);
+}
+
+/* Repository Tab Bar with Active Snap Indicator */
+.gf-tab {
+  position: relative;
+  transition:
+    color var(--duration-fast) var(--ease-snap),
+    background-color var(--duration-fast) var(--ease-snap);
+}
+
+.gf-tab[data-active="true"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background-color: var(--primary);
+  transform-origin: left center;
+  animation: gfBranchPillSnap 150ms var(--ease-snap) both;
+}
+
+/* Progressive Scroll Reveal (No-JS Safe via html.js-ready) */
+html.js-ready .gf-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-standard),
+    transform var(--duration-slow) var(--ease-standard);
+  transition-delay: var(--gf-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .gf-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* 5 Registered Compositor-Only Keyframes + Running Check Pulse */
+@keyframes gfDiffRowReveal {
+  from {
+    opacity: 0.55;
+    transform: translate3d(-4px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes gfCheckBadgePop {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes gfBranchPillSnap {
+  from {
+    opacity: 0.45;
+    transform: scaleX(0.36);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes gfPanelHairlineFade {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes gfMergeBarFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes gfPulseCheck {
+  0%,
+  100% {
+    opacity: 0.42;
+  }
+  50% {
+    opacity: 0.92;
+  }
+}
+
+.gf-diff-row-enter {
+  animation: gfDiffRowReveal 180ms var(--ease-standard) both;
+}
+
+.gf-check-badge-pop {
+  animation: gfCheckBadgePop 160ms var(--ease-crisp) both;
+}
+
+.gf-branch-snap {
+  animation: gfBranchPillSnap 150ms var(--ease-snap) both;
+}
+
+.gf-panel-fade {
+  animation: gfPanelHairlineFade var(--duration-base) var(--ease-standard) both;
+}
+
+.gf-merge-bar {
+  transform-origin: left center;
+  animation: gfMergeBarFill var(--duration-slow) var(--ease-crisp) both;
+}
+
+.gf-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius-xs);
+  animation: gfPulseCheck 1.5s ease-in-out infinite;
+}
+
+.gf-check-pulse {
+  animation: gfPulseCheck 1.3s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations Whenever Container Scrolls Offscreen */
+[data-offscreen="true"] .gf-skeleton,
+[data-offscreen="true"] .gf-check-pulse,
+.gf-skeleton[data-offscreen="true"],
+.gf-check-pulse[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .gf-reveal,
+  html.js-ready .gf-reveal.is-in,
+  .gf-reveal,
+  .gf-reveal.is-in,
+  .gf-btn-primary,
+  .gf-btn-merge,
+  .gf-btn-secondary,
+  .gf-tab,
+  .gf-tab[data-active="true"]::after,
+  .gf-diff-row-enter,
+  .gf-check-badge-pop,
+  .gf-branch-snap,
+  .gf-panel-fade,
+  .gf-merge-bar,
+  .gf-skeleton,
+  .gf-check-pulse {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .gf-reveal,
+  .gf-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+    --highlight: Highlight;
+  }
+}

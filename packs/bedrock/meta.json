@@ -1,0 +1,121 @@
+{
+  "id": "bedrock",
+  "name": "Bedrock — Carbon Infra",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-infra",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Enterprise infrastructure-as-code and structured blue grid system with 0px architectural precision, IBM Plex Mono state diffs, and dark carbon panels.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f4f4f4",
+    "ink": "#161616",
+    "accent": "#0f62fe",
+    "highlight": "#161616"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "IBM Plex Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1312px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables grid tile snaps, plan bar expansions, hairline sweeps, status pulses, and drawer slides",
+    "keyboardNav": "Esc closes command palette and custom provider select in capture order, Cmd/Ctrl+K opens infrastructure palette, focus-visible 2px engineering-blue rings"
+  },
+  "motionProfile": [
+    "grid-tile-snap",
+    "plan-bar-expand",
+    "hairline-sweep",
+    "status-square-pulse",
+    "drawer-rigid-slide"
+  ],
+  "recommendedFor": [
+    "Enterprise declarative infrastructure-as-code control planes",
+    "Multi-cloud state diffing, drift detection, and module registries",
+    "Platform engineering governance consoles and policy-as-code portals",
+    "High-density architectural operational dashboards"
+  ],
+  "keywords": [
+    "iac",
+    "infrastructure",
+    "declarative",
+    "carbon",
+    "grid",
+    "enterprise",
+    "sharp",
+    "0px",
+    "blue",
+    "state-diff",
+    "drift",
+    "modules",
+    "cloud",
+    "devtools",
+    "dashboard",
+    "docs",
+    "settings",
+    "saas"
+  ],
+  "files": [
+    "ACCESSIBILITY.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "CHANGELOG.md",
+    "CHECKLIST.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "DESIGN.md",
+    "EVALS.md",
+    "LICENSE.md",
+    "MOTION.md",
+    "NOTICE.md",
+    "README.md",
+    "SKILL.md",
+    "lint.json",
+    "meta.json",
+    "templates/CommandPalette.tsx",
+    "templates/InfraControlShell.tsx",
+    "templates/ModuleRegistryTable.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx",
+    "templates/StatePlanDiffPanel.tsx",
+    "templates/StatusBadge.tsx",
+    "tokens.css",
+    "tokens/figma-variables.json",
+    "tokens/tailwind.css",
+    "tokens/tokens.json"
+  ],
+  "radius": "0px",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/bedrock-hero.webp"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "career",
+  "name": "Career — Tasks & Hiring",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "productivity-tasks",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/career-hero.webp"
+  },
+  "tagline": "Warm off-white productivity and talent workflow system pairing crisp black pills, spring-mint match scores, tactile coral actions, and calm list clarity.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#faf8f5",
+    "surface": "#ffffff",
+    "ink": "#1c1917",
+    "accent": "#d93829",
+    "highlight": "#059669"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1160px",
+    "appContainer": "1400px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (16.50:1 AAA charcoal ink on #faf8f5 paper, 4.62:1 AA white on #d93829 coral, 4.64:1 AA charcoal on #059669 emerald, 6.76:1 AA dark ink on #f87171)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables checkbox spring pops, card lifts, filter pill glides, progress ring ease, toast slides, and skeleton sweeps",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K opens career CommandPalette, Space toggles priority tasks, nested Esc dismisses topmost overlay with focus restoration"
+  },
+  "motionProfile": [
+    "checkbox-spring-pop",
+    "card-paper-lift",
+    "filter-pill-glide",
+    "progress-ring-ease",
+    "toast-slide-up"
+  ],
+  "recommendedFor": [
+    "Personal task managers, daily checklists & project milestone hubs",
+    "AI career match trackers, job search shortlists & interview pipelines",
+    "Hiring team scorecards, candidate evaluation boards & offer workflows",
+    "Calm productivity workspaces, weekly review dashboards & habit checklists"
+  ],
+  "keywords": [
+    "career",
+    "tasks",
+    "hiring",
+    "productivity",
+    "checklist",
+    "todo",
+    "jobs",
+    "recruiting",
+    "match-score",
+    "pipeline",
+    "interviews",
+    "warm-paper",
+    "coral",
+    "emerald",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/TaskBoardShell.tsx",
+    "templates/PriorityTaskList.tsx",
+    "templates/MatchScoreCard.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

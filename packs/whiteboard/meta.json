@@ -1,0 +1,117 @@
+{
+  "id": "whiteboard",
+  "name": "Whiteboard — Infinite Canvas",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "design-whiteboard",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.75rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/whiteboard-hero.webp"
+  },
+  "tagline": "Dot-grid infinite collaboration canvas anchored by sunlit #ffd02f studio yellow, crisp cobalt connectors, tactile sticky-note clusters, and floating toolbars.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#fbfbfa",
+    "surface": "#ffffff",
+    "ink": "#050038",
+    "accent": "#3b5bfd",
+    "highlight": "#ffd02f"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1360px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (19.07:1 AAA midnight-indigo ink, 13.46:1 AAA #050038 ink on #ffd02f sunlit yellow, 5.12:1 AA white ink on #3b5bfd studio cobalt)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables sticky-note tilt springs, connector stroke draws, collaborator cursor glides, and zoom panel settles",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K board command palette, Arrow keys in custom Select, capture-phase Esc closing topmost popover"
+  },
+  "motionProfile": [
+    "sticky-note-tilt",
+    "tool-dock-spring",
+    "connector-curve-draw",
+    "cursor-tag-glide",
+    "zoom-panel-settle"
+  ],
+  "recommendedFor": [
+    "Infinite visual whiteboards & collaborative brainstorming canvases",
+    "Product discovery workshops, sprint retros & sticky-note voting boards",
+    "System flow diagrams, journey maps & template libraries",
+    "Multiplayer studio workspaces with floating tool docks"
+  ],
+  "keywords": [
+    "whiteboard",
+    "canvas",
+    "infinite-board",
+    "sticky-notes",
+    "workshop",
+    "collaboration",
+    "dot-grid",
+    "sunlit-yellow",
+    "cobalt",
+    "diagram",
+    "connectors",
+    "floating-toolbar",
+    "light",
+    "rounded"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/InfiniteBoardShell.tsx",
+    "templates/StickyClusterCanvas.tsx",
+    "templates/FloatingToolDock.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

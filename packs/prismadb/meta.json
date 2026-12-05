@@ -1,0 +1,117 @@
+{
+  "id": "prismadb",
+  "name": "Prismadb — TypeScript ORM",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-orm",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.75rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/prismadb-hero.webp"
+  },
+  "tagline": "Soft white cards over subtle drafting grain with near-black pill actions, indigo-teal schema relations, and type-safe query studio panels.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#f9fafb",
+    "surface": "#ffffff",
+    "ink": "#111827",
+    "accent": "#0f766e",
+    "highlight": "#4f46e5"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (16.98:1 AAA #111827 on #f9fafb; 5.47:1 AA #ffffff on #0f766e teal; 6.29:1 AA #ffffff on #4f46e5 indigo; 17.58:1 AAA #f3f6fa on #0c1017; 10.24:1 AAA #0c1017 on #2dd4bf dark teal)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables relation-edge traces, card soft settles, pill presses, migration step fades, badge snaps, and scroll reveal transforms while keeping all content opaque",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K schema and query CommandPalette with ArrowUp/ArrowDown/Enter and nested Escape, Cmd/Ctrl+Enter query run shortcut, and Esc drawer dismissal with focus restoration"
+  },
+  "motionProfile": [
+    "relation-edge-trace",
+    "card-soft-settle",
+    "pill-crisp-press",
+    "migration-step-fade",
+    "badge-snap"
+  ],
+  "recommendedFor": [
+    "TypeScript ORM studios, declarative schema editors & entity-relation visualizers",
+    "Database migration workflows, schema diff inspectors & zero-downtime deploy consoles",
+    "Connection pool accelerators, edge query caches & latency telemetry dashboards",
+    "Developer data-platform landing pages, interactive query playgrounds & SDK documentation"
+  ],
+  "keywords": [
+    "prismadb",
+    "typescript-orm",
+    "orm",
+    "schema",
+    "migrations",
+    "query-studio",
+    "connection-pool",
+    "postgres",
+    "devtools",
+    "drafting-grain",
+    "teal",
+    "indigo",
+    "pill-cta",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/OrmStudioShell.tsx",
+    "templates/SchemaRelationDiagram.tsx",
+    "templates/TypedQueryEditor.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "vectorlab",
+  "name": "Vectorlab — Native Craft Tool",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "design-native",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Tactile desktop design tool showcase pairing high-contrast editorial serif over crisp Inter, soft silver-grey canvases, and glossy black pills with pastel halos.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#f5f5f7",
+    "surface": "#ffffff",
+    "ink": "#121216",
+    "accent": "#121216",
+    "highlight": "#f59e0b"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Cormorant Garamond"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1400px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display; 18.8:1 AAA glossy black pills, 8.3:1 AAA dark ink on amber highlight)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables halo blooms, Bezier glides, and reveal transitions while preserving immediate visibility",
+    "keyboardNav": "Cmd/Ctrl+K opens CommandPalette, Arrow keys and Enter navigate Inspector layers and custom selects, nested Escape closes popovers before dialogs"
+  },
+  "motionProfile": [
+    "pastel-halo-bloom",
+    "gloss-pill-press",
+    "artboard-frame-snap",
+    "bezier-handle-glide",
+    "inspector-fade"
+  ],
+  "recommendedFor": [
+    "Native desktop vector editors & UI design studio showcases",
+    "Creative tooling platforms, plugin marketplaces & release hubs",
+    "Tactile inspector workspaces & component library managers",
+    "Calm designer-first marketing pages, bento storytelling & pricing"
+  ],
+  "keywords": [
+    "vectorlab",
+    "native",
+    "desktop",
+    "vector",
+    "bezier",
+    "inspector",
+    "serif",
+    "silver-grey",
+    "glossy-pill",
+    "pastel-halo",
+    "amber",
+    "bento",
+    "plugins",
+    "light",
+    "craft"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/NativeToolShell.tsx",
+    "templates/VectorInspectorStage.tsx",
+    "templates/PluginReleaseCards.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.75rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/vectorlab-hero.webp"
+  }
+}

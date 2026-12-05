@@ -1,0 +1,120 @@
+{
+  "id": "meridian",
+  "name": "Meridian — Enterprise Ops",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "enterprise-data",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.125rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/meridian-hero.webp"
+  },
+  "tagline": "Stark dark industrial intelligence and operational telemetry system with 2px precision geometry, IBM Plex Mono eyebrows, and signal-amber alerts.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0b0d10",
+    "surface": "#13171d",
+    "ink": "#eef2f6",
+    "accent": "#f5b700",
+    "highlight": "#4da6ff"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "IBM Plex Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (17.30:1 AAA dark ink on #0b0d10 carbon; 10.80:1 AAA carbon ink on #f5b700 signal amber; 5.02:1 AA white on #b45309 light ochre)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables telemetry scan sweeps, node pulses, severity beacon blinks, drawer slides, and reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K command palette with Arrow/Enter/Esc, ontology graph node Arrow navigation, nested Esc dismissal, and focus-visible ice-blue rings"
+  },
+  "motionProfile": [
+    "telemetry-scan-line",
+    "node-link-pulse",
+    "grid-panel-snap",
+    "severity-beacon-blink",
+    "console-drawer-slide"
+  ],
+  "recommendedFor": [
+    "Enterprise intelligence platforms & supply-chain ontology graphs",
+    "Real-time OLAP query consoles & distributed telemetry monitors",
+    "Incident response queues, NOC control rooms & SRE operations",
+    "Mission-critical B2B infrastructure, security & compliance consoles"
+  ],
+  "keywords": [
+    "meridian",
+    "enterprise",
+    "operations",
+    "telemetry",
+    "ontology",
+    "graph",
+    "olap",
+    "incidents",
+    "dark",
+    "industrial",
+    "amber",
+    "sharp",
+    "console",
+    "observability",
+    "dashboard",
+    "data-viz",
+    "command-palette"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/OperationsShell.tsx",
+    "templates/OntologyGraphPanel.tsx",
+    "templates/TelemetryIncidentTable.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

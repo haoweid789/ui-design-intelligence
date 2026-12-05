@@ -1,0 +1,485 @@
+/* Advisory — Consulting Hub — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Architectural Light Palette (Default) */
+  --av-bg: #ffffff;
+  --av-app-bg: #f8f8f6;
+  --av-surface: #f5f5f3;
+  --av-surface-raised: #ffffff;
+  --av-surface-hover: #ecece8;
+  --av-surface-active: #e2e2dd;
+  --av-panel-inset: #f0f0ec;
+  --av-charcoal: #111315;
+  --av-charcoal-soft: #1f2937;
+  --av-charcoal-ink: #ffffff;
+
+  /* Editorial Ink Hierarchy */
+  --av-ink: #111315;
+  --av-ink-secondary: #374151;
+  --av-muted: #4b5563;
+  --av-faint: #6b7280;
+
+  /* Decisive Deep Teal Accent & Semantic Status Signals */
+  --av-teal: #0d7a73;
+  --av-teal-hover: #095e58;
+  --av-teal-ink: #ffffff;
+  --av-teal-wash: rgba(13, 122, 115, 0.09);
+  --av-teal-border: rgba(13, 122, 115, 0.34);
+
+  --av-highlight: #1f2937;
+  --av-highlight-ink: #ffffff;
+
+  --av-success: #0f766e;
+  --av-success-wash: rgba(15, 118, 110, 0.09);
+  --av-success-border: rgba(15, 118, 110, 0.34);
+
+  --av-warning: #9a3412;
+  --av-warning-wash: rgba(154, 52, 18, 0.09);
+  --av-warning-border: rgba(154, 52, 18, 0.34);
+
+  --av-destructive: #b91c1c;
+  --av-destructive-wash: rgba(185, 28, 28, 0.09);
+  --av-destructive-border: rgba(185, 28, 28, 0.34);
+
+  --av-neutral-wash: rgba(31, 41, 55, 0.07);
+  --av-neutral-border: rgba(31, 41, 55, 0.24);
+
+  /* Crisp 1px Architectural Hairlines & Zero-Blur Elevation */
+  --av-border: #ddddda;
+  --av-border-strong: #b8b8b2;
+  --av-border-subtle: #ebebea;
+  --av-scrim: linear-gradient(
+    102deg,
+    rgba(17, 19, 21, 0.90) 0%,
+    rgba(17, 19, 21, 0.72) 48%,
+    rgba(17, 19, 21, 0.28) 100%
+  );
+  --av-backdrop: rgba(17, 19, 21, 0.62);
+  --av-shadow-card: 0 1px 0 rgba(17, 19, 21, 0.04);
+  --av-shadow-drawer: -12px 0 36px rgba(17, 19, 21, 0.16);
+  --av-code-bg: #111315;
+  --av-code-fg: #f3f4f6;
+  --av-code-border: #2a3038;
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #ffffff;
+  --app-bg: #f8f8f6;
+  --foreground: #111315;
+  --surface: #f5f5f3;
+  --card: #ffffff;
+  --card-foreground: #111315;
+  --popover: #ffffff;
+  --popover-foreground: #111315;
+  --primary: #0d7a73;
+  --primary-foreground: #ffffff;
+  --secondary: #1f2937;
+  --secondary-foreground: #ffffff;
+  --muted: #f5f5f3;
+  --muted-foreground: #4b5563;
+  --accent: #0d7a73;
+  --accent-foreground: #ffffff;
+  --highlight: #1f2937;
+  --highlight-foreground: #ffffff;
+  --success: #0f766e;
+  --warning: #9a3412;
+  --destructive: #b91c1c;
+  --destructive-foreground: #ffffff;
+  --border: #ddddda;
+  --border-strong: var(--av-border-strong);
+  --border-subtle: var(--av-border-subtle);
+  --input: #b8b8b2;
+  --ring: #0d7a73;
+
+  /* Strict 0px Architectural Geometry */
+  --radius: 0px;
+  --radius-none: 0px;
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+
+  /* Typography */
+  --av-font-display: var(--font-cormorant-garamond, "Cormorant Garamond", Georgia, "Times New Roman", serif);
+  --av-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --av-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--av-font-display);
+  --font-sans: var(--av-font-sans);
+  --font-mono: var(--av-font-mono);
+
+  /* Authoritative Editorial Motion Physics */
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --duration-slow: 460ms;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-rule: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #0d7a73;
+  --selection-bg: rgba(13, 122, 115, 0.18);
+  --disabled-opacity: 0.45;
+
+  /* 5-Series Executive Data Visualization Palette */
+  --chart-1: #0d7a73;
+  --chart-2: #1f2937;
+  --chart-3: #9a3412;
+  --chart-4: #1d4ed8;
+  --chart-5: #6b7280;
+  --chart-grid: rgba(17, 19, 21, 0.10);
+  --chart-axis: #4b5563;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f5f5f3;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --av-bg: #0e1012;
+  --av-app-bg: #0a0c0e;
+  --av-surface: #181b1f;
+  --av-surface-raised: #20242a;
+  --av-surface-hover: #252a31;
+  --av-surface-active: #2c333c;
+  --av-panel-inset: #13161a;
+  --av-charcoal: #080a0b;
+  --av-charcoal-soft: #1f2937;
+  --av-charcoal-ink: #f3f4f6;
+
+  --av-ink: #f3f4f6;
+  --av-ink-secondary: #d1d5db;
+  --av-muted: #9ca3af;
+  --av-faint: #7b8491;
+
+  --av-teal: #2dd4bf;
+  --av-teal-hover: #5eead4;
+  --av-teal-ink: #0e1012;
+  --av-teal-wash: rgba(45, 212, 191, 0.14);
+  --av-teal-border: rgba(45, 212, 191, 0.40);
+
+  --av-highlight: #d1d5db;
+  --av-highlight-ink: #0e1012;
+
+  --av-success: #2dd4bf;
+  --av-success-wash: rgba(45, 212, 191, 0.14);
+  --av-success-border: rgba(45, 212, 191, 0.40);
+
+  --av-warning: #fbbf24;
+  --av-warning-wash: rgba(251, 191, 36, 0.14);
+  --av-warning-border: rgba(251, 191, 36, 0.38);
+
+  --av-destructive: #f87171;
+  --av-destructive-wash: rgba(248, 113, 113, 0.15);
+  --av-destructive-border: rgba(248, 113, 113, 0.40);
+
+  --av-neutral-wash: rgba(243, 244, 246, 0.08);
+  --av-neutral-border: rgba(243, 244, 246, 0.22);
+
+  --av-border: #2a2f37;
+  --av-border-strong: #3e4551;
+  --av-border-subtle: #1f2329;
+  --av-scrim: linear-gradient(
+    102deg,
+    rgba(8, 10, 11, 0.92) 0%,
+    rgba(8, 10, 11, 0.74) 50%,
+    rgba(8, 10, 11, 0.34) 100%
+  );
+  --av-backdrop: rgba(4, 6, 8, 0.78);
+  --av-shadow-card: 0 1px 0 rgba(255, 255, 255, 0.05) inset;
+  --av-shadow-drawer: -12px 0 42px rgba(0, 0, 0, 0.52);
+  --av-code-bg: #080a0b;
+  --av-code-fg: #f3f4f6;
+  --av-code-border: #2a2f37;
+
+  --background: #0e1012;
+  --app-bg: #0a0c0e;
+  --foreground: #f3f4f6;
+  --surface: #181b1f;
+  --card: #181b1f;
+  --card-foreground: #f3f4f6;
+  --popover: #20242a;
+  --popover-foreground: #f3f4f6;
+  --primary: #2dd4bf;
+  --primary-foreground: #0e1012;
+  --secondary: #20242a;
+  --secondary-foreground: #f3f4f6;
+  --muted: #181b1f;
+  --muted-foreground: #9ca3af;
+  --accent: #2dd4bf;
+  --accent-foreground: #0e1012;
+  --highlight: #d1d5db;
+  --highlight-foreground: #0e1012;
+  --success: #2dd4bf;
+  --warning: #fbbf24;
+  --destructive: #f87171;
+  --destructive-foreground: #0e1012;
+  --border: #2a2f37;
+  --border-strong: var(--av-border-strong);
+  --border-subtle: var(--av-border-subtle);
+  --input: #3e4551;
+  --ring: #2dd4bf;
+
+  --focus-ring: #2dd4bf;
+  --selection-bg: rgba(45, 212, 191, 0.24);
+
+  --chart-1: #2dd4bf;
+  --chart-2: #e5e7eb;
+  --chart-3: #fbbf24;
+  --chart-4: #60a5fa;
+  --chart-5: #9ca3af;
+  --chart-grid: rgba(243, 244, 246, 0.10);
+  --chart-axis: #9ca3af;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #181b1f;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Editorial Shell & Typography Helpers */
+.av-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--av-font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.av-display {
+  font-family: var(--av-font-display);
+  font-weight: 300;
+  letter-spacing: -0.015em;
+  line-height: 1.06;
+}
+
+.av-mono {
+  font-family: var(--av-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.av-band {
+  background-color: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+
+.av-band-stone {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.av-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: 0px;
+  box-shadow: var(--av-shadow-card);
+  transition:
+    transform var(--duration-base) var(--ease-editorial),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.av-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--av-teal);
+}
+
+.av-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0px;
+  border: 1px solid var(--primary);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-family: var(--av-font-sans);
+  font-weight: 500;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.av-btn-primary:hover:not(:disabled) {
+  background-color: var(--av-teal-hover);
+  border-color: var(--av-teal-hover);
+}
+
+.av-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0px;
+  border: 1px solid var(--foreground);
+  background-color: transparent;
+  color: var(--foreground);
+  font-family: var(--av-font-sans);
+  font-weight: 500;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy),
+    color var(--duration-fast) var(--ease-snappy);
+}
+
+.av-btn-outline:hover:not(:disabled) {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* Registered Motion Keyframes */
+@keyframes avEditorialBandRise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes avHairlineRuleExpand {
+  from {
+    transform: scaleX(0);
+    opacity: 0.4;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes avReportCardLift {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes avDrawerFormalSlide {
+  from {
+    opacity: 0;
+    transform: translate3d(24px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes avMetricSettle {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes avBriefingBeacon {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.42;
+  }
+}
+
+.av-rule-accent {
+  transform-origin: left center;
+  animation: avHairlineRuleExpand var(--duration-slow) var(--ease-rule) both;
+}
+
+.av-card-enter {
+  animation: avReportCardLift var(--duration-base) var(--ease-editorial) both;
+}
+
+.av-drawer-enter {
+  animation: avDrawerFormalSlide var(--duration-base) var(--ease-editorial) both;
+}
+
+.av-metric-enter {
+  animation: avMetricSettle var(--duration-base) var(--ease-editorial) both;
+}
+
+.av-beacon {
+  animation: avBriefingBeacon 2.6s ease-in-out infinite;
+}
+
+/* Progressive-Enhancement Scroll Reveal (Visible Without JS) */
+.av-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .av-reveal {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-editorial) var(--reveal-delay, 0ms),
+    transform var(--duration-slow) var(--ease-editorial) var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.js-ready .av-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+/* Pause Ambient Animations When Scrolled Offscreen */
+[data-offscreen="true"] .av-beacon,
+[data-offscreen="true"] .av-rule-accent {
+  animation-play-state: paused !important;
+}
+
+/* Guarantee Visibility When Scripting Is Unavailable */
+@media (scripting: none) {
+  .av-reveal,
+  .js-ready .av-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .av-reveal,
+  .js-ready .av-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Windows High Contrast / Forced Colors Support */
+@media (forced-colors: active) {
+  .av-card,
+  .av-btn-primary,
+  .av-btn-outline {
+    border: 1px solid CanvasText;
+    forced-color-adjust: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

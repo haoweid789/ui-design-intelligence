@@ -1,0 +1,282 @@
+/* Scuderia — Chiaroscuro Auto Design Tokens, Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Chiaroscuro Dark Editorial Core Tokens */
+  --sd-obsidian: #0a0a0a;
+  --sd-plinth: #151515;
+  --sd-plinth-raised: #1f1f1f;
+  --sd-plinth-hover: #262626;
+  --sd-ink: #ffffff;
+  --sd-ink-soft: #d4d4d4;
+  --sd-muted-ink: #a8a8a8;
+  --sd-crimson: #d61f1f;
+  --sd-crimson-hover: #b61919;
+  --sd-crimson-ink: #ffffff;
+  --sd-crimson-wash: rgba(214, 31, 31, 0.14);
+  --sd-crimson-border: rgba(214, 31, 31, 0.52);
+  --sd-hairline: rgba(255, 255, 255, 0.14);
+  --sd-hairline-strong: rgba(255, 255, 255, 0.30);
+  --sd-specular: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  --sd-scrim: rgba(10, 10, 10, 0.78);
+
+  /* Semantic Status Tokens */
+  --sd-ok: #4ade80;
+  --sd-ok-wash: rgba(74, 222, 128, 0.14);
+  --sd-warn: #f5b942;
+  --sd-warn-wash: rgba(245, 185, 66, 0.14);
+  --sd-info: #7dd3fc;
+  --sd-info-wash: rgba(125, 211, 252, 0.14);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #0a0a0a;
+  --foreground: #ffffff;
+  --app-bg: #0f0f0f;
+  --surface: #151515;
+  --card: #151515;
+  --card-foreground: #ffffff;
+  --popover: #1a1a1a;
+  --popover-foreground: #ffffff;
+  --primary: #d61f1f;
+  --primary-foreground: #ffffff;
+  --secondary: #1f1f1f;
+  --secondary-foreground: #ffffff;
+  --muted: #1b1b1b;
+  --muted-foreground: #a8a8a8;
+  --accent: #d61f1f;
+  --accent-foreground: #ffffff;
+  --highlight: #f5f5f5;
+  --destructive: #d61f1f;
+  --destructive-foreground: #ffffff;
+  --warning: #f5b942;
+  --border: rgba(255, 255, 255, 0.14);
+  --input: rgba(255, 255, 255, 0.26);
+  --ring: #d61f1f;
+  --radius: 0px;
+
+  /* Typography */
+  --font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --font-display: var(--font-cormorant-garamond, "Cormorant Garamond", Georgia, serif);
+  --font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+
+  /* Motion Curves & Durations */
+  --sd-dur-fast: 150ms;
+  --sd-dur-base: 300ms;
+  --sd-dur-slow: 620ms;
+  --sd-ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --sd-ease-tick: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* Data Visualization (5-Series Motorsport & Heritage Telemetry) */
+  --chart-1: #d61f1f;
+  --chart-2: #ffffff;
+  --chart-3: #a8a8a8;
+  --chart-4: #7dd3fc;
+  --chart-5: #f5b942;
+  --chart-grid: rgba(255, 255, 255, 0.10);
+  --chart-axis: #a8a8a8;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1b1b1b;
+  --border-strong: rgba(255, 255, 255, 0.26);
+  --success: #34d399;
+  --focus-ring: #d61f1f;
+  --disabled-opacity: 0.45;
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Gallery White Editorial Companion */
+  --sd-obsidian: #ffffff;
+  --sd-plinth: #f5f5f3;
+  --sd-plinth-raised: #ebebea;
+  --sd-plinth-hover: #e2e2df;
+  --sd-ink: #0a0a0a;
+  --sd-ink-soft: #2c2c2c;
+  --sd-muted-ink: #525252;
+  --sd-crimson: #c41818;
+  --sd-crimson-hover: #a21313;
+  --sd-crimson-ink: #ffffff;
+  --sd-crimson-wash: rgba(196, 24, 24, 0.09);
+  --sd-crimson-border: rgba(196, 24, 24, 0.48);
+  --sd-hairline: rgba(10, 10, 10, 0.14);
+  --sd-hairline-strong: rgba(10, 10, 10, 0.32);
+  --sd-specular: inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --sd-scrim: rgba(10, 10, 10, 0.62);
+
+  /* Light Semantic Status Tokens */
+  --sd-ok: #15803d;
+  --sd-ok-wash: rgba(21, 128, 61, 0.10);
+  --sd-warn: #9a5b06;
+  --sd-warn-wash: rgba(154, 91, 6, 0.10);
+  --sd-info: #0369a1;
+  --sd-info-wash: rgba(3, 105, 161, 0.10);
+
+  /* Light Semantic Bridge */
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+  --app-bg: #fafaf8;
+  --surface: #f5f5f3;
+  --card: #f5f5f3;
+  --card-foreground: #0a0a0a;
+  --popover: #ffffff;
+  --popover-foreground: #0a0a0a;
+  --primary: #c41818;
+  --primary-foreground: #ffffff;
+  --secondary: #ebebea;
+  --secondary-foreground: #0a0a0a;
+  --muted: #f5f5f3;
+  --muted-foreground: #525252;
+  --accent: #c41818;
+  --accent-foreground: #ffffff;
+  --highlight: #0a0a0a;
+  --destructive: #c41818;
+  --destructive-foreground: #ffffff;
+  --warning: #9a5b06;
+  --border: rgba(10, 10, 10, 0.14);
+  --input: rgba(10, 10, 10, 0.28);
+  --ring: #c41818;
+
+  /* Light Data Visualization */
+  --chart-1: #c41818;
+  --chart-2: #0a0a0a;
+  --chart-3: #525252;
+  --chart-4: #0369a1;
+  --chart-5: #9a5b06;
+  --chart-grid: rgba(10, 10, 10, 0.10);
+  --chart-axis: #525252;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f5f5f3;
+  --border-strong: rgba(10, 10, 10, 0.28);
+  --success: #047857;
+  --focus-ring: #c41818;
+  --disabled-opacity: 0.45;
+}
+
+/* Chiaroscuro Editorial Primitives */
+.sd-plinth {
+  background-color: var(--sd-plinth);
+  border: 1px solid var(--sd-hairline);
+  box-shadow: var(--sd-specular);
+  border-radius: 0px;
+}
+
+.sd-crimson-rule {
+  height: 2px;
+  background-color: var(--sd-crimson);
+  transform-origin: left center;
+}
+
+/* Keyframe Motion Vocabulary */
+@keyframes sd-chiaroscuro-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes sd-crimson-rule-sweep {
+  from {
+    transform: scaleX(0);
+    opacity: 0.4;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes sd-archive-plate-rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sd-telemetry-tick {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes sd-drawer-silk-open {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Progressive-Enhancement Scroll Reveal (Visible Without JS) */
+.sd-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .sd-reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity var(--sd-dur-slow) var(--sd-ease-editorial) var(--sd-reveal-delay, 0ms),
+    transform var(--sd-dur-slow) var(--sd-ease-editorial) var(--sd-reveal-delay, 0ms);
+}
+
+.js-ready .sd-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Offscreen Ambient Pause */
+[data-offscreen="true"],
+[data-offscreen="true"] * {
+  animation-play-state: paused !important;
+}
+
+/* Accessibility: Reduced Motion & Forced Colors */
+@media (prefers-reduced-motion: reduce) {
+  .js-ready .sd-reveal,
+  .js-ready .sd-reveal.is-in {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .sd-plinth,
+  .sd-crimson-rule {
+    border-color: CanvasText;
+    forced-color-adjust: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

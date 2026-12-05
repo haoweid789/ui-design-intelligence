@@ -1,0 +1,115 @@
+{
+  "id": "sportline",
+  "name": "Sportline — Athletic Retail",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "retail-athletic",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.25rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/sportline-hero.webp"
+  },
+  "tagline": "High-impact monochrome athletic flagship with massive uppercase condensed display headlines, stark black pill CTAs, size grids, and kinetic product drops.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f5f5f5",
+    "ink": "#111111",
+    "accent": "#111111",
+    "highlight": "#dc2626"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Barlow Condensed"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (19.0:1 AAA black ink on white, 19.0:1 AAA white ink on #111111 pill CTA, 4.83:1 AA white on #dc2626 drop red; 19.7:1 AAA Dark inverted CTA)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables headline slams, image zooms, size-chip snaps, bag drawer glides, and countdown pulses",
+    "keyboardNav": "Skip link to #main-content, nested Escape closes Select/Bag/Palette, Cmd/Ctrl+K opens drop catalog search, full keyboard US/EU size grid"
+  },
+  "motionProfile": [
+    "headline-impact-slam",
+    "drop-tile-zoom",
+    "size-chip-snap",
+    "pill-black-press",
+    "bag-drawer-glide"
+  ],
+  "recommendedFor": [
+    "Performance footwear, running lab, and athletic apparel flagship storefronts",
+    "Limited-edition seasonal product drop calendars and release countdowns",
+    "Monochrome photography-first DTC retail lookbooks and size-grid bag drawers",
+    "Member club launches, athlete telemetry spec sheets, and inventory consoles"
+  ],
+  "keywords": [
+    "sportline",
+    "athletic",
+    "footwear",
+    "retail",
+    "drops",
+    "monochrome",
+    "condensed",
+    "ecommerce",
+    "running",
+    "apparel",
+    "countdown",
+    "flagship"
+  ],
+  "files": [
+    "ACCESSIBILITY.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "CHANGELOG.md",
+    "CHECKLIST.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "DESIGN.md",
+    "EVALS.md",
+    "LICENSE.md",
+    "MOTION.md",
+    "NOTICE.md",
+    "README.md",
+    "SKILL.md",
+    "lint.json",
+    "meta.json",
+    "templates/AthleticDropShell.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/DropCountdownHeroCard.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/SizeGridBagPanel.tsx",
+    "templates/Sparkline.tsx",
+    "templates/StatusBadge.tsx",
+    "tokens.css",
+    "tokens/figma-variables.json",
+    "tokens/tailwind.css",
+    "tokens/tokens.json"
+  ]
+}

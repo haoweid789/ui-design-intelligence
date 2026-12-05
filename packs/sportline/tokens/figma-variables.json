@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Sportline — Athletic Retail",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#0a0a0a" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f5f5f5", "Dark": "#111111" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#f5f5f5", "Dark": "#161616" } },
+    { "name": "color/card", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#161616" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#111111", "Dark": "#ffffff" } },
+    { "name": "color/ink-secondary", "type": "COLOR", "valuesByMode": { "Light": "#39393b", "Dark": "#d4d4d8" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#59595e", "Dark": "#a1a1aa" } },
+    { "name": "color/primary", "type": "COLOR", "valuesByMode": { "Light": "#111111", "Dark": "#ffffff" } },
+    { "name": "color/primary-ink", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#0a0a0a" } },
+    { "name": "color/drop-red", "type": "COLOR", "valuesByMode": { "Light": "#dc2626", "Dark": "#f87171" } },
+    { "name": "color/drop-red-ink", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#0a0a0a" } },
+    { "name": "color/success", "type": "COLOR", "valuesByMode": { "Light": "#047857", "Dark": "#34d399" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#e5e5e5", "Dark": "#262626" } },
+    { "name": "color/border-strong", "type": "COLOR", "valuesByMode": { "Light": "#c8c8cc", "Dark": "#3f3f46" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#111111", "Dark": "#ffffff" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#dc2626", "Dark": "#f87171" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#047857", "Dark": "#34d399" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#1d4ed8", "Dark": "#60a5fa" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 4, "Dark": 4 } }
+  ]
+}

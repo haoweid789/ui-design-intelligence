@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Blitz — Browser Game Portal",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#f8fafc", "Dark": "#0f1117" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f1f5f9", "Dark": "#0b0d14" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#17191f" } },
+    { "name": "color/surface-elevated", "type": "COLOR", "valuesByMode": { "Light": "#eef2ff", "Dark": "#1c2233" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#0f172a", "Dark": "#f8fafc" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#475569", "Dark": "#94a3b8" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#00e5ff" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#4d7c0f", "Dark": "#c7ff5b" } },
+    { "name": "color/violet", "type": "COLOR", "valuesByMode": { "Light": "#6842ff", "Dark": "#6842ff" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#dc2626", "Dark": "#ef4444" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#0f172a24", "Dark": "#f8fafc1f" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#6842ff", "Dark": "#00e5ff" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#c7ff5b" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#4d7c0f", "Dark": "#6842ff" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#dc2626", "Dark": "#f43f5e" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 12, "Dark": 12 } }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Whiteboard — Infinite Canvas",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#fbfbfa", "Dark": "#11121d" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f3f4f6", "Dark": "#0c0d16" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#1a1c2b" } },
+    { "name": "color/surface-muted", "type": "COLOR", "valuesByMode": { "Light": "#f5f6fa", "Dark": "#22253a" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#050038", "Dark": "#f5f6fc" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#4c516d", "Dark": "#a8aec7" } },
+    { "name": "color/primary", "type": "COLOR", "valuesByMode": { "Light": "#3b5bfd", "Dark": "#60a5fa" } },
+    { "name": "color/primary-foreground", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#081226" } },
+    { "name": "color/highlight-yellow", "type": "COLOR", "valuesByMode": { "Light": "#ffd02f", "Dark": "#ffd02f" } },
+    { "name": "color/highlight-ink", "type": "COLOR", "valuesByMode": { "Light": "#050038", "Dark": "#050038" } },
+    { "name": "color/sticky-mint", "type": "COLOR", "valuesByMode": { "Light": "#bff5e4", "Dark": "#bff5e4" } },
+    { "name": "color/sticky-coral", "type": "COLOR", "valuesByMode": { "Light": "#ffd1cc", "Dark": "#ffd1cc" } },
+    { "name": "color/sticky-sky", "type": "COLOR", "valuesByMode": { "Light": "#cde6ff", "Dark": "#cde6ff" } },
+    { "name": "color/success", "type": "COLOR", "valuesByMode": { "Light": "#0f766e", "Dark": "#34d399" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#be123c", "Dark": "#fb7185" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#3b5bfd", "Dark": "#60a5fa" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#0f766e", "Dark": "#34d399" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#d97706", "Dark": "#ffd02f" } },
+    { "name": "radius/card", "type": "FLOAT", "valuesByMode": { "Light": 12, "Dark": 12 } },
+    { "name": "radius/pill", "type": "FLOAT", "valuesByMode": { "Light": 9999, "Dark": 9999 } }
+  ]
+}

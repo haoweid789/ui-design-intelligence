@@ -1,0 +1,117 @@
+{
+  "id": "workstation",
+  "name": "Workstation — Tech Retail",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "hardware-retail",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Binary light-and-dark flagship PC and mixed-reality retail store anchored in pure white space, electric signal-blue CTAs, geometric type, and precision chevrons.",
+  "supports": [
+    "landing",
+    "ecommerce",
+    "configurator",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f4f6f9",
+    "ink": "#10141a",
+    "accent": "#0064e0",
+    "highlight": "#0f172a"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables reveals, chevron micro-slides, and telemetry pulses",
+    "keyboardNav": "Full keyboard configurator tiers, capture-phase Escape dropdowns, Cmd+K palette, focus-visible signal-blue rings"
+  },
+  "motionProfile": [
+    "chevron-slide-right",
+    "device-tile-rise",
+    "config-price-settle",
+    "band-polarity-fade",
+    "pill-cta-snap"
+  ],
+  "recommendedFor": [
+    "Flagship workstation, desktop tower, and spatial headset retail stores",
+    "Build-to-order hardware configurators with live wattage and price telemetry",
+    "Enterprise IT fleet procurement portals and deployment order trackers",
+    "Binary light-and-dark hardware merchandising and technical spec showcases"
+  ],
+  "keywords": [
+    "workstation",
+    "hardware",
+    "retail",
+    "configurator",
+    "pc",
+    "spatial-headset",
+    "ecommerce",
+    "binary-contrast",
+    "signal-blue",
+    "enterprise-fleet",
+    "light",
+    "dark",
+    "studio-photography"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/TechRetailShell.tsx",
+    "templates/DeviceConfiguratorCard.tsx",
+    "templates/BinaryShowcaseBands.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.5rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/workstation-hero.webp"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "workgrid",
+  "name": "Workgrid — Multi-Status OS",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "saas-workos",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/workgrid-hero.webp"
+  },
+  "tagline": "Colorful relational Work OS and spreadsheet-database hybrid pairing crisp white tables, electric-indigo CTAs, and vibrant semantic status columns.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f5f6fa",
+    "ink": "#1b1f3b",
+    "accent": "#4f46e5",
+    "highlight": "#00a878"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (16.0:1 AAA navy ink on white, 6.29:1 AA+ white on #4f46e5 indigo, >=5.0:1 AA on every status pill; 6.9:1 AA+ #0f111c ink on #818cf8 dark indigo)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables status pill flips, row insert slides, tab glides, cell focus snaps, and progress fills",
+    "keyboardNav": "Skip link to #main-content, nested Escape closes Select/Drawer/Palette, Cmd/Ctrl+K opens board command palette, Enter/Space cycles status pills"
+  },
+  "motionProfile": [
+    "status-pill-flip",
+    "grid-row-insert",
+    "view-tab-glide",
+    "cell-focus-snap",
+    "progress-bar-fill"
+  ],
+  "recommendedFor": [
+    "Multi-status relational Work OS platforms and team roadmaps",
+    "Spreadsheet-database hybrids, sprint trackers, and PMO boards",
+    "Cross-functional launch tables, intake forms, and team updates feeds",
+    "Resource allocation, budget rollups, and multi-view operational suites"
+  ],
+  "keywords": [
+    "workgrid",
+    "workos",
+    "spreadsheet",
+    "relational",
+    "boards",
+    "roadmap",
+    "status",
+    "indigo",
+    "emerald",
+    "grid",
+    "table",
+    "saas",
+    "pmo"
+  ],
+  "files": [
+    "ACCESSIBILITY.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "CHANGELOG.md",
+    "CHECKLIST.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "DESIGN.md",
+    "EVALS.md",
+    "LICENSE.md",
+    "MOTION.md",
+    "NOTICE.md",
+    "README.md",
+    "SKILL.md",
+    "lint.json",
+    "meta.json",
+    "templates/CommandPalette.tsx",
+    "templates/MultiStatusDataGrid.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ViewSwitcherToolbar.tsx",
+    "templates/WorkOsShell.tsx",
+    "tokens.css",
+    "tokens/figma-variables.json",
+    "tokens/tailwind.css",
+    "tokens/tokens.json"
+  ]
+}

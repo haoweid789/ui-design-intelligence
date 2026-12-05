@@ -1,0 +1,117 @@
+{
+  "id": "ledger",
+  "name": "Ledger — Fintech Studio",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "fintech-api",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "High-trust fintech design for payments, billing dashboards, split pricing, and developer APIs.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f8fafd",
+    "ink": "#061b31",
+    "accent": "#533afd",
+    "highlight": "#00d4ff"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1180px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce pauses canvas ribbons and disables reveals",
+    "keyboardNav": "Tab-navigable SDK code switchers, Esc closes drawers, focus-visible indigo rings"
+  },
+  "motionProfile": [
+    "twilight-card-lift",
+    "canvas-silk-ribbon",
+    "arrow-chevron-slide",
+    "svg-dash-flow",
+    "tabular-counter-roll"
+  ],
+  "recommendedFor": [
+    "Fintech platforms, billing & usage dashboards",
+    "Developer API portals & SDK documentation",
+    "SaaS pricing, split contrast & treasury apps",
+    "B2B financial analytics & revenue reporting"
+  ],
+  "keywords": [
+    "ledger",
+    "fintech",
+    "payments",
+    "billing",
+    "api",
+    "developer",
+    "mesh",
+    "gradient",
+    "indigo",
+    "light",
+    "dashboard",
+    "saas",
+    "checkout",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ScrollReveal.tsx",
+    "templates/MeshHeroBackdrop.tsx",
+    "templates/BentoFlowCard.tsx",
+    "templates/SplitPricingCards.tsx",
+    "templates/LedgerAppShell.tsx",
+    "templates/SdkCodeTabs.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.5rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/ledger-hero.webp"
+  }
+}

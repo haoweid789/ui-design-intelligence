@@ -1,0 +1,427 @@
+/* Showcase — Masonry Gallery — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Gallery-First Pure White & Warm Stone Palette (Default Light) */
+  --sh-bg: #ffffff;
+  --sh-app-bg: #f8f7f4;
+  --sh-surface: #f8f7f4;
+  --sh-surface-raised: #ffffff;
+  --sh-surface-muted: #eeedf2;
+  --sh-surface-hover: #f2f0f5;
+  --sh-surface-active: #e7e4ee;
+  --sh-panel-inset: #f4f3f7;
+  --sh-plum-surface: #3a3546;
+  --sh-code-bg: #0d0c22;
+  --sh-code-foreground: #f5f5f9;
+  --sh-code-muted: #a8a5ba;
+  --sh-code-border: #2a2740;
+
+  /* Deep Obsidian-Plum Ink Hierarchy */
+  --sh-ink: #0d0c22;
+  --sh-ink-secondary: #3d3a4e;
+  --sh-muted: #5f5b70;
+  --sh-faint: #767287;
+
+  /* Glossy Near-Black Pill Primary & Rose-Crimson Accent */
+  --sh-primary: #0d0c22;
+  --sh-primary-hover: #272542;
+  --sh-primary-ink: #ffffff;
+  --sh-rose: #d92b6b;
+  --sh-rose-hover: #be1f5a;
+  --sh-rose-ink: #ffffff;
+  --sh-rose-tint: #fdf2f6;
+  --sh-rose-border: #f6c8da;
+  --sh-emerald: #047857;
+  --sh-amber: #b45309;
+  --sh-cobalt: #2563eb;
+  --sh-crimson: #b91c1c;
+
+  /* Semantic Washes */
+  --sh-rose-wash: rgba(217, 43, 107, 0.1);
+  --sh-emerald-wash: rgba(4, 120, 87, 0.1);
+  --sh-emerald-border: rgba(4, 120, 87, 0.28);
+  --sh-amber-wash: rgba(180, 83, 9, 0.1);
+  --sh-amber-border: rgba(180, 83, 9, 0.28);
+  --sh-cobalt-wash: rgba(37, 99, 235, 0.1);
+  --sh-cobalt-border: rgba(37, 99, 235, 0.28);
+  --sh-crimson-wash: rgba(185, 28, 28, 0.1);
+  --sh-crimson-border: rgba(185, 28, 28, 0.28);
+  --sh-plum-wash: rgba(58, 53, 70, 0.1);
+  --sh-plum-border: rgba(58, 53, 70, 0.24);
+
+  /* Hairlines & Gallery Elevation */
+  --sh-border: #e6e4ec;
+  --sh-border-strong: #d2cfdc;
+  --sh-border-subtle: #f0eff4;
+  --backdrop: rgba(13, 12, 34, 0.54);
+  --sh-shadow-card: 0 1px 2px rgba(13, 12, 34, 0.04), 0 8px 24px rgba(13, 12, 34, 0.06);
+  --sh-shadow-capsule: 0 4px 14px rgba(13, 12, 34, 0.14);
+  --sh-shadow-modal: 0 24px 60px rgba(13, 12, 34, 0.22), 0 0 0 1px rgba(13, 12, 34, 0.06);
+  --sh-shadow-pill: 0 2px 6px rgba(13, 12, 34, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  --sh-focus-glow: 0 0 0 2px #ffffff, 0 0 0 4px #d92b6b;
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #ffffff;
+  --app-bg: #f8f7f4;
+  --foreground: #0d0c22;
+  --surface: #f8f7f4;
+  --card: #ffffff;
+  --card-foreground: #0d0c22;
+  --popover: #ffffff;
+  --popover-foreground: #0d0c22;
+  --primary: #0d0c22;
+  --primary-foreground: #ffffff;
+  --secondary: #f8f7f4;
+  --secondary-foreground: #0d0c22;
+  --muted: #eeedf2;
+  --muted-foreground: #5f5b70;
+  --accent: #d92b6b;
+  --accent-foreground: #ffffff;
+  --highlight: #0d0c22;
+  --highlight-foreground: #ffffff;
+  --success: #047857;
+  --warning: #b45309;
+  --destructive: #b91c1c;
+  --destructive-foreground: #ffffff;
+  --border: #e6e4ec;
+  --input: #d2cfdc;
+  --ring: #d92b6b;
+
+  /* Rounded Gallery Radius Scale */
+  --radius: 0.75rem;
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --sh-font-display: var(--font-instrument-serif, "Instrument Serif", Georgia, ui-serif, serif);
+  --sh-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --sh-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--sh-font-display);
+  --font-sans: var(--sh-font-sans);
+  --font-mono: var(--sh-font-mono);
+
+  /* Motion Curves & Timings */
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 380ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #d92b6b;
+  --selection-bg: rgba(217, 43, 107, 0.16);
+  --disabled-opacity: 0.45;
+
+  /* 5-Series Colorblind-Safe Portfolio Analytics Palette */
+  --chart-1: #d92b6b;
+  --chart-2: #0d0c22;
+  --chart-3: #2563eb;
+  --chart-4: #047857;
+  --chart-5: #d97706;
+  --chart-grid: rgba(13, 12, 34, 0.08);
+  --chart-axis: #5f5b70;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eeedf2;
+  --border-strong: #d2cfdc;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --sh-bg: #0d0d12;
+  --sh-app-bg: #111118;
+  --sh-surface: #171720;
+  --sh-surface-raised: #1f1f2b;
+  --sh-surface-muted: #242433;
+  --sh-surface-hover: #2a2a3b;
+  --sh-surface-active: #333348;
+  --sh-panel-inset: #13131b;
+  --sh-plum-surface: #3b354c;
+  --sh-code-bg: #08080c;
+  --sh-code-foreground: #f5f5f9;
+  --sh-code-muted: #9b99ad;
+  --sh-code-border: #292938;
+
+  --sh-ink: #f5f5f9;
+  --sh-ink-secondary: #c9c8d8;
+  --sh-muted: #9b99ad;
+  --sh-faint: #7d7b91;
+
+  --sh-primary: #f5f5f9;
+  --sh-primary-hover: #ffffff;
+  --sh-primary-ink: #0d0d12;
+  --sh-rose: #f472b6;
+  --sh-rose-hover: #f9a8d4;
+  --sh-rose-ink: #0d0d12;
+  --sh-rose-tint: rgba(244, 114, 182, 0.12);
+  --sh-rose-border: rgba(244, 114, 182, 0.34);
+  --sh-emerald: #34d399;
+  --sh-amber: #fbbf24;
+  --sh-cobalt: #60a5fa;
+  --sh-crimson: #fb7185;
+
+  --sh-rose-wash: rgba(244, 114, 182, 0.16);
+  --sh-emerald-wash: rgba(52, 211, 153, 0.15);
+  --sh-emerald-border: rgba(52, 211, 153, 0.34);
+  --sh-amber-wash: rgba(251, 191, 36, 0.15);
+  --sh-amber-border: rgba(251, 191, 36, 0.34);
+  --sh-cobalt-wash: rgba(96, 165, 250, 0.15);
+  --sh-cobalt-border: rgba(96, 165, 250, 0.34);
+  --sh-crimson-wash: rgba(251, 113, 133, 0.15);
+  --sh-crimson-border: rgba(251, 113, 133, 0.34);
+  --sh-plum-wash: rgba(167, 139, 250, 0.16);
+  --sh-plum-border: rgba(167, 139, 250, 0.34);
+
+  --sh-border: #292938;
+  --sh-border-strong: #3b3b50;
+  --sh-border-subtle: #1e1e2b;
+  --backdrop: rgba(4, 4, 8, 0.76);
+  --sh-shadow-card: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 12px 32px rgba(0, 0, 0, 0.44);
+  --sh-shadow-capsule: 0 6px 18px rgba(0, 0, 0, 0.45);
+  --sh-shadow-modal: 0 28px 64px rgba(0, 0, 0, 0.65), 0 0 0 1px #3b3b50;
+  --sh-shadow-pill: 0 2px 10px rgba(0, 0, 0, 0.36);
+  --sh-focus-glow: 0 0 0 2px #0d0d12, 0 0 0 4px #f472b6;
+
+  --background: #0d0d12;
+  --app-bg: #111118;
+  --foreground: #f5f5f9;
+  --surface: #171720;
+  --card: #171720;
+  --card-foreground: #f5f5f9;
+  --popover: #1f1f2b;
+  --popover-foreground: #f5f5f9;
+  --primary: #f5f5f9;
+  --primary-foreground: #0d0d12;
+  --secondary: #1f1f2b;
+  --secondary-foreground: #f5f5f9;
+  --muted: #242433;
+  --muted-foreground: #9b99ad;
+  --accent: #f472b6;
+  --accent-foreground: #0d0d12;
+  --highlight: #f5f5f9;
+  --highlight-foreground: #0d0d12;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #0d0d12;
+  --border: #292938;
+  --input: #3b3b50;
+  --ring: #f472b6;
+
+  --focus-ring: #f472b6;
+  --selection-bg: rgba(244, 114, 182, 0.24);
+
+  --chart-1: #f472b6;
+  --chart-2: #e4e4f0;
+  --chart-3: #60a5fa;
+  --chart-4: #34d399;
+  --chart-5: #fbbf24;
+  --chart-grid: rgba(245, 245, 249, 0.09);
+  --chart-axis: #9b99ad;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #242433;
+  --border-strong: #3b3b50;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Surface Helpers */
+.sh-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sh-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.04;
+}
+
+.sh-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.sh-pill-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--sh-shadow-pill);
+  transition: transform var(--duration-fast) var(--ease-snappy), background-color var(--duration-fast) var(--ease-snappy);
+}
+
+.sh-pill-primary:hover {
+  background-color: var(--sh-primary-hover);
+  transform: translateY(-1px);
+}
+
+.sh-pill-rose {
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+  border-radius: var(--radius-pill);
+  transition: transform var(--duration-fast) var(--ease-spring), background-color var(--duration-fast) var(--ease-snappy);
+}
+
+.sh-pill-rose:hover {
+  background-color: var(--sh-rose-hover);
+  transform: translateY(-1px);
+}
+
+.sh-panel {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--sh-shadow-card);
+}
+
+/* Registered Motion Keyframes */
+@keyframes shShotCardLift {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes shLikeHeartBounce {
+  0% {
+    transform: scale(1);
+  }
+  38% {
+    transform: scale(1.32);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes shFilterPillSlide {
+  from {
+    opacity: 0;
+    transform: translateX(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes shOverlayScrimFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes shModalScaleSettle {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.sh-shot-lift {
+  animation: shShotCardLift var(--duration-base) var(--ease-out) both;
+}
+
+.sh-heart-bounce {
+  animation: shLikeHeartBounce 320ms var(--ease-spring) both;
+}
+
+.sh-pill-slide {
+  animation: shFilterPillSlide 200ms var(--ease-snappy) both;
+}
+
+.sh-scrim-fade {
+  animation: shOverlayScrimFade 180ms var(--ease-snappy) both;
+}
+
+.sh-modal-settle {
+  animation: shModalScaleSettle var(--duration-base) var(--ease-out) both;
+}
+
+/* Progressive Scroll Reveal with No-JS Safety */
+.sh-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .sh-reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity var(--duration-slow) var(--ease-out) var(--sh-delay, 0ms),
+    transform var(--duration-slow) var(--ease-out) var(--sh-delay, 0ms);
+}
+
+.js-ready .sh-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+[data-offscreen="true"],
+[data-offscreen="true"] * {
+  animation-play-state: paused !important;
+}
+
+@media (scripting: none) {
+  .sh-reveal,
+  .js-ready .sh-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js-ready .sh-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .sh-panel,
+  .sh-pill-primary,
+  .sh-pill-rose {
+    border: 1px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "geometry": "rounded",
+  "bannedClasses": [
+    "rounded-3xl",
+    "rounded-2xl",
+    "rounded-xl",
+    "bg-gradient-to-r from-indigo-500",
+    "bg-gradient-to-r from-purple-500",
+    "bg-gradient-to-br from-violet-600",
+    "from-fuchsia-500",
+    "blur-3xl",
+    "shadow-2xl",
+    "bg-black",
+    "text-black"
+  ],
+  "requiredTokens": [
+    "--background",
+    "--foreground",
+    "--surface",
+    "--primary",
+    "--primary-foreground",
+    "--border",
+    "--vt-gold",
+    "--vt-bid",
+    "--vt-ask"
+  ],
+  "forbidVibecodeGradients": true,
+  "forbidPlaceholders": true,
+  "requireIconLibrary": "@phosphor-icons/react"
+}

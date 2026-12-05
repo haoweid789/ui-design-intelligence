@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Touring — German Motorsport",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#f4f5f7", "Dark": "#0c0e12" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#e9ecf1", "Dark": "#07090c" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#161a22" } },
+    { "name": "color/surface-raised", "type": "COLOR", "valuesByMode": { "Light": "#f0f2f6", "Dark": "#1e2430" } },
+    { "name": "color/surface-hover", "type": "COLOR", "valuesByMode": { "Light": "#e5e9f0", "Dark": "#262e3d" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#101216", "Dark": "#f4f6fa" } },
+    { "name": "color/ink-secondary", "type": "COLOR", "valuesByMode": { "Light": "#373d4a", "Dark": "#cbd2e0" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#555d6e", "Dark": "#95a0b5" } },
+    { "name": "color/primary-cobalt", "type": "COLOR", "valuesByMode": { "Light": "#1554ad", "Dark": "#1c69d4" } },
+    { "name": "color/primary-ink", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#ffffff" } },
+    { "name": "color/highlight-crimson", "type": "COLOR", "valuesByMode": { "Light": "#be123c", "Dark": "#e11d48" } },
+    { "name": "color/tri-ice", "type": "COLOR", "valuesByMode": { "Light": "#0284c7", "Dark": "#38bdf8" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#d6dbe5", "Dark": "#272e3d" } },
+    { "name": "color/border-strong", "type": "COLOR", "valuesByMode": { "Light": "#b7c0d0", "Dark": "#3b455b" } },
+    { "name": "color/success", "type": "COLOR", "valuesByMode": { "Light": "#047857", "Dark": "#34d399" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#1554ad", "Dark": "#1c69d4" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#be123c", "Dark": "#e11d48" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#0284c7", "Dark": "#38bdf8" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#047857", "Dark": "#34d399" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 2, "Dark": 2 } }
+  ]
+}

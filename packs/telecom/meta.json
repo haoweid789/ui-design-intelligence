@@ -1,0 +1,121 @@
+{
+  "id": "telecom",
+  "name": "Telecom — Global Carrier",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "enterprise-telecom",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Monumental uppercase global telecom carrier with 0px sharp architectural buttons, decisive signal-red chapter bands, and live 5G plan configurators.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f4f4f6",
+    "ink": "#121216",
+    "accent": "#d9001b",
+    "highlight": "#121216"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Barlow Condensed"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1320px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables chapter band slides, signal bar calibration sweeps, CTA invert snaps, accordion transitions, and ambient telemetry pulses",
+    "keyboardNav": "Capture-phase Esc closes custom region dropdowns, incident drawers, and command palette in strict priority order; Cmd/Ctrl+K opens carrier palette; 2px signal-red focus-visible outlines"
+  },
+  "motionProfile": [
+    "chapter-band-slide",
+    "signal-bar-calibrate",
+    "cta-invert-snap",
+    "accordion-crisp-open",
+    "metric-tick-in"
+  ],
+  "recommendedFor": [
+    "Global 5G mobile carrier storefronts and enterprise connectivity portals",
+    "Multi-line 5G + fiber bundle configurators and real-time bill calculators",
+    "Regional cell tower SLA monitors, roaming catalogs, and incident dispatch consoles",
+    "High-impact editorial chapter-band corporate portals with strict 0px architectural geometry"
+  ],
+  "keywords": [
+    "telecom",
+    "carrier",
+    "5g",
+    "fiber",
+    "connectivity",
+    "roaming",
+    "sla",
+    "signal-red",
+    "sharp",
+    "0px",
+    "enterprise",
+    "configurator",
+    "telemetry",
+    "network",
+    "tower",
+    "dashboard",
+    "landing",
+    "docs"
+  ],
+  "files": [
+    "ACCESSIBILITY.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "CHANGELOG.md",
+    "CHECKLIST.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "DESIGN.md",
+    "EVALS.md",
+    "LICENSE.md",
+    "MOTION.md",
+    "NOTICE.md",
+    "README.md",
+    "SKILL.md",
+    "lint.json",
+    "meta.json",
+    "templates/CarrierFlagshipShell.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/CoverageStatusMatrix.tsx",
+    "templates/PlanTierConfigurator.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx",
+    "templates/StatusBadge.tsx",
+    "tokens.css",
+    "tokens/figma-variables.json",
+    "tokens/tailwind.css",
+    "tokens/tokens.json"
+  ],
+  "radius": "0px",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/telecom-hero.webp"
+  }
+}

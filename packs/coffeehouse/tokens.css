@@ -1,0 +1,502 @@
+/* Coffeehouse — Craft Retail — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Four-Tier Botanical Earth-Green & Warm Oat-Cream Palette (Light Default) */
+  --cf-bg: #f7f5f0;
+  --cf-ceramic: #eeebe4;
+  --cf-app-bg: #f1eee7;
+  --cf-surface: #ffffff;
+  --cf-surface-raised: #fcfbf9;
+  --cf-surface-hover: #f2efe8;
+  --cf-surface-active: #e7f1ec;
+  --cf-panel-inset: #f4f1ea;
+  --cf-code-bg: #152621;
+  --cf-code-foreground: #f4f1ea;
+  --cf-code-muted: #a6bdb4;
+  --cf-code-border: #264038;
+
+  /* Four-Tier Botanical Greens */
+  --cf-house-green: #1e3932;
+  --cf-apron-green: #006241;
+  --cf-brew-green: #00754a;
+  --cf-brew-green-hover: #005c3a;
+  --cf-uplift-green: #2b5148;
+  --cf-sage-light: #d4e9e2;
+
+  /* Roasted Gold (Reserved Strictly for Loyalty Star Tiers & Ceremony) */
+  --cf-gold: #cba258;
+  --cf-gold-ink-on-light: #7c5914;
+  --cf-gold-light: #dfc49d;
+  --cf-gold-wash: #faf6ee;
+  --cf-gold-border: rgba(203, 162, 88, 0.45);
+
+  /* Ink Hierarchy (Warm Deep House-Green Ink — Never Cold Pure Black) */
+  --cf-ink: #1e3932;
+  --cf-ink-secondary: #344d46;
+  --cf-muted: #526861;
+  --cf-faint: #6f827c;
+  --cf-ink-on-dark: #ffffff;
+  --cf-ink-on-dark-soft: rgba(255, 255, 255, 0.78);
+
+  /* Action & Semantic Signals */
+  --cf-primary: #00754a;
+  --cf-primary-hover: #005c3a;
+  --cf-primary-ink: #ffffff;
+  --cf-accent: #006241;
+  --cf-accent-ink: #ffffff;
+  --cf-highlight: #cba258;
+  --cf-highlight-ink: #1e3932;
+  --cf-success: #00754a;
+  --cf-warning: #9a6700;
+  --cf-destructive: #b91c1c;
+  --cf-destructive-ink: #ffffff;
+
+  /* Botanical Tinted Washes */
+  --cf-green-wash: rgba(0, 117, 74, 0.1);
+  --cf-green-border: rgba(0, 117, 74, 0.28);
+  --cf-sage-wash: rgba(212, 233, 226, 0.55);
+  --cf-amber-wash: rgba(203, 162, 88, 0.18);
+  --cf-amber-border: rgba(154, 103, 0, 0.34);
+  --cf-red-wash: rgba(185, 28, 28, 0.08);
+  --cf-red-border: rgba(185, 28, 28, 0.32);
+
+  /* Hairlines & Whisper-Soft Café Elevation */
+  --cf-border: #ddd8ce;
+  --cf-border-strong: #bfb8aa;
+  --cf-border-subtle: #ebe7df;
+  --backdrop: rgba(17, 28, 25, 0.52);
+  --cf-shadow-card: 0 0 0.5px rgba(30, 57, 50, 0.14), 0 2px 6px rgba(30, 57, 50, 0.07);
+  --cf-shadow-nav: 0 1px 3px rgba(30, 57, 50, 0.09), 0 2px 4px rgba(30, 57, 50, 0.05);
+  --cf-shadow-fab: 0 0 6px rgba(30, 57, 50, 0.22), 0 8px 14px rgba(30, 57, 50, 0.16);
+  --cf-shadow-drawer: 0 20px 44px rgba(17, 28, 25, 0.18), 0 2px 8px rgba(30, 57, 50, 0.08);
+  --cf-focus-glow: 0 0 0 2px #f7f5f0, 0 0 0 4px #00754a;
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #f7f5f0;
+  --app-bg: #f1eee7;
+  --foreground: #1e3932;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #1e3932;
+  --popover: #ffffff;
+  --popover-foreground: #1e3932;
+  --primary: #00754a;
+  --primary-foreground: #ffffff;
+  --secondary: #d4e9e2;
+  --secondary-foreground: #1e3932;
+  --muted: #eeebe4;
+  --muted-foreground: #526861;
+  --accent: #006241;
+  --accent-foreground: #ffffff;
+  --highlight: #cba258;
+  --highlight-foreground: #1e3932;
+  --success: #00754a;
+  --warning: #9a6700;
+  --destructive: #b91c1c;
+  --destructive-foreground: #ffffff;
+  --border: #ddd8ce;
+  --border-strong: var(--cf-border-strong);
+  --border-subtle: var(--cf-border-subtle);
+  --input: #bfb8aa;
+  --ring: #00754a;
+
+  /* Friendly Café Geometry (12px Cards + 50px Full-Pill Buttons) */
+  --radius: 0.75rem;
+  --radius-xs: 0.375rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --cf-font-display: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --cf-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --cf-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--cf-font-display);
+  --font-sans: var(--cf-font-sans);
+  --font-mono: var(--cf-font-mono);
+
+  /* Tactile Café Motion Physics */
+  --duration-fast: 150ms;
+  --duration-base: 260ms;
+  --duration-slow: 400ms;
+  --ease-out: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.32, 1.56, 0.61, 1);
+  --ease-press: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Interactive States */
+  --focus-ring: #00754a;
+  --selection-bg: rgba(0, 117, 74, 0.18);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Colorblind-Safe Hospitality & Roast Telemetry Palette */
+  --chart-1: #00754a;
+  --chart-2: #cba258;
+  --chart-3: #1e3932;
+  --chart-4: #0e7490;
+  --chart-5: #b45309;
+  --chart-grid: rgba(30, 57, 50, 0.1);
+  --chart-axis: #526861;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eeebe4;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Deep Roasted-Pine Evening Companion */
+  --cf-bg: #111c19;
+  --cf-ceramic: #162420;
+  --cf-app-bg: #0c1512;
+  --cf-surface: #182924;
+  --cf-surface-raised: #203630;
+  --cf-surface-hover: #243d36;
+  --cf-surface-active: #2b4a41;
+  --cf-panel-inset: #13211d;
+  --cf-code-bg: #0c1512;
+  --cf-code-foreground: #f4f1ea;
+  --cf-code-muted: #9eb8ae;
+  --cf-code-border: #2a453d;
+
+  /* Dark-Calibrated Botanical Greens & Gold */
+  --cf-house-green: #0c1613;
+  --cf-apron-green: #22c58b;
+  --cf-brew-green: #34d399;
+  --cf-brew-green-hover: #24b882;
+  --cf-uplift-green: #2b5148;
+  --cf-sage-light: #1e3932;
+
+  --cf-gold: #dfc49d;
+  --cf-gold-ink-on-light: #dfc49d;
+  --cf-gold-light: #cba258;
+  --cf-gold-wash: rgba(223, 196, 157, 0.12);
+  --cf-gold-border: rgba(223, 196, 157, 0.36);
+
+  /* Warm Oat-Ivory Ink Hierarchy */
+  --cf-ink: #f4f1ea;
+  --cf-ink-secondary: #d5deda;
+  --cf-muted: #a4b9b1;
+  --cf-faint: #7c948b;
+  --cf-ink-on-dark: #ffffff;
+  --cf-ink-on-dark-soft: rgba(244, 241, 234, 0.78);
+
+  /* High-Contrast Dark Primary (#34d399 + #0c1a16 ink = 10.2:1 AAA) */
+  --cf-primary: #34d399;
+  --cf-primary-hover: #24b882;
+  --cf-primary-ink: #0c1a16;
+  --cf-accent: #34d399;
+  --cf-accent-ink: #0c1a16;
+  --cf-highlight: #dfc49d;
+  --cf-highlight-ink: #111c19;
+  --cf-success: #34d399;
+  --cf-warning: #fbbf24;
+  --cf-destructive: #f87171;
+  --cf-destructive-ink: #1a0909;
+
+  --cf-green-wash: rgba(52, 211, 153, 0.14);
+  --cf-green-border: rgba(52, 211, 153, 0.36);
+  --cf-sage-wash: rgba(52, 211, 153, 0.1);
+  --cf-amber-wash: rgba(223, 196, 157, 0.14);
+  --cf-amber-border: rgba(223, 196, 157, 0.36);
+  --cf-red-wash: rgba(248, 113, 113, 0.14);
+  --cf-red-border: rgba(248, 113, 113, 0.38);
+
+  --cf-border: #264038;
+  --cf-border-strong: #375a50;
+  --cf-border-subtle: #1d322c;
+  --backdrop: rgba(5, 11, 9, 0.78);
+  --cf-shadow-card: 0 1px 0 rgba(244, 241, 234, 0.06) inset, 0 10px 24px rgba(4, 10, 8, 0.42);
+  --cf-shadow-nav: 0 2px 12px rgba(4, 10, 8, 0.45);
+  --cf-shadow-fab: 0 0 8px rgba(4, 10, 8, 0.44), 0 10px 18px rgba(4, 10, 8, 0.36);
+  --cf-shadow-drawer: 0 24px 56px rgba(4, 10, 8, 0.72), 0 0 0 1px #375a50;
+  --cf-focus-glow: 0 0 0 2px #111c19, 0 0 0 4px #34d399;
+
+  /* Complete Semantic UI Bridge (Dark Companion) */
+  --background: #111c19;
+  --app-bg: #0c1512;
+  --foreground: #f4f1ea;
+  --surface: #182924;
+  --card: #182924;
+  --card-foreground: #f4f1ea;
+  --popover: #203630;
+  --popover-foreground: #f4f1ea;
+  --primary: #34d399;
+  --primary-foreground: #0c1a16;
+  --secondary: #203630;
+  --secondary-foreground: #f4f1ea;
+  --muted: #162420;
+  --muted-foreground: #a4b9b1;
+  --accent: #34d399;
+  --accent-foreground: #0c1a16;
+  --highlight: #dfc49d;
+  --highlight-foreground: #111c19;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #f87171;
+  --destructive-foreground: #1a0909;
+  --border: #264038;
+  --border-strong: var(--cf-border-strong);
+  --border-subtle: var(--cf-border-subtle);
+  --input: #375a50;
+  --ring: #34d399;
+
+  --focus-ring: #34d399;
+  --selection-bg: rgba(52, 211, 153, 0.24);
+
+  --chart-1: #34d399;
+  --chart-2: #dfc49d;
+  --chart-3: #6ee7b7;
+  --chart-4: #38bdf8;
+  --chart-5: #fbbf24;
+  --chart-grid: rgba(244, 241, 234, 0.1);
+  --chart-axis: #a4b9b1;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #162420;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Shell & Typography Helpers */
+.cf-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  letter-spacing: -0.01em;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.cf-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature Surface & Pill Primitives */
+.cf-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--cf-shadow-card);
+  transition: transform var(--duration-base) var(--ease-out), box-shadow var(--duration-base) var(--ease-out);
+}
+
+.cf-card:hover {
+  transform: translateY(-2px);
+}
+
+.cf-house-band {
+  background-color: var(--cf-house-green);
+  color: var(--cf-ink-on-dark);
+}
+
+.cf-btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  transition:
+    transform var(--duration-fast) var(--ease-press),
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.cf-btn-pill:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.cf-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border: 1px solid var(--primary);
+}
+
+.cf-btn-primary:hover:not(:disabled) {
+  background-color: var(--cf-primary-hover);
+  border-color: var(--cf-primary-hover);
+}
+
+.cf-btn-outline {
+  background-color: transparent;
+  color: var(--foreground);
+  border: 1px solid var(--cf-border-strong);
+}
+
+.cf-btn-outline:hover:not(:disabled) {
+  background-color: var(--cf-surface-hover);
+}
+
+/* Registered Coffeehouse Motion Keyframes */
+@keyframes cf-star-meter-fill {
+  from {
+    transform: scaleX(0);
+    opacity: 0.65;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes cf-menu-card-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cf-pill-toggle-spring {
+  0% {
+    transform: scale(0.92);
+  }
+  60% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes cf-bag-badge-pop {
+  0% {
+    transform: scale(0.76);
+  }
+  55% {
+    transform: scale(1.16);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes cf-warm-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cf-skeleton-shimmer {
+  0% {
+    opacity: 0.52;
+  }
+  50% {
+    opacity: 0.88;
+  }
+  100% {
+    opacity: 0.52;
+  }
+}
+
+.cf-star-fill {
+  transform-origin: left center;
+  animation: cf-star-meter-fill 560ms var(--ease-out) both;
+}
+
+.cf-pill-spring {
+  animation: cf-pill-toggle-spring 260ms var(--ease-spring) both;
+}
+
+.cf-bag-pop {
+  animation: cf-bag-badge-pop 280ms var(--ease-spring) both;
+}
+
+.cf-warm-enter {
+  animation: cf-warm-fade-in var(--duration-base) var(--ease-out) both;
+}
+
+.cf-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius-sm);
+  animation: cf-skeleton-shimmer 1.6s ease-in-out infinite;
+}
+
+/* Progressive-Enhancement Scroll Reveal (Visible by default without JS) */
+.cf-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .cf-reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity var(--duration-slow) var(--ease-out) var(--cf-delay, 0ms),
+    transform var(--duration-slow) var(--ease-out) var(--cf-delay, 0ms);
+}
+
+.js-ready .cf-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Pause repeating ambient motion offscreen */
+[data-offscreen="true"],
+[data-offscreen="true"] * {
+  animation-play-state: paused !important;
+}
+
+/* Guaranteed No-JS Visibility */
+@media (scripting: none) {
+  .cf-reveal,
+  .js-ready .cf-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .cf-star-fill,
+  .cf-pill-spring,
+  .cf-bag-pop,
+  .cf-warm-enter,
+  .cf-skeleton {
+    animation: none !important;
+  }
+
+  .cf-reveal,
+  .js-ready .cf-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .cf-card,
+  .cf-btn-pill {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Windows High Contrast / Forced Colors Support */
+@media (forced-colors: active) {
+  .cf-card,
+  .cf-btn-pill,
+  .cf-house-band {
+    border: 1px solid CanvasText;
+  }
+
+  .cf-btn-pill:focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

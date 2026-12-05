@@ -1,0 +1,420 @@
+/* Retro96 — 1996 Web Catalog Design Tokens, Ribbon Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Retro96 Core 1996 Web Catalog Tokens */
+  --r9-canvas: #ffffff;
+  --r9-surface: #e8ebd5;
+  --r9-panel: #f4f5ea;
+  --r9-card: #ffffff;
+  --r9-ink: #000000;
+  --r9-ink-secondary: #1f1f1f;
+  --r9-ink-muted: #3d3d3d;
+  --r9-frame: #000000;
+  --r9-border: #000000;
+  --r9-border-subtle: #707068;
+
+  /* Signature Crimson Seals, Stickers & Classic Hypertext Blue */
+  --r9-crimson: #d61f2c;
+  --r9-crimson-hover: #b21722;
+  --r9-on-crimson: #ffffff;
+  --r9-link: #0000cc;
+  --r9-link-visited: #551a8b;
+  --r9-sticker-yellow: #fcc20f;
+  --r9-sticker-ink: #000000;
+  --r9-mark-purple: #6a26a4;
+  --r9-on-purple: #ffffff;
+
+  /* Flat Pastel Product-Line Ribbon Tints (All >= 9.0:1 AAA with #000000 ink) */
+  --r9-ribbon-sage: #c8d3a8;
+  --r9-ribbon-salmon: #e09696;
+  --r9-ribbon-sky: #a9c4d6;
+  --r9-ribbon-peach: #ebb084;
+  --r9-ribbon-olive: #b8bd7a;
+  --r9-ribbon-lime: #cde0b4;
+  --r9-ribbon-steel: #bcccd4;
+  --r9-ribbon-periwinkle: #aeb8e8;
+
+  /* Semantic Status Colors */
+  --r9-success: #166534;
+  --r9-success-wash: #dff2e5;
+  --r9-warning: #9a5b00;
+  --r9-warning-wash: #fef1c7;
+  --r9-destructive: #b91c1c;
+  --r9-destructive-wash: #fde2e2;
+  --r9-info: #0000cc;
+  --r9-info-wash: #e5ecff;
+
+  /* Hard-Edge 1996 Bevels & Overlays */
+  --r9-bevel-shadow: 2px 2px 0 #000000;
+  --r9-bevel-hard: 3px 3px 0 #000000;
+  --r9-backdrop: rgba(0, 0, 0, 0.56);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: var(--r9-canvas);
+  --foreground: var(--r9-ink);
+  --app-bg: var(--r9-panel);
+  --surface: var(--r9-surface);
+  --card: var(--r9-card);
+  --card-foreground: var(--r9-ink);
+  --popover: var(--r9-card);
+  --popover-foreground: var(--r9-ink);
+  --primary: var(--r9-crimson);
+  --primary-foreground: var(--r9-on-crimson);
+  --secondary: var(--r9-surface);
+  --secondary-foreground: var(--r9-ink);
+  --muted: var(--r9-panel);
+  --muted-foreground: var(--r9-ink-muted);
+  --accent: var(--r9-crimson);
+  --accent-foreground: var(--r9-on-crimson);
+  --highlight: var(--r9-link);
+  --destructive: var(--r9-destructive);
+  --destructive-foreground: #ffffff;
+  --warning: var(--r9-warning);
+  --border: var(--r9-border);
+  --input: var(--r9-border);
+  --ring: var(--r9-link);
+  --radius: 0px;
+
+  /* Typography */
+  --font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --font-display: var(--font-space-grotesk, "Space Grotesk", var(--font-sans));
+  --font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-catalog-serif: Georgia, "Times New Roman", Times, serif;
+
+  /* Motion Tokens */
+  --r9-duration-snap: 90ms;
+  --r9-duration-fast: 140ms;
+  --r9-duration-base: 220ms;
+  --r9-duration-slow: 360ms;
+  --r9-ease-snap: cubic-bezier(0.2, 0, 0, 1);
+  --r9-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --r9-ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Interactive States */
+  --focus-ring: var(--r9-link);
+  --selection-bg: #fcc20f;
+  --selection-ink: #000000;
+  --disabled-opacity: 0.52;
+
+  /* Data Visualization (Colorblind-Safe 5-Series Catalog Palette) */
+  --chart-1: #d61f2c;
+  --chart-2: #0000cc;
+  --chart-3: #166534;
+  --chart-4: #9a5b00;
+  --chart-5: #6a26a4;
+  --chart-grid: #c9ccb8;
+  --chart-axis: #3d3d3d;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: var(--r9-panel);
+  --border-strong: #000000;
+  --success: #15803d;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Retro96 Dark CRT Companion Tokens */
+  --r9-canvas: #141414;
+  --r9-surface: #1f211c;
+  --r9-panel: #191b17;
+  --r9-card: #1a1c18;
+  --r9-ink: #f4f4f0;
+  --r9-ink-secondary: #deded4;
+  --r9-ink-muted: #b8b8ae;
+  --r9-frame: #000000;
+  --r9-border: #6e7262;
+  --r9-border-subtle: #464a3e;
+
+  /* Dark CRT Crimson, Sticker Yellow & Phosphor Hypertext Blue */
+  --r9-crimson: #f87171;
+  --r9-crimson-hover: #fca5a5;
+  --r9-on-crimson: #141414;
+  --r9-link: #8fb3ff;
+  --r9-link-visited: #d0a8ff;
+  --r9-sticker-yellow: #fcc20f;
+  --r9-sticker-ink: #141414;
+  --r9-mark-purple: #c084fc;
+  --r9-on-purple: #141414;
+
+  /* Dark CRT Ribbon Tints (All >= 10.5:1 AAA with #f4f4f0 ink) */
+  --r9-ribbon-sage: #2b3320;
+  --r9-ribbon-salmon: #402121;
+  --r9-ribbon-sky: #1e303d;
+  --r9-ribbon-peach: #422b1b;
+  --r9-ribbon-olive: #35381c;
+  --r9-ribbon-lime: #263620;
+  --r9-ribbon-steel: #253238;
+  --r9-ribbon-periwinkle: #272b47;
+
+  /* Dark Semantic Status Colors */
+  --r9-success: #4ade80;
+  --r9-success-wash: #163022;
+  --r9-warning: #fbbf24;
+  --r9-warning-wash: #382a10;
+  --r9-destructive: #f87171;
+  --r9-destructive-wash: #3d1b1b;
+  --r9-info: #8fb3ff;
+  --r9-info-wash: #1c2842;
+
+  --r9-bevel-shadow: 2px 2px 0 #000000;
+  --r9-bevel-hard: 3px 3px 0 #000000;
+  --r9-backdrop: rgba(0, 0, 0, 0.78);
+
+  /* Dark Semantic Bridge */
+  --background: var(--r9-canvas);
+  --foreground: var(--r9-ink);
+  --app-bg: var(--r9-panel);
+  --surface: var(--r9-surface);
+  --card: var(--r9-card);
+  --card-foreground: var(--r9-ink);
+  --popover: var(--r9-card);
+  --popover-foreground: var(--r9-ink);
+  --primary: var(--r9-crimson);
+  --primary-foreground: var(--r9-on-crimson);
+  --secondary: var(--r9-surface);
+  --secondary-foreground: var(--r9-ink);
+  --muted: var(--r9-panel);
+  --muted-foreground: var(--r9-ink-muted);
+  --accent: var(--r9-crimson);
+  --accent-foreground: var(--r9-on-crimson);
+  --highlight: var(--r9-link);
+  --destructive: var(--r9-destructive);
+  --destructive-foreground: #141414;
+  --warning: var(--r9-warning);
+  --border: var(--r9-border);
+  --input: var(--r9-border);
+  --ring: var(--r9-link);
+
+  /* Dark Interactive States */
+  --focus-ring: var(--r9-link);
+  --selection-bg: #fcc20f;
+  --selection-ink: #141414;
+
+  /* Dark Data Visualization */
+  --chart-1: #f87171;
+  --chart-2: #8fb3ff;
+  --chart-3: #4ade80;
+  --chart-4: #fbbf24;
+  --chart-5: #c084fc;
+  --chart-grid: #34382d;
+  --chart-axis: #b8b8ae;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: var(--r9-panel);
+  --border-strong: #868c80;
+  --success: #4ade80;
+  --disabled-opacity: 0.45;
+}
+
+/* Literal 1996 Black Outer Page Frame & Ribbon Chrome */
+.r9-page-frame {
+  background-color: var(--r9-frame);
+  padding: 8px;
+}
+
+.r9-stage-inner {
+  background-color: var(--r9-canvas);
+  color: var(--r9-ink);
+  border: 1px solid var(--r9-border);
+}
+
+.r9-ribbon-card {
+  border: 1px solid var(--r9-border);
+  background-color: var(--r9-card);
+  border-radius: 0px;
+}
+
+.r9-ribbon-title {
+  background-color: var(--r9-card);
+  color: var(--r9-ink);
+  border-bottom: 1px solid var(--r9-border);
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.r9-bevel-box {
+  border: 1px solid var(--r9-border);
+  box-shadow: var(--r9-bevel-shadow);
+  border-radius: 0px;
+}
+
+.r9-hyperlink {
+  color: var(--r9-link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.r9-hyperlink:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Signature 1996 Motion Keyframes */
+@keyframes r9StickerPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.76) rotate(-6deg);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.06) rotate(-2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-3deg);
+  }
+}
+
+@keyframes r9RibbonSnap {
+  0% {
+    opacity: 0;
+    transform: translate3d(-10px, 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes r9FrameFlash {
+  0% {
+    box-shadow: inset 0 0 0 2px var(--r9-crimson);
+  }
+  100% {
+    box-shadow: inset 0 0 0 0 transparent;
+  }
+}
+
+@keyframes r9TabShift {
+  0% {
+    opacity: 0.35;
+    transform: translate3d(0, 4px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes r9SealPulse {
+  0%, 100% {
+    transform: rotate(-3deg) scale(1);
+  }
+  50% {
+    transform: rotate(-1.5deg) scale(1.03);
+  }
+}
+
+@keyframes r9SkeletonStep {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.r9-sticker-pop {
+  animation: r9StickerPop var(--r9-duration-base) var(--r9-ease-pop) both;
+}
+
+.r9-ribbon-snap {
+  animation: r9RibbonSnap var(--r9-duration-fast) var(--r9-ease-snap) both;
+}
+
+.r9-frame-flash {
+  animation: r9FrameFlash var(--r9-duration-slow) var(--r9-ease-out) both;
+}
+
+.r9-tab-shift {
+  animation: r9TabShift var(--r9-duration-fast) var(--r9-ease-snap) both;
+}
+
+.r9-seal-pulse {
+  animation: r9SealPulse 3.2s ease-in-out infinite;
+}
+
+.r9-skeleton {
+  background-color: var(--r9-surface);
+  animation: r9SkeletonStep 1.4s steps(4, end) infinite;
+}
+
+/* Compositor-only Scroll Reveal (no-JS safe: hidden only when .js-ready is active) */
+html.js-ready .r9-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--r9-duration-base) var(--r9-ease-out),
+    transform var(--r9-duration-base) var(--r9-ease-out);
+  transition-delay: var(--r9-reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .r9-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Pause offscreen ambient animations */
+[data-offscreen="true"] .r9-seal-pulse,
+[data-offscreen="true"] .r9-skeleton,
+.r9-seal-pulse[data-offscreen="true"],
+.r9-skeleton[data-offscreen="true"] {
+  animation-play-state: paused;
+}
+
+/* No-JS fallback guarantee */
+@media (scripting: none) {
+  html.js-ready .r9-reveal,
+  .r9-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Reduced-Motion Contract */
+@media (prefers-reduced-motion: reduce) {
+  .r9-sticker-pop,
+  .r9-ribbon-snap,
+  .r9-frame-flash,
+  .r9-tab-shift,
+  .r9-seal-pulse,
+  .r9-skeleton {
+    animation: none !important;
+  }
+
+  html.js-ready .r9-reveal,
+  html.js-ready .r9-reveal.is-in {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Forced Colors / System High Contrast Support */
+@media (forced-colors: active) {
+  .r9-page-frame,
+  .r9-stage-inner,
+  .r9-ribbon-card,
+  .r9-bevel-box {
+    border: 2px solid CanvasText;
+    box-shadow: none;
+  }
+
+  .r9-hyperlink {
+    color: LinkText;
+    text-decoration: underline;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

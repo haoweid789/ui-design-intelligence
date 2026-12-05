@@ -1,0 +1,54 @@
+/* Zephyr — Inference Cloud — Tailwind CSS v4 @theme Bridge (v2.2.0) */
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-app-bg: var(--app-bg);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-highlight: var(--highlight);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-display: var(--font-display);
+
+  --radius-none: 0px;
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius-overlay);
+
+  --ease-out: var(--zp-ease-out);
+  --ease-calibrate: var(--zp-ease-calibrate);
+  --ease-snap: var(--zp-ease-snap);
+  --ease-glide: var(--zp-ease-glide);
+
+  --animate-blueprint-scan-in: zpBlueprintScanIn 440ms cubic-bezier(0.215, 0.61, 0.355, 1) both;
+  --animate-cluster-cell-snap: zpClusterCellSnap 160ms cubic-bezier(0.4, 0, 0.2, 1) both;
+  --animate-bar-calibrate-ease: zpBarCalibrate 480ms cubic-bezier(0.625, 0.05, 0, 1) both;
+  --animate-tab-underline-draw: zpTabUnderlineDraw 190ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-metric-tick-flash: zpMetricTickFlash 280ms cubic-bezier(0.4, 0, 0.2, 1);
+}

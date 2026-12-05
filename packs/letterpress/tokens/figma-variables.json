@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Letterpress — Editorial Docs",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#fbf8f1", "Dark": "#151412" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f4efe4", "Dark": "#1b1916" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#201e1b" } },
+    { "name": "color/surface-muted", "type": "COLOR", "valuesByMode": { "Light": "#ede6d8", "Dark": "#2a2723" } },
+    { "name": "color/pastel-mint", "type": "COLOR", "valuesByMode": { "Light": "#f4faf5", "Dark": "#18231c" } },
+    { "name": "color/pastel-lilac", "type": "COLOR", "valuesByMode": { "Light": "#faf5ff", "Dark": "#221b29" } },
+    { "name": "color/pastel-peach", "type": "COLOR", "valuesByMode": { "Light": "#fff7f0", "Dark": "#261e18" } },
+    { "name": "color/pastel-sky", "type": "COLOR", "valuesByMode": { "Light": "#f2f7ff", "Dark": "#17202c" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#1f1d1a", "Dark": "#f5f1e8" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#5e5850", "Dark": "#aba498" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#1d4ed8", "Dark": "#60a5fa" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#fde047", "Dark": "#5b3e82" } },
+    { "name": "color/highlight-ink", "type": "COLOR", "valuesByMode": { "Light": "#1f1d1a", "Dark": "#f5f1e8" } },
+    { "name": "color/verified", "type": "COLOR", "valuesByMode": { "Light": "#166534", "Dark": "#4ade80" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#b91c1c", "Dark": "#f87171" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#e4dccb", "Dark": "#34302a" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 8, "Dark": 8 } },
+    { "name": "radius/sheet", "type": "FLOAT", "valuesByMode": { "Light": 12, "Dark": 12 } },
+    { "name": "spacing/measure-ch", "type": "FLOAT", "valuesByMode": { "Light": 64, "Dark": 64 } }
+  ]
+}

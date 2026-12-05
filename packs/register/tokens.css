@@ -1,0 +1,548 @@
+/* Register — Point of Sale — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Pure-White Gallery & Studio Hardware Surfaces (Default Light) */
+  --rg-bg: #ffffff;
+  --rg-app-bg: #f5f5f5;
+  --rg-surface: #f5f5f5;
+  --rg-surface-raised: #ffffff;
+  --rg-surface-hover: #ebebeb;
+  --rg-surface-active: #e6eefc;
+  --rg-panel-inset: #f0f0f0;
+  --rg-surface-inverse: #0d0d0f;
+  --rg-inverse-raised: #1a1a1f;
+  --rg-inverse-ink: #ffffff;
+  --rg-inverse-muted: #c2c2c8;
+  --rg-code-bg: #0d0d0f;
+  --rg-code-foreground: #f5f5f7;
+  --rg-code-muted: #a8a8b3;
+  --rg-code-border: #2a2a32;
+
+  /* Jet Merchant Ink Hierarchy */
+  --rg-ink: #121212;
+  --rg-ink-deep: #000000;
+  --rg-ink-secondary: #333333;
+  --rg-muted: #595959;
+  --rg-faint: #6e6e6e;
+
+  /* Single-Accent Register Cobalt Pill & Semantic Signals */
+  --rg-primary: #005ad9;
+  --rg-primary-hover: #0046ad;
+  --rg-primary-ink: #ffffff;
+  --rg-accent: #005ad9;
+  --rg-blue-link: #005ad9;
+  --rg-highlight: #121212;
+  --rg-highlight-ink: #ffffff;
+  --rg-featured-border: #005ad9;
+  --rg-success: #007a33;
+  --rg-warning: #a65600;
+  --rg-destructive: #c4142c;
+  --rg-rose: #a8385c;
+  --rg-plum: #7c3680;
+
+  /* Calibrated Semantic Badge & Status Washes */
+  --rg-cobalt-wash: rgba(0, 90, 217, 0.09);
+  --rg-cobalt-border: rgba(0, 90, 217, 0.30);
+  --rg-success-wash: rgba(0, 122, 51, 0.10);
+  --rg-success-border: rgba(0, 122, 51, 0.30);
+  --rg-warning-wash: rgba(166, 86, 0, 0.10);
+  --rg-warning-border: rgba(166, 86, 0, 0.30);
+  --rg-destructive-wash: rgba(196, 20, 44, 0.09);
+  --rg-destructive-border: rgba(196, 20, 44, 0.30);
+  --rg-rose-wash: rgba(168, 56, 92, 0.10);
+  --rg-rose-border: rgba(168, 56, 92, 0.28);
+  --rg-plum-wash: rgba(124, 54, 128, 0.10);
+  --rg-plum-border: rgba(124, 54, 128, 0.28);
+
+  /* Flat Hairline Elevation & Tactile Framing */
+  --rg-border: #d9d9d9;
+  --rg-border-strong: #b3b3b3;
+  --rg-border-subtle: #eaeaea;
+  --backdrop: rgba(13, 13, 15, 0.56);
+  --rg-shadow-panel: 0 1px 0 rgba(18, 18, 18, 0.04), 0 0 0 1px #d9d9d9;
+  --rg-shadow-drawer: 0 20px 48px rgba(13, 13, 15, 0.18), 0 0 0 1px #d9d9d9;
+  --rg-focus-ring: 0 0 0 2px #ffffff, 0 0 0 4px #005ad9;
+  --rg-input-focus: 0 0 0 3px rgba(0, 90, 217, 0.34);
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #ffffff;
+  --app-bg: #f5f5f5;
+  --foreground: #121212;
+  --surface: #f5f5f5;
+  --card: #ffffff;
+  --card-foreground: #121212;
+  --popover: #ffffff;
+  --popover-foreground: #121212;
+  --primary: #005ad9;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #121212;
+  --muted: #f0f0f0;
+  --muted-foreground: #595959;
+  --accent: #005ad9;
+  --accent-foreground: #ffffff;
+  --highlight: #121212;
+  --highlight-foreground: #ffffff;
+  --success: #007a33;
+  --warning: #a65600;
+  --destructive: #c4142c;
+  --destructive-foreground: #ffffff;
+  --border: #d9d9d9;
+  --input: #b3b3b3;
+  --ring: #005ad9;
+
+  /* Commerce Geometry Scale (0.75rem Default Cards, 5px Outline Secondary, Full Pill CTAs) */
+  --radius: 0.75rem;
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.3125rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1.25rem;
+  --radius-pill: 9999px;
+
+  /* Dual-Voice Typography: High-Contrast Serif Display + Geometric Sans + Tabular Mono */
+  --rg-font-display: var(--font-cormorant-garamond, "Cormorant Garamond", Georgia, "Times New Roman", serif);
+  --rg-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --rg-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--rg-font-display);
+  --font-sans: var(--rg-font-sans);
+  --font-mono: var(--rg-font-mono);
+
+  /* Countertop Tactile Motion Physics */
+  --duration-fast: 130ms;
+  --duration-base: 220ms;
+  --duration-slow: 360ms;
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-decel: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-detent: cubic-bezier(0.34, 1.38, 0.64, 1);
+
+  /* Interactive States */
+  --focus-ring: #005ad9;
+  --selection-bg: rgba(0, 90, 217, 0.16);
+  --disabled-opacity: 0.46;
+
+  /* 5-Series Colorblind-Safe Commerce Telemetry Palette */
+  --chart-1: #005ad9;
+  --chart-2: #121212;
+  --chart-3: #007a33;
+  --chart-4: #a65600;
+  --chart-5: #7c3680;
+  --chart-grid: rgba(18, 18, 18, 0.09);
+  --chart-axis: #595959;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f0f0f0;
+  --border-strong: #b3b3b3;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Obsidian Counter Dark Mode Companion */
+  --rg-bg: #0e0e10;
+  --rg-app-bg: #141418;
+  --rg-surface: #18181c;
+  --rg-surface-raised: #202026;
+  --rg-surface-hover: #282830;
+  --rg-surface-active: #1c2944;
+  --rg-panel-inset: #121216;
+  --rg-surface-inverse: #f5f5f7;
+  --rg-inverse-raised: #ffffff;
+  --rg-inverse-ink: #121212;
+  --rg-inverse-muted: #52525b;
+  --rg-code-bg: #09090b;
+  --rg-code-foreground: #f5f5f7;
+  --rg-code-muted: #a0a0ad;
+  --rg-code-border: #2a2a33;
+
+  /* Ivory-White Ink Hierarchy */
+  --rg-ink: #f5f5f7;
+  --rg-ink-deep: #ffffff;
+  --rg-ink-secondary: #d1d1d8;
+  --rg-muted: #a0a0ad;
+  --rg-faint: #828290;
+
+  /* Calibrated Dark Cobalt CTA (#2563eb with #ffffff = 5.17:1 AA) & Accent (#3b82f6) */
+  --rg-primary: #2563eb;
+  --rg-primary-hover: #1d4ed8;
+  --rg-primary-ink: #ffffff;
+  --rg-accent: #3b82f6;
+  --rg-blue-link: #60a5fa;
+  --rg-highlight: #f5f5f7;
+  --rg-highlight-ink: #0e0e10;
+  --rg-featured-border: #3b82f6;
+  --rg-success: #22c55e;
+  --rg-warning: #f59e0b;
+  --rg-destructive: #f87171;
+  --rg-rose: #f472b6;
+  --rg-plum: #c084fc;
+
+  /* Dark Tinted Semantic Washes */
+  --rg-cobalt-wash: rgba(59, 130, 246, 0.16);
+  --rg-cobalt-border: rgba(59, 130, 246, 0.42);
+  --rg-success-wash: rgba(34, 197, 94, 0.14);
+  --rg-success-border: rgba(34, 197, 94, 0.38);
+  --rg-warning-wash: rgba(245, 158, 11, 0.15);
+  --rg-warning-border: rgba(245, 158, 11, 0.40);
+  --rg-destructive-wash: rgba(248, 113, 113, 0.15);
+  --rg-destructive-border: rgba(248, 113, 113, 0.40);
+  --rg-rose-wash: rgba(244, 114, 182, 0.15);
+  --rg-rose-border: rgba(244, 114, 182, 0.36);
+  --rg-plum-wash: rgba(192, 132, 252, 0.15);
+  --rg-plum-border: rgba(192, 132, 252, 0.36);
+
+  /* Dark Hairlines & Specular Edge Framing */
+  --rg-border: #2a2a33;
+  --rg-border-strong: #3e3e4c;
+  --rg-border-subtle: #1e1e24;
+  --backdrop: rgba(4, 4, 6, 0.78);
+  --rg-shadow-panel: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 0 0 1px #2a2a33;
+  --rg-shadow-drawer: 0 24px 56px rgba(0, 0, 0, 0.65), 0 0 0 1px #3e3e4c;
+  --rg-focus-ring: 0 0 0 2px #0e0e10, 0 0 0 4px #60a5fa;
+  --rg-input-focus: 0 0 0 3px rgba(96, 165, 250, 0.38);
+
+  /* Semantic UI Bridge (Dark) */
+  --background: #0e0e10;
+  --app-bg: #141418;
+  --foreground: #f5f5f7;
+  --surface: #18181c;
+  --card: #18181c;
+  --card-foreground: #f5f5f7;
+  --popover: #202026;
+  --popover-foreground: #f5f5f7;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --secondary: #202026;
+  --secondary-foreground: #f5f5f7;
+  --muted: #202026;
+  --muted-foreground: #a0a0ad;
+  --accent: #3b82f6;
+  --accent-foreground: #ffffff;
+  --highlight: #f5f5f7;
+  --highlight-foreground: #0e0e10;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --destructive: #f87171;
+  --destructive-foreground: #0e0e10;
+  --border: #2a2a33;
+  --input: #3e3e4c;
+  --ring: #60a5fa;
+
+  /* Dark Interactive States */
+  --focus-ring: #60a5fa;
+  --selection-bg: rgba(96, 165, 250, 0.24);
+
+  /* Dark 5-Series Commerce Telemetry Palette */
+  --chart-1: #3b82f6;
+  --chart-2: #f5f5f7;
+  --chart-3: #22c55e;
+  --chart-4: #f59e0b;
+  --chart-5: #c084fc;
+  --chart-grid: rgba(245, 245, 247, 0.09);
+  --chart-axis: #a0a0ad;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #202026;
+  --border-strong: #3e3e4c;
+  --disabled-opacity: 0.45;
+}
+
+/* Structural & Typographic Primitives */
+.rg-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.rg-display {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+}
+
+.rg-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.rg-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.rg-card-studio {
+  background-color: var(--surface);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.rg-card-featured {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 2px solid var(--rg-featured-border);
+  border-radius: var(--radius-xl);
+}
+
+/* Signature Pill Primary CTA + Dark Pill + Sharper 5px Secondary Outline */
+.rg-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-detent);
+}
+
+.rg-btn-primary:hover:not(:disabled) {
+  background-color: var(--rg-primary-hover);
+  transform: translateY(-1px);
+}
+
+.rg-btn-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.rg-btn-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--highlight);
+  color: var(--highlight-foreground);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  transition:
+    opacity var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-detent);
+}
+
+.rg-btn-dark:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.rg-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--accent);
+  background-color: var(--card);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.rg-btn-outline:hover:not(:disabled) {
+  background-color: var(--rg-cobalt-wash);
+}
+
+.rg-input-inverse {
+  background-color: var(--rg-surface-inverse);
+  color: var(--rg-inverse-ink);
+  border: 1px solid var(--rg-code-border);
+  border-radius: var(--radius-md);
+}
+
+.rg-input-inverse:focus {
+  outline: none;
+  box-shadow: var(--rg-input-focus);
+  border-color: var(--accent);
+}
+
+/* Progressive Scroll Reveal (No-JS Safe) */
+html.js-ready .rg-reveal {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-decel),
+    transform var(--duration-slow) var(--ease-decel);
+  transition-delay: var(--rg-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .rg-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Register Motion Keyframes (6 Compositor-Only Primitives) */
+@keyframes rgKeypadDetentPop {
+  0% {
+    transform: scale(0.95);
+  }
+  65% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes rgReceiptSlideUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rgSerifHeroFade {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rgPillCtaLift {
+  from {
+    opacity: 0.7;
+    transform: translate3d(0, 5px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rgDrawerCrispOpen {
+  from {
+    opacity: 0;
+    transform: translate3d(16px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rgStatusPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.rg-keypad-pop {
+  animation: rgKeypadDetentPop 150ms var(--ease-detent) both;
+}
+
+.rg-receipt-rise {
+  animation: rgReceiptSlideUp var(--duration-base) var(--ease-decel) both;
+}
+
+.rg-hero-fade {
+  animation: rgSerifHeroFade var(--duration-slow) var(--ease-decel) both;
+}
+
+.rg-pill-lift {
+  animation: rgPillCtaLift var(--duration-base) var(--ease-out) both;
+}
+
+.rg-drawer-open {
+  animation: rgDrawerCrispOpen var(--duration-base) var(--ease-snappy) both;
+}
+
+.rg-status-dot {
+  animation: rgStatusPulse 2s ease-in-out infinite;
+}
+
+.rg-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius-xs);
+  animation: rgStatusPulse 1.6s ease-in-out infinite;
+}
+
+/* Pause Repeating Animations Offscreen */
+[data-offscreen="true"] .rg-status-dot,
+[data-offscreen="true"] .rg-skeleton,
+.rg-status-dot[data-offscreen="true"],
+.rg-skeleton[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .rg-reveal,
+  html.js-ready .rg-reveal.is-in,
+  .rg-reveal,
+  .rg-reveal.is-in,
+  .rg-btn-primary,
+  .rg-btn-dark,
+  .rg-btn-outline,
+  .rg-keypad-pop,
+  .rg-receipt-rise,
+  .rg-hero-fade,
+  .rg-pill-lift,
+  .rg-drawer-open,
+  .rg-status-dot,
+  .rg-skeleton {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .rg-reveal,
+  .rg-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+    --highlight: Highlight;
+  }
+}

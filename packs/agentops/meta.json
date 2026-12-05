@@ -1,0 +1,116 @@
+{
+  "id": "agentops",
+  "name": "Agentops — Terminal Agents",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-agents",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.25rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/agentops-hero.webp"
+  },
+  "tagline": "Void-black terminal-native AI agent framework pairing #10b981 emerald CLI traces, structured tool-call logs, and developer-first dark command surfaces.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#070a09",
+    "surface": "#0f1513",
+    "ink": "#ecf5f0",
+    "accent": "#10b981",
+    "highlight": "#34d399"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "JetBrains Mono"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (18.41:1 AAA #ecf5f0 on #070a09 void-black, 8.53:1 AAA #041b12 dark ink on #10b981 emerald CTA, 11.42:1 AAA #041b12 on #34d399 mint, 5.48:1 AA #ffffff on #047857 light)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes blinking caret indicators, tool-node pulses, and terminal line animations while keeping every log line readable",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K CLI command palette with ArrowUp/ArrowDown/Enter and nested Escape, keyboard-controlled Supervisor step runner (Run/Step/Kill/Retry)"
+  },
+  "motionProfile": [
+    "terminal-line-append",
+    "emerald-cursor-blink",
+    "tool-node-pulse",
+    "pane-crisp-reveal",
+    "log-filter-snap"
+  ],
+  "recommendedFor": [
+    "Terminal-native AI agent orchestration frameworks and autonomous CLI supervisors",
+    "Structured tool-call trace inspectors, policy guardrails, and JSON execution monitors",
+    "Developer documentation portals, token-budget telemetry consoles, and SDK guides",
+    "High-density engineering dashboards built on hairline dark panes and monospace precision"
+  ],
+  "keywords": [
+    "agentops",
+    "terminal-agents",
+    "ai-agents",
+    "cli",
+    "devtools-agents",
+    "emerald",
+    "void-black",
+    "tool-calls",
+    "supervisor",
+    "traces",
+    "guardrails",
+    "jetbrains-mono",
+    "dark"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/TerminalAgentShell.tsx",
+    "templates/LiveAgentStreamPanel.tsx",
+    "templates/ToolCallPolicyMatrix.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

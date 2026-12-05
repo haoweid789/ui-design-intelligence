@@ -1,0 +1,418 @@
+/* Pipeline — Automation Studio — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Warm Ivory Canvas & Espresso Ink Hierarchy (Default Light) */
+  --pp-bg: #fffdf9;
+  --pp-app-bg: #f7f3eb;
+  --pp-surface: #f7f3eb;
+  --pp-surface-raised: #ffffff;
+  --pp-surface-hover: #efe9dc;
+  --pp-surface-active: #e6decd;
+  --pp-panel-inset: #f2ece0;
+  --pp-code-bg: #201e1a;
+  --pp-code-foreground: #faf7f2;
+  --pp-code-muted: #b8afa0;
+  --pp-code-border: #3a352d;
+
+  --pp-ink: #201e1a;
+  --pp-ink-secondary: #474238;
+  --pp-muted: #635d52;
+  --pp-faint: #847d6f;
+
+  /* Energetic Vermilion Trigger Primary & Deep Charcoal Slate Contrast */
+  --pp-vermilion: #d94300;
+  --pp-vermilion-hover: #b83700;
+  --pp-vermilion-ink: #ffffff;
+  --pp-highlight: #1f2937;
+  --pp-highlight-hover: #111827;
+  --pp-highlight-ink: #fffdf9;
+  --pp-connector: #b7ad9a;
+  --pp-connector-active: #d94300;
+
+  /* Semantic Telemetry Accents (WCAG 2.2 AA on Warm Ivory) */
+  --pp-emerald: #0d7a49;
+  --pp-amber: #b45309;
+  --pp-crimson: #be123c;
+  --pp-cobalt: #1d4ed8;
+  --pp-plum: #6d28d9;
+
+  /* Soft Semantic Badge & Node Washes */
+  --pp-vermilion-wash: rgba(217, 67, 0, 0.11);
+  --pp-vermilion-border: rgba(217, 67, 0, 0.34);
+  --pp-emerald-wash: rgba(13, 122, 73, 0.11);
+  --pp-emerald-border: rgba(13, 122, 73, 0.34);
+  --pp-amber-wash: rgba(180, 83, 9, 0.11);
+  --pp-amber-border: rgba(180, 83, 9, 0.34);
+  --pp-crimson-wash: rgba(190, 18, 60, 0.11);
+  --pp-crimson-border: rgba(190, 18, 60, 0.34);
+  --pp-cobalt-wash: rgba(29, 78, 216, 0.1);
+  --pp-cobalt-border: rgba(29, 78, 216, 0.3);
+
+  /* Warm Hairlines & Tactile Paper Depth */
+  --pp-border: #e5dfd2;
+  --pp-border-strong: #c9c0ae;
+  --pp-border-subtle: #eee8dc;
+  --backdrop: rgba(32, 30, 26, 0.54);
+  --pp-shadow-card: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 2px 8px rgba(32, 30, 26, 0.05);
+  --pp-shadow-elevated: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 12px 30px rgba(32, 30, 26, 0.09);
+  --pp-shadow-step-active: 0 0 0 2px rgba(217, 67, 0, 0.24), 0 8px 20px rgba(217, 67, 0, 0.1);
+  --pp-focus-ring: 0 0 0 2px #fffdf9, 0 0 0 4px #d94300;
+  --pp-dot-grid: radial-gradient(circle, rgba(32, 30, 26, 0.12) 1px, transparent 1px);
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #fffdf9;
+  --app-bg: #f7f3eb;
+  --foreground: #201e1a;
+  --surface: #f7f3eb;
+  --card: #ffffff;
+  --card-foreground: #201e1a;
+  --popover: #ffffff;
+  --popover-foreground: #201e1a;
+  --primary: #d94300;
+  --primary-foreground: #ffffff;
+  --secondary: #efe9dc;
+  --secondary-foreground: #201e1a;
+  --muted: #f2ece0;
+  --muted-foreground: #635d52;
+  --accent: #d94300;
+  --accent-foreground: #ffffff;
+  --highlight: #1f2937;
+  --highlight-foreground: #fffdf9;
+  --success: #0d7a49;
+  --warning: #b45309;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #e5dfd2;
+  --border-strong: var(--pp-border-strong);
+  --border-subtle: var(--pp-border-subtle);
+  --input: #c9c0ae;
+  --ring: #d94300;
+
+  /* Chart Series Palette (Colorblind-Safe 5-Series) */
+  --chart-1: #d94300;
+  --chart-2: #0d7a49;
+  --chart-3: #1d4ed8;
+  --chart-4: #b45309;
+  --chart-5: #6d28d9;
+
+  /* 0.5rem (8px) Tactile Step Geometry */
+  --radius: 0.5rem;
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --pp-font-display: var(--font-plus-jakarta, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --pp-font-sans: var(--font-plus-jakarta, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --pp-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--pp-font-display);
+  --font-sans: var(--pp-font-sans);
+  --font-mono: var(--pp-font-mono);
+
+  /* Automation Motion Physics */
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.48, 0.64, 1);
+  --ease-connector: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f2ece0;
+  --focus-ring: #d94300;
+  --disabled-opacity: 0.45;
+  --chart-grid: rgba(32, 30, 26, 0.08);
+  --chart-axis: #635d52;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --pp-bg: #141210;
+  --pp-app-bg: #0f0d0b;
+  --pp-surface: #1f1c18;
+  --pp-surface-raised: #28241f;
+  --pp-surface-hover: #302b25;
+  --pp-surface-active: #39332b;
+  --pp-panel-inset: #181512;
+  --pp-code-bg: #0c0b09;
+  --pp-code-foreground: #faf7f2;
+  --pp-code-muted: #9e9588;
+  --pp-code-border: #332e27;
+
+  --pp-ink: #faf7f2;
+  --pp-ink-secondary: #ded7ca;
+  --pp-muted: #aba396;
+  --pp-faint: #7d7569;
+
+  /* High-Contrast Warm Tangerine Primary in Dark Mode (8.5:1 AAA with #141210 ink) */
+  --pp-vermilion: #fb923c;
+  --pp-vermilion-hover: #fdba74;
+  --pp-vermilion-ink: #141210;
+  --pp-highlight: #f5efe4;
+  --pp-highlight-hover: #ffffff;
+  --pp-highlight-ink: #141210;
+  --pp-connector: #534b40;
+  --pp-connector-active: #fb923c;
+
+  --pp-emerald: #34d399;
+  --pp-amber: #fbbf24;
+  --pp-crimson: #fb7185;
+  --pp-cobalt: #60a5fa;
+  --pp-plum: #c084fc;
+
+  --pp-vermilion-wash: rgba(251, 146, 60, 0.16);
+  --pp-vermilion-border: rgba(251, 146, 60, 0.42);
+  --pp-emerald-wash: rgba(52, 211, 153, 0.14);
+  --pp-emerald-border: rgba(52, 211, 153, 0.36);
+  --pp-amber-wash: rgba(251, 191, 36, 0.14);
+  --pp-amber-border: rgba(251, 191, 36, 0.36);
+  --pp-crimson-wash: rgba(251, 113, 133, 0.16);
+  --pp-crimson-border: rgba(251, 113, 133, 0.4);
+  --pp-cobalt-wash: rgba(96, 165, 250, 0.14);
+  --pp-cobalt-border: rgba(96, 165, 250, 0.36);
+
+  --pp-border: #332e27;
+  --pp-border-strong: #4a4339;
+  --pp-border-subtle: #26221d;
+  --backdrop: rgba(8, 7, 6, 0.76);
+  --pp-shadow-card: 0 1px 0 rgba(250, 247, 242, 0.08) inset, 0 8px 24px rgba(0, 0, 0, 0.36);
+  --pp-shadow-elevated: 0 1px 0 rgba(250, 247, 242, 0.12) inset, 0 20px 44px rgba(0, 0, 0, 0.56);
+  --pp-shadow-step-active: 0 0 0 2px rgba(251, 146, 60, 0.36), 0 10px 26px rgba(251, 146, 60, 0.14);
+  --pp-focus-ring: 0 0 0 2px #141210, 0 0 0 4px #fb923c;
+  --pp-dot-grid: radial-gradient(circle, rgba(250, 247, 242, 0.12) 1px, transparent 1px);
+
+  --background: #141210;
+  --app-bg: #0f0d0b;
+  --foreground: #faf7f2;
+  --surface: #1f1c18;
+  --card: #28241f;
+  --card-foreground: #faf7f2;
+  --popover: #28241f;
+  --popover-foreground: #faf7f2;
+  --primary: #fb923c;
+  --primary-foreground: #141210;
+  --secondary: #302b25;
+  --secondary-foreground: #faf7f2;
+  --muted: #26221d;
+  --muted-foreground: #aba396;
+  --accent: #fb923c;
+  --accent-foreground: #141210;
+  --highlight: #f5efe4;
+  --highlight-foreground: #141210;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #141210;
+  --border: #332e27;
+  --border-strong: var(--pp-border-strong);
+  --border-subtle: var(--pp-border-subtle);
+  --input: #4a4339;
+  --ring: #fb923c;
+
+  --chart-1: #fb923c;
+  --chart-2: #34d399;
+  --chart-3: #60a5fa;
+  --chart-4: #fbbf24;
+  --chart-5: #c084fc;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #26221d;
+  --focus-ring: #fb923c;
+  --disabled-opacity: 0.45;
+  --chart-grid: rgba(250, 247, 242, 0.10);
+  --chart-axis: #aba396;
+}
+
+/* Base Helpers */
+.pp-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.pp-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.pp-canvas-dots {
+  background-image: var(--pp-dot-grid);
+  background-size: 20px 20px;
+}
+
+/* Registered Motion Keyframes */
+@keyframes ppStepConnectorDraw {
+  from {
+    stroke-dashoffset: 48;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes ppTriggerCardPop {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ppRunPulseSweep {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0.45;
+  }
+}
+
+@keyframes ppPayloadExpand {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ppToastCrispRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ppShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Motion Utilities */
+.pp-connector-draw {
+  stroke-dasharray: 48;
+  animation: ppStepConnectorDraw var(--duration-slow) var(--ease-connector) both;
+}
+
+.pp-trigger-pop {
+  animation: ppTriggerCardPop var(--duration-base) var(--ease-spring) both;
+}
+
+.pp-run-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.pp-run-sweep::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, var(--pp-vermilion-wash), transparent);
+  animation: ppRunPulseSweep 1.35s var(--ease-snappy) infinite;
+  pointer-events: none;
+}
+
+.pp-payload-expand {
+  animation: ppPayloadExpand var(--duration-fast) var(--ease-out) both;
+}
+
+.pp-toast-rise {
+  animation: ppToastCrispRise var(--duration-base) var(--ease-out) both;
+}
+
+.pp-skeleton {
+  background: linear-gradient(90deg, var(--pp-panel-inset) 25%, var(--pp-surface-hover) 50%, var(--pp-panel-inset) 75%);
+  background-size: 200% 100%;
+  animation: ppShimmer 1.6s linear infinite;
+}
+
+/* Offscreen Animation Pause */
+[data-offscreen="true"],
+[data-offscreen="true"] * {
+  animation-play-state: paused !important;
+}
+
+/* Mount-Safe Scroll Reveal (No-JS Visible by Default) */
+.pp-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .pp-reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity var(--duration-slow) var(--ease-out) var(--pp-delay, 0ms),
+    transform var(--duration-slow) var(--ease-out) var(--pp-delay, 0ms);
+}
+
+.js-ready .pp-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (scripting: none) {
+  .pp-reveal,
+  .js-ready .pp-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .pp-reveal,
+  .js-ready .pp-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .pp-step-card,
+  .pp-panel,
+  button,
+  input,
+  select {
+    border: 1px solid CanvasText;
+  }
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

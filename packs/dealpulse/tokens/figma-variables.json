@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Dealpulse — Community Deals",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#f2f4f7", "Dark": "#0d1017" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#e8ecf2", "Dark": "#090b10" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#161b26" } },
+    { "name": "color/surface-raised", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#1c2230" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#151922", "Dark": "#f1f5f9" } },
+    { "name": "color/ink-secondary", "type": "COLOR", "valuesByMode": { "Light": "#394152", "Dark": "#cbd5e1" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#525b6e", "Dark": "#94a3b8" } },
+    { "name": "color/primary", "type": "COLOR", "valuesByMode": { "Light": "#15803d", "Dark": "#22c55e" } },
+    { "name": "color/primary-ink", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#081a0e" } },
+    { "name": "color/hot", "type": "COLOR", "valuesByMode": { "Light": "#c81e3f", "Dark": "#fb7185" } },
+    { "name": "color/warm", "type": "COLOR", "valuesByMode": { "Light": "#c2410c", "Dark": "#fb923c" } },
+    { "name": "color/cold", "type": "COLOR", "valuesByMode": { "Light": "#1d4ed8", "Dark": "#60a5fa" } },
+    { "name": "color/expired", "type": "COLOR", "valuesByMode": { "Light": "#64748b", "Dark": "#94a3b8" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#dce1ea", "Dark": "#283142" } },
+    { "name": "color/border-strong", "type": "COLOR", "valuesByMode": { "Light": "#c2cad8", "Dark": "#39465e" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#15803d", "Dark": "#22c55e" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#e11d48", "Dark": "#fb7185" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#1d4ed8", "Dark": "#60a5fa" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#c2410c", "Dark": "#fb923c" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 8, "Dark": 8 } }
+  ]
+}

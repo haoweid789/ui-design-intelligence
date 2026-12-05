@@ -1,0 +1,116 @@
+{
+  "id": "bankline",
+  "name": "Bankline — Consumer Bank",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "fintech-banking",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.375rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/bankline-hero.webp"
+  },
+  "tagline": "Institutional consumer banking portal anchored in saturated trust blue, separate account-opening forest green, clean Inter hierarchy, and tabular balances.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f3f6fa",
+    "ink": "#0f1c2e",
+    "accent": "#0b5ed7",
+    "highlight": "#0f7b4c"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1160px",
+    "appContainer": "1360px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (17.13:1 AAA #0f1c2e on #ffffff light, 5.84:1 AA #ffffff on #0b5ed7 trust blue, 5.31:1 AA #ffffff on #0f7b4c open green, 17.25:1 AAA #f1f5f9 on #0b111c dark, 7.43:1 AAA #0b111c on #60a5fa dark primary)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables balance count settles, card hover lifts, transfer confirmation pops, tab bar glides, alert slide-ins, and repeating telemetry pulses",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K banking quick-action palette with ArrowUp/ArrowDown/Enter and nested Escape, keyboard-accessible account selectors, and focus-restoring drawers"
+  },
+  "motionProfile": [
+    "balance-count-settle",
+    "card-hover-elevate",
+    "transfer-confirm-pop",
+    "tab-bar-glide",
+    "alert-slide-in"
+  ],
+  "recommendedFor": [
+    "Consumer retail banking portals, checking/savings dashboards, and household treasuries",
+    "Instant domestic transfer forms, recurring bill-pay flows, and APY yield calculators",
+    "Statement ledgers, spending category breakdowns, and multi-tier personal banking comparisons",
+    "Regulator-conscious financial onboarding, disclosure bands, and branch/advisor schedulers"
+  ],
+  "keywords": [
+    "bankline",
+    "consumer-bank",
+    "retail-banking",
+    "fintech-banking",
+    "checking",
+    "savings",
+    "apy-calculator",
+    "trust-blue",
+    "open-green",
+    "tabular-balances",
+    "statements",
+    "transfers",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/BankingPortalShell.tsx",
+    "templates/AccountBalancesDeck.tsx",
+    "templates/QuickTransferFormCard.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

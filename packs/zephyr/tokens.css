@@ -1,0 +1,569 @@
+/* Zephyr — Inference Cloud — Design Tokens, Blueprint Grid & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Core Stark Monochrome & Blueprint Surfaces (Default Dark) */
+  --zp-bg: #0a0a0c;
+  --zp-app-bg: #060608;
+  --zp-surface: #141418;
+  --zp-surface-raised: #1c1c22;
+  --zp-surface-hover: #23232b;
+  --zp-surface-active: #2b2b35;
+  --zp-ink: #f4f4f6;
+  --zp-ink-secondary: #c6c6d0;
+  --zp-muted: #8f8f9e;
+  --zp-faint: #676776;
+
+  /* Signal Orange Primary & Violet-Amber Telemetry Accents */
+  --zp-orange: #f97316;
+  --zp-orange-hover: #fb923c;
+  --zp-orange-ink: #0a0a0c;
+  --zp-violet: #a78bfa;
+  --zp-violet-hover: #c4b5fd;
+  --zp-violet-ink: #0a0a0c;
+  --zp-emerald: #34d399;
+  --zp-amber: #fbbf24;
+  --zp-coral: #f87171;
+  --zp-sky: #38bdf8;
+
+  /* Semantic Status & Calibration Washes */
+  --zp-orange-wash: rgba(249, 115, 22, 0.14);
+  --zp-orange-border: rgba(249, 115, 22, 0.38);
+  --zp-violet-wash: rgba(167, 139, 250, 0.14);
+  --zp-violet-border: rgba(167, 139, 250, 0.36);
+  --zp-emerald-wash: rgba(52, 211, 153, 0.13);
+  --zp-emerald-border: rgba(52, 211, 153, 0.34);
+  --zp-amber-wash: rgba(251, 191, 36, 0.14);
+  --zp-amber-border: rgba(251, 191, 36, 0.36);
+  --zp-coral-wash: rgba(248, 113, 113, 0.14);
+  --zp-coral-border: rgba(248, 113, 113, 0.36);
+  --zp-sky-wash: rgba(56, 189, 248, 0.13);
+  --zp-sky-border: rgba(56, 189, 248, 0.34);
+
+  --accent-wash: var(--zp-orange-wash);
+  --accent-border: var(--zp-orange-border);
+  --highlight-wash: var(--zp-violet-wash);
+  --highlight-border: var(--zp-violet-border);
+  --success: var(--zp-emerald);
+  --success-wash: var(--zp-emerald-wash);
+  --success-border: var(--zp-emerald-border);
+  --warning: var(--zp-amber);
+  --warning-wash: var(--zp-amber-wash);
+  --warning-border: var(--zp-amber-border);
+  --destructive-wash: var(--zp-coral-wash);
+  --destructive-border: var(--zp-coral-border);
+
+  /* Hairline Blueprint Grid Rules & Technical Elevation */
+  --zp-border: rgba(244, 244, 246, 0.11);
+  --zp-border-strong: rgba(244, 244, 246, 0.22);
+  --zp-grid-line: rgba(244, 244, 246, 0.055);
+  --zp-topbar-bg: rgba(10, 10, 12, 0.88);
+  --backdrop: rgba(4, 4, 6, 0.78);
+  --zp-shadow-panel: 0 1px 0 rgba(244, 244, 246, 0.04) inset;
+  --zp-shadow-overlay: 0 16px 40px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(244, 244, 246, 0.14);
+  --zp-meter-track: rgba(244, 244, 246, 0.08);
+  --zp-meter-gradient: linear-gradient(90deg, var(--zp-violet) 0%, var(--zp-orange) 100%);
+
+  /* Semantic Token Bridge (shadcn/ui & Tailwind CSS v4) */
+  --background: #0a0a0c;
+  --app-bg: #060608;
+  --foreground: #f4f4f6;
+  --surface: #141418;
+  --card: #141418;
+  --card-foreground: #f4f4f6;
+  --popover: #1c1c22;
+  --popover-foreground: #f4f4f6;
+  --primary: #f97316;
+  --primary-foreground: #0a0a0c;
+  --secondary: #23232b;
+  --secondary-foreground: #f4f4f6;
+  --muted: #1c1c22;
+  --muted-foreground: #8f8f9e;
+  --accent: #f97316;
+  --accent-foreground: #0a0a0c;
+  --highlight: #a78bfa;
+  --destructive: #f87171;
+  --destructive-foreground: #0a0a0c;
+  --border: rgba(244, 244, 246, 0.11);
+  --input: rgba(244, 244, 246, 0.22);
+  --ring: #f97316;
+
+  /* Razor 2px Blueprint Geometry (maxCornerRadiusRem: 0.25) */
+  --radius-none: 0px;
+  --radius: 0.125rem;
+  --radius-btn: 0.125rem;
+  --radius-badge: 0.125rem;
+  --radius-overlay: 0.25rem;
+
+  /* Typography */
+  --zp-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --zp-font-mono: var(--font-ibm-plex-mono, "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace);
+  --zp-font-display: var(--font-space-grotesk, "Space Grotesk", var(--zp-font-sans));
+  --font-sans: var(--zp-font-sans);
+  --font-mono: var(--zp-font-mono);
+  --font-display: var(--zp-font-display);
+
+  /* Motion Durations & Empirically Calibrated Cubic-Bezier Curves */
+  --zp-duration-fast: 140ms;
+  --zp-duration-base: 210ms;
+  --zp-duration-slow: 440ms;
+  --zp-ease-out: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --zp-ease-calibrate: cubic-bezier(0.625, 0.05, 0, 1);
+  --zp-ease-snap: cubic-bezier(0.4, 0, 0.2, 1);
+  --zp-ease-glide: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: var(--zp-duration-fast);
+  --duration-base: var(--zp-duration-base);
+  --duration-slow: var(--zp-duration-slow);
+  --ease-out: var(--zp-ease-out);
+
+  /* Interactive States */
+  --focus-ring: #f97316;
+  --selection-bg: rgba(167, 139, 250, 0.28);
+  --disabled-opacity: 0.44;
+
+  /* 5-Series Inference Telemetry & Throughput Palette */
+  --chart-1: #f97316;
+  --chart-2: #a78bfa;
+  --chart-3: #38bdf8;
+  --chart-4: #34d399;
+  --chart-5: #f87171;
+  --chart-grid: rgba(244, 244, 246, 0.09);
+  --chart-axis: #8f8f9e;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1c1c22;
+  --border-strong: rgba(244, 244, 246, 0.22);
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Blueprint Drafting Sheet Light Mode */
+  --zp-bg: #f7f7f9;
+  --zp-app-bg: #ededf2;
+  --zp-surface: #ffffff;
+  --zp-surface-raised: #f2f2f6;
+  --zp-surface-hover: #e8e8ef;
+  --zp-surface-active: #dcdce6;
+  --zp-ink: #0e0e11;
+  --zp-ink-secondary: #3c3c46;
+  --zp-muted: #575766;
+  --zp-faint: #767686;
+
+  /* Daylight Calibrated Burnt Orange & Deep Violet Signals */
+  --zp-orange: #c2410c;
+  --zp-orange-hover: #9a3412;
+  --zp-orange-ink: #ffffff;
+  --zp-violet: #6d28d9;
+  --zp-violet-hover: #5b21b6;
+  --zp-violet-ink: #ffffff;
+  --zp-emerald: #15803d;
+  --zp-amber: #b45309;
+  --zp-coral: #b91c1c;
+  --zp-sky: #0369a1;
+
+  /* Light Semantic Washes */
+  --zp-orange-wash: rgba(194, 65, 12, 0.10);
+  --zp-orange-border: rgba(194, 65, 12, 0.30);
+  --zp-violet-wash: rgba(109, 40, 217, 0.10);
+  --zp-violet-border: rgba(109, 40, 217, 0.28);
+  --zp-emerald-wash: rgba(21, 128, 61, 0.10);
+  --zp-emerald-border: rgba(21, 128, 61, 0.28);
+  --zp-amber-wash: rgba(180, 83, 9, 0.10);
+  --zp-amber-border: rgba(180, 83, 9, 0.30);
+  --zp-coral-wash: rgba(185, 28, 28, 0.10);
+  --zp-coral-border: rgba(185, 28, 28, 0.30);
+  --zp-sky-wash: rgba(3, 105, 161, 0.10);
+  --zp-sky-border: rgba(3, 105, 161, 0.28);
+
+  --accent-wash: var(--zp-orange-wash);
+  --accent-border: var(--zp-orange-border);
+  --highlight-wash: var(--zp-violet-wash);
+  --highlight-border: var(--zp-violet-border);
+  --success: var(--zp-emerald);
+  --success-wash: var(--zp-emerald-wash);
+  --success-border: var(--zp-emerald-border);
+  --warning: var(--zp-amber);
+  --warning-wash: var(--zp-amber-wash);
+  --warning-border: var(--zp-amber-border);
+  --destructive-wash: var(--zp-coral-wash);
+  --destructive-border: var(--zp-coral-border);
+
+  /* Light Hairlines & Technical Drafting Elevation */
+  --zp-border: rgba(14, 14, 17, 0.12);
+  --zp-border-strong: rgba(14, 14, 17, 0.24);
+  --zp-grid-line: rgba(14, 14, 17, 0.055);
+  --zp-topbar-bg: rgba(247, 247, 249, 0.90);
+  --backdrop: rgba(14, 14, 17, 0.45);
+  --zp-shadow-panel: 0 1px 2px rgba(14, 14, 17, 0.04);
+  --zp-shadow-overlay: 0 14px 36px rgba(14, 14, 17, 0.16), 0 0 0 1px rgba(14, 14, 17, 0.12);
+  --zp-meter-track: rgba(14, 14, 17, 0.08);
+  --zp-meter-gradient: linear-gradient(90deg, var(--zp-violet) 0%, var(--zp-orange) 100%);
+
+  /* Light Semantic Bridge */
+  --background: #f7f7f9;
+  --app-bg: #ededf2;
+  --foreground: #0e0e11;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #0e0e11;
+  --popover: #ffffff;
+  --popover-foreground: #0e0e11;
+  --primary: #c2410c;
+  --primary-foreground: #ffffff;
+  --secondary: #e8e8ef;
+  --secondary-foreground: #0e0e11;
+  --muted: #f2f2f6;
+  --muted-foreground: #575766;
+  --accent: #c2410c;
+  --accent-foreground: #ffffff;
+  --highlight: #6d28d9;
+  --destructive: #b91c1c;
+  --destructive-foreground: #ffffff;
+  --border: rgba(14, 14, 17, 0.12);
+  --input: rgba(14, 14, 17, 0.24);
+  --ring: #c2410c;
+
+  /* Light Interactive States */
+  --focus-ring: #c2410c;
+  --selection-bg: rgba(109, 40, 217, 0.18);
+
+  /* Light 5-Series Inference Telemetry Palette */
+  --chart-1: #c2410c;
+  --chart-2: #6d28d9;
+  --chart-3: #0369a1;
+  --chart-4: #15803d;
+  --chart-5: #b91c1c;
+  --chart-grid: rgba(14, 14, 17, 0.09);
+  --chart-axis: #575766;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f2f2f6;
+  --border-strong: rgba(14, 14, 17, 0.24);
+  --disabled-opacity: 0.45;
+}
+
+/* Base Blueprint Canvas & Structural Surface Primitives */
+.zp-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.zp-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.03em;
+}
+
+.zp-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.zp-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+
+.zp-blueprint-grid {
+  background-image:
+    linear-gradient(to right, var(--zp-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--zp-grid-line) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.zp-panel {
+  background-color: var(--surface);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--zp-shadow-panel);
+}
+
+.zp-crosshair {
+  position: relative;
+  background-image:
+    linear-gradient(var(--zp-orange), var(--zp-orange)),
+    linear-gradient(var(--zp-orange), var(--zp-orange)),
+    linear-gradient(var(--zp-violet), var(--zp-violet)),
+    linear-gradient(var(--zp-violet), var(--zp-violet));
+  background-position:
+    0 0,
+    0 0,
+    100% 100%,
+    100% 100%;
+  background-size:
+    12px 1.5px,
+    1.5px 12px,
+    12px 1.5px,
+    1.5px 12px;
+  background-repeat: no-repeat;
+}
+
+.zp-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-btn);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.5rem 1rem;
+  transition:
+    background-color var(--zp-duration-fast) var(--zp-ease-snap),
+    transform var(--zp-duration-fast) var(--zp-ease-snap);
+}
+
+.zp-btn-primary:hover {
+  background-color: var(--zp-orange-hover);
+}
+
+.zp-btn-primary:active {
+  transform: scale(0.985);
+}
+
+.zp-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-btn);
+  background-color: var(--surface);
+  color: var(--foreground);
+  border: 1px solid var(--zp-border-strong);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.5rem 1rem;
+  transition:
+    background-color var(--zp-duration-fast) var(--zp-ease-snap),
+    border-color var(--zp-duration-fast) var(--zp-ease-snap);
+}
+
+.zp-btn-secondary:hover {
+  background-color: var(--zp-surface-hover);
+  border-color: var(--foreground);
+}
+
+.zp-tab {
+  position: relative;
+  transition:
+    color var(--zp-duration-fast) var(--zp-ease-snap),
+    background-color var(--zp-duration-fast) var(--zp-ease-snap);
+}
+
+.zp-tab[data-active="true"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background-color: var(--primary);
+  transform-origin: left center;
+  animation: zpTabUnderlineDraw 190ms var(--zp-ease-glide) both;
+}
+
+.zp-meter-track {
+  position: relative;
+  height: 6px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-none);
+  background-color: var(--zp-meter-track);
+}
+
+.zp-meter-fill {
+  height: 100%;
+  transform-origin: left center;
+  background: var(--zp-meter-gradient);
+  animation: zpBarCalibrate 480ms var(--zp-ease-calibrate) both;
+}
+
+/* Progressive Scroll Reveal (No-JS & Reduced-Motion Safe) */
+html.js-ready .zp-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--zp-duration-slow) var(--zp-ease-out),
+    transform var(--zp-duration-slow) var(--zp-ease-out);
+  transition-delay: var(--zp-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .zp-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* 6 Compositor-Only Signature Keyframes */
+@keyframes zpBlueprintScanIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes zpClusterCellSnap {
+  0% {
+    opacity: 0.72;
+    transform: scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes zpBarCalibrate {
+  from {
+    opacity: 0.55;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes zpTabUnderlineDraw {
+  from {
+    opacity: 0.4;
+    transform: scaleX(0.2);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes zpMetricTickFlash {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  40% {
+    opacity: 0.42;
+  }
+}
+
+@keyframes zpSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.38;
+  }
+  50% {
+    opacity: 0.84;
+  }
+}
+
+.zp-scan-in {
+  animation: zpBlueprintScanIn var(--zp-duration-slow) var(--zp-ease-out) both;
+}
+
+.zp-cell-snap {
+  animation: zpClusterCellSnap 160ms var(--zp-ease-snap) both;
+}
+
+.zp-bar-calibrate {
+  transform-origin: left center;
+  animation: zpBarCalibrate 480ms var(--zp-ease-calibrate) both;
+}
+
+.zp-metric-tick {
+  animation: zpMetricTickFlash 280ms var(--zp-ease-snap);
+}
+
+.zp-beacon-pulse {
+  animation: zpMetricTickFlash 2.2s ease-in-out infinite;
+}
+
+.zp-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius);
+  animation: zpSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations Whenever Container Scrolls Offscreen */
+[data-offscreen="true"] .zp-beacon-pulse,
+[data-offscreen="true"] .zp-skeleton,
+.zp-beacon-pulse[data-offscreen="true"],
+.zp-skeleton[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .zp-reveal,
+  html.js-ready .zp-reveal.is-in,
+  .zp-reveal,
+  .zp-reveal.is-in,
+  .zp-btn-primary,
+  .zp-btn-secondary,
+  .zp-tab,
+  .zp-tab[data-active="true"]::after,
+  .zp-meter-fill,
+  .zp-scan-in,
+  .zp-cell-snap,
+  .zp-bar-calibrate,
+  .zp-metric-tick,
+  .zp-beacon-pulse,
+  .zp-skeleton {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .zp-reveal,
+  .zp-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="dark"],
+  .dark,
+  [data-theme="light"],
+  .light {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+    --highlight: Highlight;
+  }
+}

@@ -1,0 +1,500 @@
+/* Forge — AI Code IDE — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Core Warm Obsidian IDE Palette (Default Dark) */
+  --fg-bg: #111113;
+  --fg-app-bg: #0c0c0e;
+  --fg-gutter: #141417;
+  --fg-surface: #18181c;
+  --fg-surface-raised: #1f1f25;
+  --fg-surface-hover: #26262e;
+  --fg-surface-active: #2d2d37;
+  --fg-ink: #ededf0;
+  --fg-ink-secondary: #c8c8d2;
+  --fg-muted: #8e8e9a;
+  --fg-faint: #63636f;
+
+  /* Warm Amber Primary, Sky Syntax Highlight & Diff Signals */
+  --fg-amber: #f59e0b;
+  --fg-amber-hover: #fbbf24;
+  --fg-amber-ink: #111113;
+  --fg-sky: #38bdf8;
+  --fg-sky-hover: #7dd3fc;
+  --fg-diff-add: #22c55e;
+  --fg-diff-add-ink: #4ade80;
+  --fg-diff-remove: #f43f5e;
+  --fg-diff-remove-ink: #fb7185;
+  --fg-violet: #a78bfa;
+
+  /* Semantic Status, Patch Diff & Agent Stage Washes */
+  --accent-wash: rgba(245, 158, 11, 0.14);
+  --accent-border: rgba(245, 158, 11, 0.36);
+  --highlight-wash: rgba(56, 189, 248, 0.13);
+  --highlight-border: rgba(56, 189, 248, 0.34);
+  --diff-add-wash: rgba(34, 197, 94, 0.13);
+  --diff-add-gutter: rgba(34, 197, 94, 0.22);
+  --diff-add-border: rgba(34, 197, 94, 0.34);
+  --diff-remove-wash: rgba(244, 63, 94, 0.14);
+  --diff-remove-gutter: rgba(244, 63, 94, 0.22);
+  --diff-remove-border: rgba(244, 63, 94, 0.36);
+  --agent-wash: rgba(167, 139, 250, 0.14);
+  --agent-border: rgba(167, 139, 250, 0.34);
+  --success: #22c55e;
+  --success-wash: rgba(34, 197, 94, 0.13);
+  --success-border: rgba(34, 197, 94, 0.34);
+  --warning: #f59e0b;
+  --warning-wash: rgba(245, 158, 11, 0.14);
+  --warning-border: rgba(245, 158, 11, 0.36);
+  --destructive-wash: rgba(244, 63, 94, 0.14);
+  --destructive-border: rgba(244, 63, 94, 0.36);
+
+  /* Hairlines, Workbench Chrome & Subtle Stage Depth */
+  --fg-border: rgba(255, 255, 255, 0.09);
+  --fg-border-strong: rgba(255, 255, 255, 0.16);
+  --fg-topbar-bg: rgba(17, 17, 19, 0.90);
+  --backdrop: rgba(7, 7, 9, 0.74);
+  --fg-shadow-pane: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 8px 24px rgba(0, 0, 0, 0.38);
+  --fg-shadow-palette: 0 20px 56px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.10);
+  --fg-stage-sheen: radial-gradient(60% 50% at 50% 0%, rgba(245, 158, 11, 0.09) 0%, rgba(17, 17, 19, 0) 100%);
+  --fg-sky-sheen: radial-gradient(55% 48% at 78% 12%, rgba(56, 189, 248, 0.08) 0%, rgba(17, 17, 19, 0) 100%);
+  --fg-focus-glow: 0 0 0 2px #111113, 0 0 0 4px #f59e0b;
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #111113;
+  --app-bg: #0c0c0e;
+  --foreground: #ededf0;
+  --surface: #18181c;
+  --card: #18181c;
+  --card-foreground: #ededf0;
+  --popover: #1f1f25;
+  --popover-foreground: #ededf0;
+  --primary: #f59e0b;
+  --primary-foreground: #111113;
+  --secondary: #26262e;
+  --secondary-foreground: #ededf0;
+  --muted: #1f1f25;
+  --muted-foreground: #8e8e9a;
+  --accent: #f59e0b;
+  --accent-foreground: #111113;
+  --highlight: #38bdf8;
+  --destructive: #f43f5e;
+  --destructive-foreground: #111113;
+  --border: rgba(255, 255, 255, 0.09);
+  --input: rgba(255, 255, 255, 0.16);
+  --ring: #f59e0b;
+
+  /* Developer-Dialect Rounded Geometry */
+  --radius: 0.5rem;
+  --radius-btn: 0.375rem;
+  --radius-xs: 0.25rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --fg-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --fg-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-sans: var(--fg-font-sans);
+  --font-mono: var(--fg-font-mono);
+  --font-display: var(--fg-font-sans);
+
+  /* Motion Durations & Empirically Calibrated Curves */
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 400ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-glide: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-snap: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #f59e0b;
+  --selection-bg: rgba(245, 158, 11, 0.28);
+  --disabled-opacity: 0.46;
+
+  /* 5-Series IDE Telemetry & Agent Evaluation Palette */
+  --chart-1: #f59e0b;
+  --chart-2: #38bdf8;
+  --chart-3: #22c55e;
+  --chart-4: #a78bfa;
+  --chart-5: #f43f5e;
+  --chart-grid: rgba(255, 255, 255, 0.08);
+  --chart-axis: #8e8e9a;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1f1f25;
+  --border-strong: rgba(255, 255, 255, 0.16);
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Warm Code Paper Light Mode */
+  --fg-bg: #f7f7f5;
+  --fg-app-bg: #efefeb;
+  --fg-gutter: #f1f1ed;
+  --fg-surface: #ffffff;
+  --fg-surface-raised: #f3f2ee;
+  --fg-surface-hover: #eae9e4;
+  --fg-surface-active: #e1e0d9;
+  --fg-ink: #141416;
+  --fg-ink-secondary: #3b3b44;
+  --fg-muted: #575764;
+  --fg-faint: #767684;
+
+  /* Daylight Calibrated Amber, Sky Syntax & Diff Signals */
+  --fg-amber: #b45309;
+  --fg-amber-hover: #92400e;
+  --fg-amber-ink: #ffffff;
+  --fg-sky: #0369a1;
+  --fg-sky-hover: #075985;
+  --fg-diff-add: #15803d;
+  --fg-diff-add-ink: #15803d;
+  --fg-diff-remove: #be123c;
+  --fg-diff-remove-ink: #be123c;
+  --fg-violet: #6d28d9;
+
+  /* Light Semantic Washes */
+  --accent-wash: rgba(180, 83, 9, 0.11);
+  --accent-border: rgba(180, 83, 9, 0.30);
+  --highlight-wash: rgba(3, 105, 161, 0.10);
+  --highlight-border: rgba(3, 105, 161, 0.28);
+  --diff-add-wash: rgba(21, 128, 61, 0.10);
+  --diff-add-gutter: rgba(21, 128, 61, 0.18);
+  --diff-add-border: rgba(21, 128, 61, 0.30);
+  --diff-remove-wash: rgba(190, 18, 60, 0.10);
+  --diff-remove-gutter: rgba(190, 18, 60, 0.18);
+  --diff-remove-border: rgba(190, 18, 60, 0.30);
+  --agent-wash: rgba(109, 40, 217, 0.10);
+  --agent-border: rgba(109, 40, 217, 0.28);
+  --success: #15803d;
+  --success-wash: rgba(21, 128, 61, 0.10);
+  --success-border: rgba(21, 128, 61, 0.30);
+  --warning: #b45309;
+  --warning-wash: rgba(180, 83, 9, 0.11);
+  --warning-border: rgba(180, 83, 9, 0.30);
+  --destructive-wash: rgba(190, 18, 60, 0.10);
+  --destructive-border: rgba(190, 18, 60, 0.30);
+
+  /* Light Hairlines & Soft Depth */
+  --fg-border: rgba(20, 20, 22, 0.11);
+  --fg-border-strong: rgba(20, 20, 22, 0.20);
+  --fg-topbar-bg: rgba(247, 247, 245, 0.90);
+  --backdrop: rgba(20, 20, 22, 0.44);
+  --fg-shadow-pane: 0 1px 2px rgba(20, 20, 22, 0.05), 0 6px 18px rgba(20, 20, 22, 0.04);
+  --fg-shadow-palette: 0 18px 44px rgba(20, 20, 22, 0.16), 0 2px 8px rgba(20, 20, 22, 0.06);
+  --fg-stage-sheen: radial-gradient(60% 50% at 50% 0%, rgba(180, 83, 9, 0.07) 0%, rgba(247, 247, 245, 0) 100%);
+  --fg-sky-sheen: radial-gradient(55% 48% at 78% 12%, rgba(3, 105, 161, 0.06) 0%, rgba(247, 247, 245, 0) 100%);
+  --fg-focus-glow: 0 0 0 2px #f7f7f5, 0 0 0 4px #b45309;
+
+  /* Light Semantic Bridge */
+  --background: #f7f7f5;
+  --app-bg: #efefeb;
+  --foreground: #141416;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #141416;
+  --popover: #ffffff;
+  --popover-foreground: #141416;
+  --primary: #b45309;
+  --primary-foreground: #ffffff;
+  --secondary: #eae9e4;
+  --secondary-foreground: #141416;
+  --muted: #f3f2ee;
+  --muted-foreground: #575764;
+  --accent: #b45309;
+  --accent-foreground: #ffffff;
+  --highlight: #0369a1;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: rgba(20, 20, 22, 0.11);
+  --input: rgba(20, 20, 22, 0.20);
+  --ring: #b45309;
+
+  /* Light Interactive States */
+  --focus-ring: #b45309;
+  --selection-bg: rgba(180, 83, 9, 0.20);
+
+  /* Light 5-Series Telemetry Palette */
+  --chart-1: #b45309;
+  --chart-2: #0369a1;
+  --chart-3: #15803d;
+  --chart-4: #6d28d9;
+  --chart-5: #be123c;
+  --chart-grid: rgba(20, 20, 22, 0.08);
+  --chart-axis: #575764;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f3f2ee;
+  --border-strong: rgba(20, 20, 22, 0.20);
+  --disabled-opacity: 0.45;
+}
+
+/* Base Workbench Utilities */
+.fg-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.fg-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.fg-pane {
+  background-color: var(--surface);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--fg-shadow-pane);
+}
+
+.fg-gutter {
+  background-color: var(--fg-gutter);
+  color: var(--muted-foreground);
+  border-right: 1px solid var(--border);
+}
+
+.fg-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius-btn);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 500;
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    transform var(--duration-fast) var(--ease-glide);
+}
+
+.fg-btn-primary:hover {
+  background-color: var(--fg-amber-hover);
+}
+
+.fg-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.fg-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius-btn);
+  background-color: var(--secondary);
+  color: var(--secondary-foreground);
+  border: 1px solid var(--border);
+  font-weight: 500;
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    border-color var(--duration-fast) var(--ease-snap);
+}
+
+.fg-btn-secondary:hover {
+  background-color: var(--fg-surface-active);
+  border-color: var(--fg-border-strong);
+}
+
+.fg-tab {
+  position: relative;
+  transition:
+    color var(--duration-fast) var(--ease-snap),
+    background-color var(--duration-fast) var(--ease-snap);
+}
+
+.fg-tab[data-active="true"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background-color: var(--primary);
+  transform-origin: left center;
+  animation: fgTabIndicatorGlide 180ms var(--ease-glide) both;
+}
+
+.fg-diff-line-add {
+  background-color: var(--diff-add-wash);
+}
+
+.fg-diff-line-remove {
+  background-color: var(--diff-remove-wash);
+}
+
+/* Progressive Scroll Reveal (No-JS Safe) */
+html.js-ready .fg-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--fg-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .fg-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Compositor-Only Keyframes */
+@keyframes fgDiffHunkHighlight {
+  0% {
+    opacity: 0.55;
+    transform: translate3d(-4px, 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes fgTerminalBlockAppend {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes fgTabIndicatorGlide {
+  from {
+    opacity: 0.4;
+    transform: scaleX(0.35);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes fgAgentCaretBlink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes fgPaletteCrispOpen {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fgSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.42;
+  }
+  50% {
+    opacity: 0.82;
+  }
+}
+
+.fg-diff-hunk-enter {
+  animation: fgDiffHunkHighlight 260ms var(--ease-out) both;
+}
+
+.fg-terminal-block-enter {
+  animation: fgTerminalBlockAppend var(--duration-base) var(--ease-expo) both;
+}
+
+.fg-agent-caret {
+  display: inline-block;
+  width: 0.5ch;
+  height: 1.05em;
+  vertical-align: -0.15em;
+  border-radius: 1px;
+  background-color: var(--primary);
+  animation: fgAgentCaretBlink 1060ms steps(1, end) infinite;
+}
+
+.fg-palette-open {
+  animation: fgPaletteCrispOpen 160ms var(--ease-expo) both;
+}
+
+.fg-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius-xs);
+  animation: fgSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations Whenever Container Scrolls Offscreen */
+[data-offscreen="true"] .fg-agent-caret,
+[data-offscreen="true"] .fg-skeleton,
+.fg-agent-caret[data-offscreen="true"],
+.fg-skeleton[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .fg-reveal,
+  html.js-ready .fg-reveal.is-in,
+  .fg-reveal,
+  .fg-reveal.is-in,
+  .fg-btn-primary,
+  .fg-btn-secondary,
+  .fg-tab,
+  .fg-tab[data-active="true"]::after,
+  .fg-diff-hunk-enter,
+  .fg-terminal-block-enter,
+  .fg-agent-caret,
+  .fg-palette-open,
+  .fg-skeleton {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .fg-reveal,
+  .fg-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="dark"],
+  .dark,
+  [data-theme="light"],
+  .light {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

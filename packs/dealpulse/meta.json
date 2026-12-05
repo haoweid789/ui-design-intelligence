@@ -1,0 +1,115 @@
+{
+  "id": "dealpulse",
+  "name": "Dealpulse — Community Deals",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ecommerce-deals",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/dealpulse-hero.webp"
+  },
+  "tagline": "High-density community deals feed and live odds rail pairing crisp white vote cards, hot/cold temperature pills, vivid green action tags, and rapid filters.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#f2f4f7",
+    "surface": "#ffffff",
+    "ink": "#151922",
+    "accent": "#15803d",
+    "highlight": "#e11d48"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (15.6:1 AAA ink on #f2f4f7, 5.14:1 AA white on #15803d action green, 5.3:1 AA hot crimson; 8.9:1 AAA #081a0e ink on #22c55e dark green)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables temperature vote pops, deal row slides, hot-badge pulses, and drawer transforms",
+    "keyboardNav": "Skip link to #main-content, nested Escape closes Select/Modal/Palette, Cmd/Ctrl+K opens deal command search, arrow keys traverse filters"
+  },
+  "motionProfile": [
+    "vote-temp-pop",
+    "deal-row-insert",
+    "badge-hot-pulse",
+    "filter-pill-snap",
+    "drawer-fast-open"
+  ],
+  "recommendedFor": [
+    "Community-voted deals aggregators and price-drop discovery feeds",
+    "Coupon trackers, verified merchant promos, and real-time alert streams",
+    "Temperature-ranked marketplaces, flash sale rails, and price history dashboards",
+    "High-density consumer shopping forums and deal-hunter toolbars"
+  ],
+  "keywords": [
+    "dealpulse",
+    "deals",
+    "community",
+    "voting",
+    "temperature",
+    "discounts",
+    "coupons",
+    "price-alerts",
+    "ecommerce",
+    "feed",
+    "green",
+    "crimson"
+  ],
+  "files": [
+    "ACCESSIBILITY.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "CHANGELOG.md",
+    "CHECKLIST.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "DESIGN.md",
+    "EVALS.md",
+    "LICENSE.md",
+    "MOTION.md",
+    "NOTICE.md",
+    "README.md",
+    "SKILL.md",
+    "lint.json",
+    "meta.json",
+    "templates/CommandPalette.tsx",
+    "templates/DealVoteFeedCard.tsx",
+    "templates/DealsFeedShell.tsx",
+    "templates/LiveTickerRail.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx",
+    "templates/StatusBadge.tsx",
+    "tokens.css",
+    "tokens/figma-variables.json",
+    "tokens/tailwind.css",
+    "tokens/tokens.json"
+  ]
+}

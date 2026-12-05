@@ -1,0 +1,120 @@
+{
+  "id": "apex",
+  "name": "Apex — Aerospace & Mobility",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "automotive-aerospace",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0px",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/apex-hero.webp"
+  },
+  "tagline": "Cinema-black aerospace and performance mobility showcase with condensed uppercase telemetry, 1px ghost buttons, sparse crimson alerts, and trajectory SVG.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#050507",
+    "surface": "#101116",
+    "ink": "#f7f8fa",
+    "accent": "#e11d2e",
+    "highlight": "#ffffff"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Barlow Condensed"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (19.16:1 AAA dark ink on #050507 cinema-black; 4.75:1 AA white on #e11d2e crimson; 5.84:1 AA white on #c81626 daylight crimson)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables trajectory stroke traces, telemetry counter rolls, ghost CTA fill sweeps, spec bar calibrations, and curtain rises",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K telemetry command palette with Arrow/Enter/Esc, keyboard-controlled orbital timeline scrub, nested Esc dismissal, and high-contrast 2px focus rings"
+  },
+  "motionProfile": [
+    "telemetry-counter-roll",
+    "ghost-cta-fill-sweep",
+    "trajectory-arc-trace",
+    "stage-curtain-rise",
+    "spec-bar-calibrate"
+  ],
+  "recommendedFor": [
+    "Launch vehicle showcases, orbital telemetry consoles & mission control dashboards",
+    "Electric flagship mobility showrooms & interactive vehicle spec configurators",
+    "Precision motorsport engineering portals, lap telemetry & fleet diagnostics",
+    "Autonomous aviation, robotics & defense-grade hardware launch platforms"
+  ],
+  "keywords": [
+    "apex",
+    "aerospace",
+    "mobility",
+    "automotive",
+    "telemetry",
+    "orbital",
+    "configurator",
+    "motorsport",
+    "dark",
+    "cinema-black",
+    "sharp",
+    "crimson",
+    "condensed",
+    "trajectory",
+    "dashboard",
+    "showcase",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/MissionShowcaseShell.tsx",
+    "templates/TelemetrySpecConfigurator.tsx",
+    "templates/OrbitalTrajectoryCanvas.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

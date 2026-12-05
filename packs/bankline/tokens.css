@@ -1,0 +1,595 @@
+/* Bankline — Consumer Bank — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Institutional Consumer Banking Light Palette (Default) */
+  --bk-bg: #ffffff;
+  --bk-app-bg: #f3f6fa;
+  --bk-surface: #f3f6fa;
+  --bk-surface-card: #ffffff;
+  --bk-surface-raised: #ffffff;
+  --bk-surface-hover: #e9eff7;
+  --bk-surface-active: #dce6f4;
+  --bk-panel-inset: #eef3f9;
+  --bk-band-blue: #0b5ed7;
+  --bk-band-navy: #0a2548;
+  --bk-code-bg: #0b111c;
+  --bk-code-foreground: #f1f5f9;
+  --bk-code-muted: #94a3b8;
+  --bk-code-border: #1e2d44;
+
+  /* Crisp Institutional Ink Hierarchy */
+  --bk-ink: #0f1c2e;
+  --bk-ink-secondary: #334155;
+  --bk-muted: #4b5a6f;
+  --bk-faint: #64748b;
+
+  /* Two-Color Banking Action Grammar: Trust Blue (Nav/Sign-In/Transfer) vs Open Green (Account Commit) */
+  --bk-primary: #0b5ed7;
+  --bk-primary-hover: #084bb0;
+  --bk-primary-press: #063682;
+  --bk-primary-ink: #ffffff;
+  --bk-accent: #0b5ed7;
+  --bk-blue-link: #084bb0;
+  --bk-highlight: #0f7b4c;
+  --bk-highlight-hover: #0b603b;
+  --bk-highlight-press: #08472b;
+  --bk-highlight-ink: #ffffff;
+  --bk-success: #0f7b4c;
+  --bk-warning: #a15100;
+  --bk-crimson: #b91c3a;
+  --bk-teal: #0e7490;
+  --bk-slate: #475569;
+
+  /* Tinted Semantic Badge, Disclosure & Alert Washes */
+  --bk-blue-wash: rgba(11, 94, 215, 0.09);
+  --bk-blue-border: rgba(11, 94, 215, 0.28);
+  --bk-green-wash: rgba(15, 123, 76, 0.09);
+  --bk-green-border: rgba(15, 123, 76, 0.30);
+  --bk-amber-wash: rgba(161, 81, 0, 0.10);
+  --bk-amber-border: rgba(161, 81, 0, 0.30);
+  --bk-crimson-wash: rgba(185, 28, 58, 0.09);
+  --bk-crimson-border: rgba(185, 28, 58, 0.30);
+  --bk-teal-wash: rgba(14, 116, 144, 0.09);
+  --bk-teal-border: rgba(14, 116, 144, 0.28);
+
+  /* Crisp Hairlines & Restrained Single-Layer Banking Depth */
+  --bk-border: #d0dbe8;
+  --bk-border-strong: #9fb2c8;
+  --bk-border-subtle: #e3eaf3;
+  --backdrop: rgba(15, 28, 46, 0.48);
+  --bk-shadow-card: 0 2px 6px rgba(15, 28, 46, 0.08);
+  --bk-shadow-elevated: 0 4px 12px rgba(15, 28, 46, 0.12);
+  --bk-shadow-drawer: 0 14px 34px rgba(15, 28, 46, 0.18), 0 0 0 1px #d0dbe8;
+  --bk-focus-glow: 0 0 0 2px #ffffff, 0 0 0 4px #0b5ed7;
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #ffffff;
+  --app-bg: #f3f6fa;
+  --foreground: #0f1c2e;
+  --surface: #f3f6fa;
+  --card: #ffffff;
+  --card-foreground: #0f1c2e;
+  --popover: #ffffff;
+  --popover-foreground: #0f1c2e;
+  --primary: #0b5ed7;
+  --primary-foreground: #ffffff;
+  --secondary: #e9eff7;
+  --secondary-foreground: #0f1c2e;
+  --muted: #eef3f9;
+  --muted-foreground: #4b5a6f;
+  --accent: #0b5ed7;
+  --accent-foreground: #ffffff;
+  --highlight: #0f7b4c;
+  --highlight-foreground: #ffffff;
+  --success: #0f7b4c;
+  --warning: #a15100;
+  --destructive: #b91c3a;
+  --destructive-foreground: #ffffff;
+  --border: #d0dbe8;
+  --border-strong: var(--bk-border-strong);
+  --border-subtle: var(--bk-border-subtle);
+  --input: #9fb2c8;
+  --ring: #0b5ed7;
+
+  /* Modest Institutional 4px–8px Radius Scale (Never Puffy Bubbles) */
+  --radius: 0.375rem;
+  --radius-none: 0px;
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.3125rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-pill: 9999px;
+
+  /* Single-Family Inter Hierarchy + JetBrains Mono Tabular Ledger Numerals */
+  --bk-font-display: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --bk-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --bk-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--bk-font-display);
+  --font-sans: var(--bk-font-sans);
+  --font-mono: var(--bk-font-mono);
+
+  /* Measured Institutional Banking Motion Physics */
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 340ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-decel: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.38, 0.64, 1);
+
+  /* Interactive States */
+  --focus-ring: #0b5ed7;
+  --selection-bg: rgba(11, 94, 215, 0.16);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Colorblind-Safe Household & Cashflow Palette */
+  --chart-1: #0b5ed7;
+  --chart-2: #0f7b4c;
+  --chart-3: #0e7490;
+  --chart-4: #a15100;
+  --chart-5: #64748b;
+  --chart-grid: rgba(15, 28, 46, 0.08);
+  --chart-axis: #4b5a6f;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eef3f9;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* High-Contrast Midnight Banking Companion Surfaces */
+  --bk-bg: #0b111c;
+  --bk-app-bg: #080d16;
+  --bk-surface: #131c2e;
+  --bk-surface-card: #131c2e;
+  --bk-surface-raised: #1a263d;
+  --bk-surface-hover: #21304d;
+  --bk-surface-active: #27395c;
+  --bk-panel-inset: #0e1626;
+  --bk-band-blue: #113a7a;
+  --bk-band-navy: #081529;
+  --bk-code-bg: #070b12;
+  --bk-code-foreground: #f1f5f9;
+  --bk-code-muted: #94a3b8;
+  --bk-code-border: #23334f;
+
+  /* Light Slate Ink Hierarchy (17.25:1 AAA on #0b111c) */
+  --bk-ink: #f1f5f9;
+  --bk-ink-secondary: #cbd5e1;
+  --bk-muted: #94a3b8;
+  --bk-faint: #75869e;
+
+  /* Accessible Dark-Mode Trust Blue (#60a5fa + #0b111c ink 7.43:1 AAA) & Open Green (#34d399 + #0b111c ink 9.83:1 AAA) */
+  --bk-primary: #60a5fa;
+  --bk-primary-hover: #93c5fd;
+  --bk-primary-press: #3b82f6;
+  --bk-primary-ink: #0b111c;
+  --bk-accent: #60a5fa;
+  --bk-blue-link: #60a5fa;
+  --bk-highlight: #34d399;
+  --bk-highlight-hover: #6ee7b7;
+  --bk-highlight-press: #10b981;
+  --bk-highlight-ink: #0b111c;
+  --bk-success: #34d399;
+  --bk-warning: #fbbf24;
+  --bk-crimson: #fb7185;
+  --bk-teal: #38bdf8;
+  --bk-slate: #94a3b8;
+
+  /* Dark Tinted Semantic Washes */
+  --bk-blue-wash: rgba(96, 165, 250, 0.14);
+  --bk-blue-border: rgba(96, 165, 250, 0.36);
+  --bk-green-wash: rgba(52, 211, 153, 0.14);
+  --bk-green-border: rgba(52, 211, 153, 0.36);
+  --bk-amber-wash: rgba(251, 191, 36, 0.14);
+  --bk-amber-border: rgba(251, 191, 36, 0.36);
+  --bk-crimson-wash: rgba(251, 113, 133, 0.14);
+  --bk-crimson-border: rgba(251, 113, 133, 0.38);
+  --bk-teal-wash: rgba(56, 189, 248, 0.14);
+  --bk-teal-border: rgba(56, 189, 248, 0.36);
+
+  /* Dark Hairlines & Specular Edge Framing */
+  --bk-border: #23334f;
+  --bk-border-strong: #354c73;
+  --bk-border-subtle: #182338;
+  --backdrop: rgba(4, 8, 16, 0.78);
+  --bk-shadow-card: inset 0 1px 0 rgba(241, 245, 249, 0.08), 0 4px 12px rgba(3, 6, 14, 0.42);
+  --bk-shadow-elevated: inset 0 1px 0 rgba(241, 245, 249, 0.12), 0 10px 26px rgba(3, 6, 14, 0.56);
+  --bk-shadow-drawer: 0 22px 54px rgba(2, 5, 12, 0.76), 0 0 0 1px #354c73;
+  --bk-focus-glow: 0 0 0 2px #0b111c, 0 0 0 4px #60a5fa;
+
+  /* Semantic UI Bridge (Dark) */
+  --background: #0b111c;
+  --app-bg: #080d16;
+  --foreground: #f1f5f9;
+  --surface: #131c2e;
+  --card: #131c2e;
+  --card-foreground: #f1f5f9;
+  --popover: #1a263d;
+  --popover-foreground: #f1f5f9;
+  --primary: #60a5fa;
+  --primary-foreground: #0b111c;
+  --secondary: #1a263d;
+  --secondary-foreground: #f1f5f9;
+  --muted: #182338;
+  --muted-foreground: #94a3b8;
+  --accent: #60a5fa;
+  --accent-foreground: #0b111c;
+  --highlight: #34d399;
+  --highlight-foreground: #0b111c;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #0b111c;
+  --border: #23334f;
+  --border-strong: var(--bk-border-strong);
+  --border-subtle: var(--bk-border-subtle);
+  --input: #354c73;
+  --ring: #60a5fa;
+
+  /* Dark Interactive States */
+  --focus-ring: #60a5fa;
+  --selection-bg: rgba(96, 165, 250, 0.24);
+
+  /* Dark 5-Series Cashflow Palette */
+  --chart-1: #60a5fa;
+  --chart-2: #34d399;
+  --chart-3: #38bdf8;
+  --chart-4: #fbbf24;
+  --chart-5: #94a3b8;
+  --chart-grid: rgba(241, 245, 249, 0.09);
+  --chart-axis: #94a3b8;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #182338;
+  --disabled-opacity: 0.45;
+}
+
+/* Institutional Structural & Typographic Primitives */
+.bk-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.bk-display-airy {
+  font-family: var(--font-display);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.18;
+}
+
+.bk-heading {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.bk-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.bk-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--bk-shadow-card);
+  transition:
+    transform var(--duration-base) var(--ease-out),
+    box-shadow var(--duration-base) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.bk-card-featured {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 2px solid var(--primary);
+  border-radius: var(--radius);
+  box-shadow: var(--bk-shadow-elevated);
+}
+
+.bk-hero-band {
+  background-color: var(--bk-band-blue);
+  color: #ffffff;
+  border-radius: var(--radius-none);
+}
+
+.bk-disclosure {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+/* Trust Blue Navigation / Sign-In / Transfer CTA */
+.bk-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy);
+}
+
+.bk-btn-primary:hover:not(:disabled) {
+  background-color: var(--bk-primary-hover);
+}
+
+.bk-btn-primary:active:not(:disabled) {
+  background-color: var(--bk-primary-press);
+  transform: scale(0.99);
+}
+
+/* Account-Opening Forest Green CTA (Reserved for Commit / Open Account Actions) */
+.bk-btn-open {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--highlight);
+  color: var(--highlight-foreground);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy);
+}
+
+.bk-btn-open:hover:not(:disabled) {
+  background-color: var(--bk-highlight-hover);
+}
+
+.bk-btn-open:active:not(:disabled) {
+  background-color: var(--bk-highlight-press);
+  transform: scale(0.99);
+}
+
+/* Outlined Secondary Banking Action */
+.bk-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-xs);
+  border: 1.5px solid var(--primary);
+  background-color: transparent;
+  color: var(--bk-blue-link);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.bk-btn-outline:hover:not(:disabled) {
+  background-color: var(--bk-blue-wash);
+}
+
+/* Underline-Anchored Banking Form Field */
+.bk-input-underline {
+  width: 100%;
+  border: 0;
+  border-bottom: 1.5px solid var(--input);
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--foreground);
+  padding: 0.5rem 0 0.375rem;
+  transition: border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.bk-input-underline:focus {
+  outline: none;
+  border-bottom-color: var(--primary);
+}
+
+.bk-input-underline[aria-invalid="true"] {
+  border-bottom-color: var(--destructive);
+}
+
+/* Progressive Scroll Reveal (No-JS Safe) */
+html.js-ready .bk-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--bk-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .bk-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Bankline Motion Keyframes (6 Compositor-Only Primitives) */
+@keyframes bkBalanceCountSettle {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bkCardHoverElevate {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bkTransferConfirmPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.015);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bkTabBarGlide {
+  from {
+    opacity: 0.55;
+    transform: scaleX(0.35);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes bkAlertSlideIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bkStatusPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.92;
+  }
+}
+
+.bk-balance-settle {
+  animation: bkBalanceCountSettle 260ms var(--ease-out) both;
+}
+
+.bk-card-elevate {
+  animation: bkCardHoverElevate 240ms var(--ease-decel) both;
+  animation-delay: var(--bk-stagger, 0ms);
+}
+
+.bk-card-elevate:hover {
+  transform: translate3d(0, -2px, 0);
+  box-shadow: var(--bk-shadow-elevated);
+}
+
+.bk-transfer-pop {
+  animation: bkTransferConfirmPop 240ms var(--ease-spring) both;
+}
+
+.bk-tab-glide {
+  transform-origin: left center;
+  animation: bkTabBarGlide 180ms var(--ease-snappy) both;
+}
+
+.bk-alert-slide {
+  animation: bkAlertSlideIn 220ms var(--ease-out) both;
+}
+
+.bk-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius-xs);
+  animation: bkStatusPulse 1.5s ease-in-out infinite;
+}
+
+.bk-live-dot {
+  animation: bkStatusPulse 2.1s ease-in-out infinite;
+}
+
+/* Pause Repeating Animations Whenever Enclosing Stage Is Offscreen */
+[data-offscreen="true"] .bk-skeleton,
+[data-offscreen="true"] .bk-live-dot,
+.bk-skeleton[data-offscreen="true"],
+.bk-live-dot[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .bk-reveal,
+  html.js-ready .bk-reveal.is-in,
+  .bk-reveal,
+  .bk-reveal.is-in,
+  .bk-card,
+  .bk-card-elevate,
+  .bk-card-elevate:hover,
+  .bk-btn-primary,
+  .bk-btn-open,
+  .bk-btn-outline,
+  .bk-balance-settle,
+  .bk-transfer-pop,
+  .bk-tab-glide,
+  .bk-alert-slide,
+  .bk-skeleton,
+  .bk-live-dot {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .bk-reveal,
+  .bk-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --border-strong: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+    --highlight: Highlight;
+  }
+}

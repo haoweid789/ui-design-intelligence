@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Vault — Crypto Exchange",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#fafafa", "Dark": "#0b0e11" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f2f4f7", "Dark": "#080a0d" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#161a1e" } },
+    { "name": "color/surface-2", "type": "COLOR", "valuesByMode": { "Light": "#f2f4f7", "Dark": "#1e2329" } },
+    { "name": "color/surface-3", "type": "COLOR", "valuesByMode": { "Light": "#e6e8ec", "Dark": "#2b3139" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#1e2329", "Dark": "#eaecef" } },
+    { "name": "color/ink-secondary", "type": "COLOR", "valuesByMode": { "Light": "#474d57", "Dark": "#b7bdc6" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#5e6673", "Dark": "#848e9c" } },
+    { "name": "color/primary-gold", "type": "COLOR", "valuesByMode": { "Light": "#c99400", "Dark": "#f0b90b" } },
+    { "name": "color/on-gold", "type": "COLOR", "valuesByMode": { "Light": "#0b0e11", "Dark": "#0b0e11" } },
+    { "name": "color/gold-ink", "type": "COLOR", "valuesByMode": { "Light": "#8a6400", "Dark": "#f0b90b" } },
+    { "name": "color/bid-green", "type": "COLOR", "valuesByMode": { "Light": "#057a4b", "Dark": "#0ecb81" } },
+    { "name": "color/ask-red", "type": "COLOR", "valuesByMode": { "Light": "#c92a42", "Dark": "#f6465d" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#9a5504", "Dark": "#f59e0b" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#e6e8ec", "Dark": "#2b3139" } },
+    { "name": "color/border-strong", "type": "COLOR", "valuesByMode": { "Light": "#cdd1d6", "Dark": "#474d57" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#8a6400", "Dark": "#f0b90b" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#057a4b", "Dark": "#0ecb81" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#c92a42", "Dark": "#f6465d" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#38bdf8" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 4, "Dark": 4 } }
+  ]
+}

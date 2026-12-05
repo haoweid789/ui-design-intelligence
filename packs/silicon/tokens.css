@@ -1,0 +1,411 @@
+/* Silicon — GPU Compute Design Tokens, Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Silicon Carbon Dark Brand Tokens (Default Mode) */
+  --si-bg: #0a0c0a;
+  --si-app-bg: #060806;
+  --si-surface: #141814;
+  --si-surface-elevated: #1a201a;
+  --si-surface-hover: #212921;
+  --si-ink: #f4f7f4;
+  --si-ink-rgb: 244 247 244;
+  --si-muted-ink: #9fb09f;
+  --si-faint-ink: #728572;
+
+  /* Kinetic Compute Lime — ALWAYS paired with #0a0c0a dark ink (8.6:1 AAA) */
+  --si-lime: #76b900;
+  --si-lime-rgb: 118 185 0;
+  --si-lime-hover: #8bd400;
+  --si-lime-active: #5f9600;
+  --si-lime-ink: #0a0c0a;
+  --si-highlight: #a3e635;
+  --si-lime-wash: rgba(118, 185, 0, 0.14);
+  --si-lime-border: rgba(118, 185, 0, 0.42);
+
+  /* Semantic Telemetry Status */
+  --si-success: #76b900;
+  --si-success-wash: rgba(118, 185, 0, 0.14);
+  --si-warning: #fbbf24;
+  --si-warning-wash: rgba(251, 191, 36, 0.15);
+  --si-destructive: #f87171;
+  --si-destructive-wash: rgba(248, 113, 113, 0.16);
+  --si-info: #38bdf8;
+  --si-info-wash: rgba(56, 189, 248, 0.14);
+
+  /* Structural Hairlines & Overlays */
+  --si-border: #262e26;
+  --si-border-strong: #394639;
+  --si-border-subtle: #1b211b;
+  --si-specular-edge: inset 0 1px 0 rgba(244, 247, 244, 0.08);
+  --si-topbar-bg: rgba(10, 12, 10, 0.90);
+  --si-backdrop: rgba(4, 6, 4, 0.78);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #0a0c0a;
+  --foreground: #f4f7f4;
+  --app-bg: #060806;
+  --surface: #141814;
+  --card: #1a201a;
+  --card-foreground: #f4f7f4;
+  --popover: #141814;
+  --popover-foreground: #f4f7f4;
+  --primary: #76b900;
+  --primary-foreground: #0a0c0a;
+  --secondary: #1a201a;
+  --secondary-foreground: #f4f7f4;
+  --muted: #141814;
+  --muted-foreground: #9fb09f;
+  --accent: #76b900;
+  --accent-foreground: #0a0c0a;
+  --highlight: #a3e635;
+  --accent-wash: rgba(118, 185, 0, 0.14);
+  --destructive: #f87171;
+  --destructive-foreground: #0a0c0a;
+  --destructive-wash: rgba(248, 113, 113, 0.16);
+  --warning: #fbbf24;
+  --warning-foreground: #0a0c0a;
+  --warning-wash: rgba(251, 191, 36, 0.15);
+  --border: #262e26;
+  --input: #344034;
+  --ring: #76b900;
+  --topbar-bg: rgba(10, 12, 10, 0.90);
+  --backdrop: rgba(4, 6, 4, 0.78);
+
+  /* Strict Sharp 2px Architectural Geometry */
+  --radius: 0.125rem;
+  --si-radius-none: 0px;
+  --si-radius-sm: 0.125rem;
+  --si-radius-cap: 0.25rem;
+
+  /* Typography */
+  --font-display: var(--font-barlow-condensed, "Barlow Condensed", ui-sans-serif, system-ui, sans-serif);
+  --font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+
+  /* Motion Tokens */
+  --duration-fast: 140ms;
+  --duration-base: 240ms;
+  --duration-slow: 520ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #a3e635;
+  --selection-bg: rgba(118, 185, 0, 0.28);
+  --disabled-opacity: 0.48;
+
+  /* Data Visualization (Colorblind-Safe 5-Series) */
+  --chart-1: #76b900;
+  --chart-2: #38bdf8;
+  --chart-3: #fbbf24;
+  --chart-4: #94a3b8;
+  --chart-5: #f87171;
+  --chart-grid: rgba(244, 247, 244, 0.12);
+  --chart-axis: #9fb09f;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #141814;
+  --border-strong: #394639;
+  --success: #a3e635;
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Silicon Technical Paper Light Mode Companion */
+  --si-bg: #f7f8f6;
+  --si-app-bg: #eff2ed;
+  --si-surface: #ffffff;
+  --si-surface-elevated: #ffffff;
+  --si-surface-hover: #edf1ea;
+  --si-ink: #111511;
+  --si-ink-rgb: 17 21 17;
+  --si-muted-ink: #4b574b;
+  --si-faint-ink: #5d6a5d;
+
+  /* Accessible Lime-Olive on Light — paired with #ffffff ink (5.1:1 AA) */
+  --si-lime: #4d7c0f;
+  --si-lime-rgb: 77 124 15;
+  --si-lime-hover: #3f6212;
+  --si-lime-active: #365314;
+  --si-lime-ink: #ffffff;
+  --si-highlight: #65a30d;
+  --si-lime-wash: rgba(77, 124, 15, 0.10);
+  --si-lime-border: rgba(77, 124, 15, 0.36);
+
+  /* Semantic Telemetry Status (Light) */
+  --si-success: #4d7c0f;
+  --si-success-wash: rgba(77, 124, 15, 0.10);
+  --si-warning: #b45309;
+  --si-warning-wash: rgba(180, 83, 9, 0.10);
+  --si-destructive: #b91c1c;
+  --si-destructive-wash: rgba(185, 28, 28, 0.10);
+  --si-info: #0369a1;
+  --si-info-wash: rgba(3, 105, 161, 0.10);
+
+  /* Structural Hairlines & Overlays (Light) */
+  --si-border: #d4dcd2;
+  --si-border-strong: #aebaa9;
+  --si-border-subtle: #e5eae3;
+  --si-specular-edge: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --si-topbar-bg: rgba(247, 248, 246, 0.92);
+  --si-backdrop: rgba(17, 21, 17, 0.56);
+
+  /* Light Semantic Bridge */
+  --background: #f7f8f6;
+  --foreground: #111511;
+  --app-bg: #eff2ed;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #111511;
+  --popover: #ffffff;
+  --popover-foreground: #111511;
+  --primary: #4d7c0f;
+  --primary-foreground: #ffffff;
+  --secondary: #eff2ed;
+  --secondary-foreground: #111511;
+  --muted: #eff2ed;
+  --muted-foreground: #4b574b;
+  --accent: #4d7c0f;
+  --accent-foreground: #ffffff;
+  --highlight: #65a30d;
+  --accent-wash: rgba(77, 124, 15, 0.10);
+  --destructive: #b91c1c;
+  --destructive-foreground: #ffffff;
+  --destructive-wash: rgba(185, 28, 28, 0.10);
+  --warning: #b45309;
+  --warning-foreground: #ffffff;
+  --warning-wash: rgba(180, 83, 9, 0.10);
+  --border: #d4dcd2;
+  --input: #aebaa9;
+  --ring: #4d7c0f;
+  --topbar-bg: rgba(247, 248, 246, 0.92);
+  --backdrop: rgba(17, 21, 17, 0.56);
+
+  /* Light Interactive States */
+  --focus-ring: #4d7c0f;
+  --selection-bg: rgba(77, 124, 15, 0.18);
+
+  /* Light Data Visualization */
+  --chart-1: #4d7c0f;
+  --chart-2: #0284c7;
+  --chart-3: #b45309;
+  --chart-4: #475569;
+  --chart-5: #b91c1c;
+  --chart-grid: rgba(17, 21, 17, 0.11);
+  --chart-axis: #4b574b;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eff2ed;
+  --border-strong: #aebaa9;
+  --success: #4d7c0f;
+  --disabled-opacity: 0.45;
+}
+
+/* Signature Silicon Hardware Surfaces & Corner Motif */
+.si-rack-panel {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--si-specular-edge);
+}
+
+.si-corner-square {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: var(--accent);
+  border-radius: 0px;
+  flex-shrink: 0;
+}
+
+.si-hairline-divider {
+  border-top: 1px solid var(--border);
+}
+
+.si-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Silicon Motion Keyframes (Compositor-Only) */
+@keyframes siBenchmarkSurge {
+  from {
+    transform: scaleX(0);
+    opacity: 0.45;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes siLimeEdgeScan {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.95;
+  }
+  82% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate3d(260%, 0, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes siMetricSnap {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes siRackTileRise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes siTabBlockShift {
+  from {
+    transform: scaleX(0.35);
+    opacity: 0.5;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes siSkeletonPulse {
+  0%, 100% {
+    opacity: 0.36;
+  }
+  50% {
+    opacity: 0.82;
+  }
+}
+
+/* Progressive Reveal (Safe Without JS) */
+html.js-ready .si-reveal {
+  opacity: 0;
+  transform: translate3d(0, 12px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--si-reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .si-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.si-bar-surge {
+  transform-origin: left center;
+  animation: siBenchmarkSurge 480ms var(--ease-out) both;
+}
+
+.si-edge-scan-beam {
+  position: relative;
+  overflow: hidden;
+}
+
+.si-edge-scan-beam::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 38%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  animation: siLimeEdgeScan 4.2s var(--ease-standard) infinite;
+  pointer-events: none;
+}
+
+.si-metric-snap {
+  animation: siMetricSnap 180ms var(--ease-snap) both;
+}
+
+.si-tab-indicator {
+  transform-origin: left center;
+  animation: siTabBlockShift 180ms var(--ease-snap) both;
+}
+
+.si-skeleton {
+  background-color: var(--si-border);
+  border-radius: var(--radius);
+  animation: siSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations Offscreen */
+[data-offscreen="true"] .si-edge-scan-beam::after,
+[data-offscreen="true"] .si-skeleton,
+.si-edge-scan-beam[data-offscreen="true"]::after,
+.si-skeleton[data-offscreen="true"] {
+  animation-play-state: paused;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .si-bar-surge,
+  .si-edge-scan-beam::after,
+  .si-metric-snap,
+  .si-tab-indicator,
+  .si-skeleton {
+    animation: none;
+  }
+
+  html.js-ready .si-reveal,
+  .si-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media (scripting: none) {
+  .si-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="dark"],
+  .dark,
+  [data-theme="light"],
+  .light {
+    --border: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+  }
+}

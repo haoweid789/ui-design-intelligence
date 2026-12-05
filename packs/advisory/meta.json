@@ -1,0 +1,117 @@
+{
+  "id": "advisory",
+  "name": "Advisory — Consulting Hub",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "enterprise-consulting",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0px",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/advisory-hero.webp"
+  },
+  "tagline": "Authoritative executive consultancy with 0px corners, oversized weight-300 editorial display headings, charcoal top chrome, and decisive deep teal accents.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f5f5f3",
+    "ink": "#111315",
+    "accent": "#0d7a73",
+    "highlight": "#1f2937"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Cormorant Garamond"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (18.62:1 AAA #111315 on #ffffff light, 5.19:1 AA #ffffff on #0d7a73 teal CTA, 17.32:1 AAA #f3f4f6 on #0e1012 dark, 10.24:1 AAA #0e1012 on #2dd4bf dark accent)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables editorial band rises, hairline rule sweeps, card lifts, drawer slides, and metric settle keyframes while preserving immediate visibility",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K executive command palette with ArrowUp/ArrowDown/Enter and nested Escape, focus-visible teal rings, and Escape drawer restoration"
+  },
+  "motionProfile": [
+    "editorial-band-rise",
+    "hairline-rule-expand",
+    "report-card-lift",
+    "drawer-formal-slide",
+    "metric-settle"
+  ],
+  "recommendedFor": [
+    "Global management consultancies & strategic advisory practices",
+    "Executive quarterly research hubs, macro briefings & whitepaper libraries",
+    "Boardroom benchmark workbenches & capital allocation trackers",
+    "Institutional B2B editorial platforms & client engagement portals"
+  ],
+  "keywords": [
+    "advisory",
+    "consulting",
+    "executive",
+    "editorial",
+    "strategy",
+    "research",
+    "briefings",
+    "sharp",
+    "zero-radius",
+    "teal",
+    "charcoal",
+    "serif",
+    "benchmarks",
+    "light"
+  ],
+  "files": [
+    "ACCESSIBILITY.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "CHANGELOG.md",
+    "CHECKLIST.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "DESIGN.md",
+    "EVALS.md",
+    "LICENSE.md",
+    "MOTION.md",
+    "NOTICE.md",
+    "README.md",
+    "SKILL.md",
+    "lint.json",
+    "meta.json",
+    "templates/CommandPalette.tsx",
+    "templates/ExecutiveBriefingShell.tsx",
+    "templates/InsightReportGrid.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/SectorBenchmarkMatrix.tsx",
+    "templates/Sparkline.tsx",
+    "templates/StatusBadge.tsx",
+    "tokens.css",
+    "tokens/figma-variables.json",
+    "tokens/tailwind.css",
+    "tokens/tokens.json"
+  ]
+}

@@ -1,0 +1,553 @@
+/* Apex — Aerospace & Mobility Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+/* Cinema-Black Dark Default + Explicit Dark Selector Parity */
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Apex Cinema-Black Aerospace & Mobility Palette */
+  --ax-bg: #050507;
+  --ax-app-bg: #020204;
+  --ax-surface: #101116;
+  --ax-surface-2: #181a22;
+  --ax-surface-3: #222530;
+  --ax-ink: #f7f8fa;
+  --ax-ink-secondary: #c9ced8;
+  --ax-muted: #939aa8;
+  --ax-faint: #686f7d;
+
+  /* Sparse Motorsport Crimson, Pure Highlight & Telemetry Channels */
+  --ax-crimson: #e11d2e;
+  --ax-crimson-hover: #c81626;
+  --ax-crimson-text: #ff4d5a;
+  --ax-crimson-ink: #ffffff;
+  --ax-crimson-wash: rgba(225, 29, 46, 0.16);
+  --ax-crimson-border: rgba(225, 29, 46, 0.45);
+
+  --ax-highlight: #ffffff;
+  --ax-highlight-ink: #050507;
+  --ax-highlight-wash: rgba(255, 255, 255, 0.08);
+
+  --ax-cyan: #38bdf8;
+  --ax-cyan-wash: rgba(56, 189, 248, 0.14);
+  --ax-cyan-border: rgba(56, 189, 248, 0.36);
+
+  --ax-success: #22c55e;
+  --ax-success-ink: #050507;
+  --ax-success-wash: rgba(34, 197, 94, 0.14);
+  --ax-success-border: rgba(34, 197, 94, 0.36);
+
+  --ax-warning: #f59e0b;
+  --ax-warning-ink: #050507;
+  --ax-warning-wash: rgba(245, 158, 11, 0.14);
+  --ax-warning-border: rgba(245, 158, 11, 0.36);
+
+  --ax-violet: #a78bfa;
+
+  /* Structural Hairlines, Telemetry Grid & Elevation */
+  --ax-border: rgba(247, 248, 250, 0.14);
+  --ax-border-strong: rgba(247, 248, 250, 0.34);
+  --ax-ghost-border: #ffffff;
+  --ax-grid-line: rgba(247, 248, 250, 0.055);
+  --ax-topbar-bg: rgba(5, 5, 7, 0.84);
+  --ax-backdrop: rgba(2, 2, 4, 0.82);
+  --ax-shadow-panel: 0 1px 0 rgba(247, 248, 250, 0.04) inset;
+  --ax-shadow-overlay: 0 20px 56px rgba(0, 0, 0, 0.72);
+
+  /* Typography Families */
+  --ax-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --ax-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --ax-font-display: var(--font-barlow-condensed, "Barlow Condensed", "Arial Narrow", ui-sans-serif, sans-serif);
+
+  /* Semantic Token Bridge (shadcn/ui & Tailwind v4) */
+  --background: #050507;
+  --app-bg: #020204;
+  --foreground: #f7f8fa;
+  --surface: #101116;
+  --surface-elevated: #181a22;
+  --card: #101116;
+  --card-foreground: #f7f8fa;
+  --popover: #181a22;
+  --popover-foreground: #f7f8fa;
+  --primary: #e11d2e;
+  --primary-foreground: #ffffff;
+  --secondary: #181a22;
+  --secondary-foreground: #f7f8fa;
+  --muted: #181a22;
+  --muted-foreground: #939aa8;
+  --accent: #e11d2e;
+  --accent-foreground: #ffffff;
+  --highlight: #ffffff;
+  --highlight-foreground: #050507;
+  --destructive: #e11d2e;
+  --destructive-foreground: #ffffff;
+  --success: #22c55e;
+  --success-foreground: #050507;
+  --warning: #f59e0b;
+  --warning-foreground: #050507;
+  --border: rgba(247, 248, 250, 0.14);
+  --input: rgba(247, 248, 250, 0.22);
+  --ring: #e11d2e;
+
+  /* Razor-Sharp 0px Aerospace Geometry (maxCornerRadiusRem: 0.125) */
+  --radius: 0px;
+  --radius-btn: 0px;
+  --radius-pill: 0px;
+  --radius-overlay: 0.125rem;
+
+  /* Interactive & Overlay Semantics */
+  --focus-ring: #ffffff;
+  --backdrop: rgba(2, 2, 4, 0.82);
+  --accent-wash: rgba(225, 29, 46, 0.16);
+  --selection-bg: rgba(225, 29, 46, 0.28);
+  --disabled-opacity: 0.42;
+
+  /* Semantic Font Bridge */
+  --font-sans: var(--ax-font-sans);
+  --font-mono: var(--ax-font-mono);
+  --font-display: var(--ax-font-display);
+
+  /* Colorblind-Safe 5-Series Aerospace Telemetry Palette */
+  --chart-1: #e11d2e;
+  --chart-2: #38bdf8;
+  --chart-3: #22c55e;
+  --chart-4: #f59e0b;
+  --chart-5: #a78bfa;
+  --chart-grid: rgba(247, 248, 250, 0.10);
+  --chart-axis: #939aa8;
+
+  /* Empirically Calibrated Motion Durations & Easing Curves */
+  --duration-fast: 160ms;
+  --duration-base: 330ms;
+  --duration-slow: 620ms;
+  --duration-trace: 2200ms;
+  --ease-out: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-sweep: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --ease-calibrate: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-curtain: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #181a22;
+  --border-strong: rgba(247, 248, 250, 0.34);
+}
+
+/* Light Mode Parity — Daylight Hangar & Engineering Spec Sheet */
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  --ax-bg: #f7f8fa;
+  --ax-app-bg: #eef0f4;
+  --ax-surface: #ffffff;
+  --ax-surface-2: #f0f2f5;
+  --ax-surface-3: #e3e6ec;
+  --ax-ink: #090a0d;
+  --ax-ink-secondary: #2c313c;
+  --ax-muted: #505664;
+  --ax-faint: #6c7382;
+
+  --ax-crimson: #c81626;
+  --ax-crimson-hover: #a8111f;
+  --ax-crimson-text: #c81626;
+  --ax-crimson-ink: #ffffff;
+  --ax-crimson-wash: rgba(200, 22, 38, 0.10);
+  --ax-crimson-border: rgba(200, 22, 38, 0.36);
+
+  --ax-highlight: #090a0d;
+  --ax-highlight-ink: #ffffff;
+  --ax-highlight-wash: rgba(9, 10, 13, 0.06);
+
+  --ax-cyan: #0369a1;
+  --ax-cyan-wash: rgba(3, 105, 161, 0.10);
+  --ax-cyan-border: rgba(3, 105, 161, 0.30);
+
+  --ax-success: #15803d;
+  --ax-success-ink: #ffffff;
+  --ax-success-wash: rgba(21, 128, 61, 0.10);
+  --ax-success-border: rgba(21, 128, 61, 0.30);
+
+  --ax-warning: #b45309;
+  --ax-warning-ink: #ffffff;
+  --ax-warning-wash: rgba(180, 83, 9, 0.10);
+  --ax-warning-border: rgba(180, 83, 9, 0.30);
+
+  --ax-violet: #6d28d9;
+
+  --ax-border: rgba(9, 10, 13, 0.14);
+  --ax-border-strong: rgba(9, 10, 13, 0.34);
+  --ax-ghost-border: #090a0d;
+  --ax-grid-line: rgba(9, 10, 13, 0.06);
+  --ax-topbar-bg: rgba(247, 248, 250, 0.90);
+  --ax-backdrop: rgba(9, 10, 13, 0.56);
+  --ax-shadow-panel: 0 1px 0 rgba(9, 10, 13, 0.04);
+  --ax-shadow-overlay: 0 18px 44px rgba(9, 10, 13, 0.16);
+
+  --background: #f7f8fa;
+  --app-bg: #eef0f4;
+  --foreground: #090a0d;
+  --surface: #ffffff;
+  --surface-elevated: #f0f2f5;
+  --card: #ffffff;
+  --card-foreground: #090a0d;
+  --popover: #ffffff;
+  --popover-foreground: #090a0d;
+  --primary: #c81626;
+  --primary-foreground: #ffffff;
+  --secondary: #f0f2f5;
+  --secondary-foreground: #090a0d;
+  --muted: #f0f2f5;
+  --muted-foreground: #505664;
+  --accent: #c81626;
+  --accent-foreground: #ffffff;
+  --highlight: #090a0d;
+  --highlight-foreground: #ffffff;
+  --destructive: #c81626;
+  --destructive-foreground: #ffffff;
+  --success: #15803d;
+  --success-foreground: #ffffff;
+  --warning: #b45309;
+  --warning-foreground: #ffffff;
+  --border: rgba(9, 10, 13, 0.14);
+  --input: rgba(9, 10, 13, 0.24);
+  --ring: #c81626;
+
+  --focus-ring: #090a0d;
+  --backdrop: rgba(9, 10, 13, 0.56);
+  --accent-wash: rgba(200, 22, 38, 0.10);
+  --selection-bg: rgba(200, 22, 38, 0.18);
+
+  --chart-1: #c81626;
+  --chart-2: #0369a1;
+  --chart-3: #15803d;
+  --chart-4: #b45309;
+  --chart-5: #6d28d9;
+  --chart-grid: rgba(9, 10, 13, 0.10);
+  --chart-axis: #505664;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f0f2f5;
+  --border-strong: rgba(9, 10, 13, 0.34);
+  --disabled-opacity: 0.45;
+}
+
+/* Structural Primitives & Aerospace Showroom Surfaces */
+.ax-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.ax-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 0.96;
+}
+
+.ax-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+
+.ax-telemetry-grid {
+  background-image:
+    linear-gradient(to right, var(--ax-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--ax-grid-line) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.ax-module {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--ax-shadow-panel);
+  transition:
+    border-color var(--duration-base) var(--ease-sweep),
+    background-color var(--duration-base) var(--ease-sweep);
+}
+
+.ax-module:hover {
+  border-color: var(--ax-border-strong);
+}
+
+/* Signature 1px Hairline Ghost Button with Upward Fill-Sweep Inversion */
+.ax-ghost-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  overflow: hidden;
+  border: 1px solid var(--ax-ghost-border);
+  border-radius: var(--radius-btn);
+  background-color: transparent;
+  color: var(--highlight);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  isolation: isolate;
+  transition: color var(--duration-base) var(--ease-sweep);
+}
+
+.ax-ghost-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--highlight);
+  transform: scaleY(0);
+  transform-origin: bottom center;
+  transition: transform var(--duration-base) var(--ease-out);
+}
+
+.ax-ghost-btn:hover,
+.ax-ghost-btn:focus-visible {
+  color: var(--highlight-foreground);
+}
+
+.ax-ghost-btn:hover::before,
+.ax-ghost-btn:focus-visible::before {
+  transform: scaleY(1);
+}
+
+/* Sparse Motorsport Crimson Primary CTA */
+.ax-crimson-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-btn);
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition:
+    background-color var(--duration-base) var(--ease-sweep),
+    border-color var(--duration-base) var(--ease-sweep),
+    transform var(--duration-fast) var(--ease-out);
+}
+
+.ax-crimson-btn:hover {
+  background-color: var(--ax-crimson-hover);
+  border-color: var(--ax-crimson-hover);
+}
+
+.ax-crimson-btn:active {
+  transform: translate3d(0, 1px, 0);
+}
+
+/* Compositor-Only Aerospace Motion Keyframes */
+@keyframes axCounterRoll {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes axStageCurtain {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes axTrajectoryTrace {
+  0% {
+    stroke-dashoffset: 480;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes axSpecCalibrate {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes axBeaconPulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.28;
+  }
+}
+
+@keyframes axSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.36;
+  }
+  50% {
+    opacity: 0.82;
+  }
+}
+
+/* Motion Utility Classes */
+.ax-counter-roll {
+  animation: axCounterRoll var(--duration-base) var(--ease-out) both;
+}
+
+.ax-stage-curtain {
+  animation: axStageCurtain var(--duration-slow) var(--ease-curtain) both;
+}
+
+.ax-trajectory-path {
+  stroke-dasharray: 480;
+  stroke-dashoffset: 0;
+  animation: axTrajectoryTrace var(--duration-trace) var(--ease-calibrate) both;
+}
+
+.ax-spec-bar-fill {
+  transform-origin: left center;
+  animation: axSpecCalibrate var(--duration-slow) var(--ease-calibrate) both;
+}
+
+.ax-beacon {
+  animation: axBeaconPulse 1.8s ease-in-out infinite;
+}
+
+.ax-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius);
+  animation: axSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+/* Progressive Scroll Reveal (.js-ready + .is-in) */
+html.js-ready .ax-reveal:not(.is-in) {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+}
+
+html.js-ready .ax-reveal {
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--ax-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .ax-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Accordion Grid Row Expand */
+.ax-accordion-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--duration-base) var(--ease-out),
+    opacity var(--duration-fast) var(--ease-out);
+}
+
+.ax-accordion-body[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.ax-accordion-body > div {
+  overflow: hidden;
+}
+
+/* Offscreen Ambient Pause Contract */
+[data-offscreen="true"] .ax-beacon,
+.ax-beacon[data-offscreen="true"],
+[data-offscreen="true"] .ax-trajectory-path,
+.ax-trajectory-path[data-offscreen="true"],
+[data-offscreen="true"] .ax-skeleton,
+.ax-skeleton[data-offscreen="true"] {
+  animation-play-state: paused;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ax-reveal,
+  html.js-ready .ax-reveal,
+  html.js-ready .ax-reveal:not(.is-in),
+  html.js-ready .ax-reveal.is-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    animation: none;
+  }
+
+  .ax-counter-roll,
+  .ax-stage-curtain,
+  .ax-trajectory-path,
+  .ax-spec-bar-fill,
+  .ax-beacon,
+  .ax-skeleton {
+    animation: none;
+  }
+
+  .ax-ghost-btn,
+  .ax-ghost-btn::before,
+  .ax-crimson-btn,
+  .ax-module,
+  .ax-accordion-body {
+    transition: none;
+  }
+}
+
+@media (scripting: none) {
+  .ax-reveal,
+  html.js-ready .ax-reveal:not(.is-in) {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="dark"],
+  .dark,
+  [data-theme="light"],
+  .light {
+    --border: CanvasText;
+    --input: CanvasText;
+    --ax-border-strong: CanvasText;
+    --ax-ghost-border: CanvasText;
+    --focus-ring: Highlight;
+    --ring: Highlight;
+    --primary: Highlight;
+    --accent: Highlight;
+  }
+}

@@ -1,0 +1,511 @@
+/* Edgehost — Web Edge Cloud — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Cool Mist Ground, Pure White Stages & Deep Teal-Slate Contrast Palette */
+  --eh-bg: #f3f7f8;
+  --eh-app-bg: #eaf2f4;
+  --eh-surface: #ffffff;
+  --eh-surface-raised: #ffffff;
+  --eh-surface-muted: #e6eff2;
+  --eh-surface-hover: #dde9ed;
+  --eh-surface-active: #d1e2e7;
+
+  /* Deep Teal-Slate Contrast Cards & Edge Runtime Console Wells */
+  --eh-contrast-card: #0f2228;
+  --eh-contrast-card-raised: #163038;
+  --eh-contrast-ink: #edf7f9;
+  --eh-contrast-muted: #99b8c2;
+  --eh-contrast-border: rgba(237, 247, 249, 0.16);
+
+  /* Deep Slate Ink Hierarchy (Zero Pure #000000) */
+  --eh-ink: #0f2228;
+  --eh-ink-secondary: #334e57;
+  --eh-muted: #4a656e;
+  --eh-subtle: #5d7780;
+
+  /* Accessible Cyan-Teal Primary, Electric Teal Highlight & Electric Cyan Pill Actions */
+  --eh-primary: #0e7490;
+  --eh-primary-hover: #0b5e75;
+  --eh-primary-ink: #ffffff;
+  --eh-highlight: #14b8a6;
+  --eh-highlight-hover: #0d9488;
+  --eh-highlight-ink: #0f2228;
+  --eh-electric-cyan: #22d3ee;
+  --eh-electric-cyan-hover: #06b6d4;
+  --eh-electric-cyan-ink: #071317;
+
+  /* Semantic Deployment & Telemetry Status Signals */
+  --eh-success: #047857;
+  --eh-warning: #b45309;
+  --eh-danger: #be123c;
+  --eh-info: #0e7490;
+
+  /* Soft Tinted Semantic Pill, Track & Banner Washes */
+  --accent-wash: rgba(14, 116, 144, 0.11);
+  --highlight-wash: rgba(20, 184, 166, 0.14);
+  --success: #047857;
+  --success-wash: rgba(4, 120, 87, 0.10);
+  --success-border: rgba(4, 120, 87, 0.28);
+  --warning: #b45309;
+  --warning-wash: rgba(180, 83, 9, 0.10);
+  --warning-border: rgba(180, 83, 9, 0.28);
+  --destructive-wash: rgba(190, 18, 60, 0.10);
+  --destructive-border: rgba(190, 18, 60, 0.30);
+  --info: #0e7490;
+  --info-wash: rgba(14, 116, 144, 0.11);
+  --info-border: rgba(14, 116, 144, 0.30);
+
+  /* Structural Cool Hairlines, Frosted Chrome & Stage Elevation */
+  --eh-border: #d4e2e6;
+  --eh-border-strong: #b5cbd2;
+  --eh-border-subtle: #e4eef1;
+  --topbar-bg: rgba(243, 247, 248, 0.88);
+  --backdrop: rgba(15, 34, 40, 0.48);
+  --eh-shadow-stage: 0 10px 24px -8px rgba(15, 34, 40, 0.08);
+  --eh-shadow-float: 0 16px 40px -12px rgba(15, 34, 40, 0.16), 0 0 0 1px rgba(15, 34, 40, 0.04);
+  --eh-dot-grid: radial-gradient(circle, rgba(15, 34, 40, 0.14) 1px, transparent 1px);
+  --eh-focus-glow: 0 0 0 2px #f3f7f8, 0 0 0 4px #0e7490;
+
+  /* Semantic UI Token Bridge (Light Default) */
+  --bg: #f3f7f8;
+  --background: #f3f7f8;
+  --app-bg: #eaf2f4;
+  --foreground: #0f2228;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #0f2228;
+  --popover: #ffffff;
+  --popover-foreground: #0f2228;
+  --primary: #0e7490;
+  --primary-foreground: #ffffff;
+  --secondary: #e6eff2;
+  --secondary-foreground: #0f2228;
+  --ink: #0f2228;
+  --muted: #e6eff2;
+  --muted-foreground: #4a656e;
+  --accent: #0e7490;
+  --accent-foreground: #ffffff;
+  --highlight: #14b8a6;
+  --highlight-foreground: #0f2228;
+  --danger: #be123c;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #d4e2e6;
+  --input: #b5cbd2;
+  --ring: #0e7490;
+
+  /* Generous 16px Rounded Stage & Pill Geometry */
+  --radius: 1rem;
+  --radius-xs: 0.375rem;
+  --radius-sm: 0.625rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 9999px;
+
+  /* Typography Stacks */
+  --eh-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --eh-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace);
+  --font-sans: var(--eh-font-sans);
+  --font-mono: var(--eh-font-mono);
+  --font-display: var(--eh-font-sans);
+
+  /* Empirically Tuned Motion Curves & Durations */
+  --duration-fast: 150ms;
+  --duration-base: 260ms;
+  --duration-slow: 440ms;
+  --ease-glide: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-rail: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Interactive Focus & Selection */
+  --focus-ring: #0e7490;
+  --selection-bg: rgba(20, 184, 166, 0.24);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Edge Cloud Data Visualization Palette */
+  --chart-1: #0e7490;
+  --chart-2: #14b8a6;
+  --chart-3: #0369a1;
+  --chart-4: #d97706;
+  --chart-5: #be123c;
+  --chart-grid: rgba(15, 34, 40, 0.08);
+  --chart-axis: #4a656e;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #e6eff2;
+  --border-strong: #b5cbd2;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Deep Abyssal Teal Canvas & Elevated Teal-Slate Stages */
+  --eh-bg: #071317;
+  --eh-app-bg: #040c0f;
+  --eh-surface: #0f2127;
+  --eh-surface-raised: #132830;
+  --eh-surface-muted: #162d35;
+  --eh-surface-hover: #1b3640;
+  --eh-surface-active: #21404c;
+
+  /* Contrast Runtime Panel in Dark Mode */
+  --eh-contrast-card: #0b191e;
+  --eh-contrast-card-raised: #11242b;
+  --eh-contrast-ink: #edf7f9;
+  --eh-contrast-muted: #8ab0bb;
+  --eh-contrast-border: rgba(34, 211, 238, 0.22);
+
+  /* Dark Porcelain Ink Hierarchy */
+  --eh-ink: #edf7f9;
+  --eh-ink-secondary: #b8d4dc;
+  --eh-muted: #8ab0bb;
+  --eh-subtle: #7399a5;
+
+  /* Electric Cyan Primary & Luminous Teal Highlight */
+  --eh-primary: #22d3ee;
+  --eh-primary-hover: #67e8f9;
+  --eh-primary-ink: #071317;
+  --eh-highlight: #2dd4bf;
+  --eh-highlight-hover: #5eead4;
+  --eh-highlight-ink: #071317;
+  --eh-electric-cyan: #22d3ee;
+  --eh-electric-cyan-hover: #67e8f9;
+  --eh-electric-cyan-ink: #071317;
+
+  /* Dark Status Signals */
+  --eh-success: #34d399;
+  --eh-warning: #fbbf24;
+  --eh-danger: #fb7185;
+  --eh-info: #22d3ee;
+
+  --accent-wash: rgba(34, 211, 238, 0.16);
+  --highlight-wash: rgba(45, 212, 191, 0.16);
+  --success: #34d399;
+  --success-wash: rgba(52, 211, 153, 0.15);
+  --success-border: rgba(52, 211, 153, 0.34);
+  --warning: #fbbf24;
+  --warning-wash: rgba(251, 191, 36, 0.15);
+  --warning-border: rgba(251, 191, 36, 0.34);
+  --destructive-wash: rgba(251, 113, 133, 0.15);
+  --destructive-border: rgba(251, 113, 133, 0.34);
+  --info: #22d3ee;
+  --info-wash: rgba(34, 211, 238, 0.15);
+  --info-border: rgba(34, 211, 238, 0.34);
+
+  /* Dark Hairlines, Frosted Chrome & Stage Elevation */
+  --eh-border: rgba(237, 247, 249, 0.14);
+  --eh-border-strong: rgba(237, 247, 249, 0.24);
+  --eh-border-subtle: rgba(237, 247, 249, 0.08);
+  --topbar-bg: rgba(7, 19, 23, 0.88);
+  --backdrop: rgba(4, 12, 15, 0.74);
+  --eh-shadow-stage: 0 12px 28px -8px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(237, 247, 249, 0.06);
+  --eh-shadow-float: 0 20px 48px -12px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(34, 211, 238, 0.14);
+  --eh-dot-grid: radial-gradient(circle, rgba(237, 247, 249, 0.14) 1px, transparent 1px);
+  --eh-focus-glow: 0 0 0 2px #071317, 0 0 0 4px #22d3ee;
+
+  /* Dark Semantic Bridge */
+  --bg: #071317;
+  --background: #071317;
+  --app-bg: #040c0f;
+  --foreground: #edf7f9;
+  --surface: #0f2127;
+  --card: #0f2127;
+  --card-foreground: #edf7f9;
+  --popover: #162d35;
+  --popover-foreground: #edf7f9;
+  --primary: #22d3ee;
+  --primary-foreground: #071317;
+  --secondary: #162d35;
+  --secondary-foreground: #edf7f9;
+  --ink: #edf7f9;
+  --muted: #162d35;
+  --muted-foreground: #8ab0bb;
+  --accent: #22d3ee;
+  --accent-foreground: #071317;
+  --highlight: #2dd4bf;
+  --highlight-foreground: #071317;
+  --danger: #fb7185;
+  --destructive: #fb7185;
+  --destructive-foreground: #071317;
+  --border: rgba(237, 247, 249, 0.14);
+  --input: rgba(237, 247, 249, 0.22);
+  --ring: #22d3ee;
+
+  --focus-ring: #22d3ee;
+  --selection-bg: rgba(34, 211, 238, 0.28);
+
+  /* Dark Data Visualization */
+  --chart-1: #22d3ee;
+  --chart-2: #2dd4bf;
+  --chart-3: #38bdf8;
+  --chart-4: #fbbf24;
+  --chart-5: #fb7185;
+  --chart-grid: rgba(237, 247, 249, 0.10);
+  --chart-axis: #8ab0bb;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #162d35;
+  --border-strong: rgba(237, 247, 249, 0.24);
+  --disabled-opacity: 0.45;
+}
+
+/* Base Surface & Typography Primitives */
+.eh-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.eh-stage {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--eh-shadow-stage);
+  transition:
+    transform var(--duration-base) var(--ease-glide),
+    border-color var(--duration-fast) var(--ease-out);
+}
+
+.eh-stage-outer {
+  background-color: var(--surface);
+  color: var(--foreground);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--eh-shadow-stage);
+}
+
+.eh-contrast-card {
+  background-color: var(--eh-contrast-card);
+  color: var(--eh-contrast-ink);
+  border: 1px solid var(--eh-contrast-border);
+  border-radius: var(--radius);
+  box-shadow: var(--eh-shadow-float);
+}
+
+.eh-dot-panel {
+  background-color: var(--eh-surface-muted);
+  background-image: var(--eh-dot-grid);
+  background-size: 16px 16px;
+  border-radius: var(--radius);
+}
+
+.eh-pill-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius-pill);
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    transform 200ms var(--ease-spring);
+}
+
+.eh-pill-primary:hover {
+  background-color: var(--eh-primary-hover);
+}
+
+.eh-pill-primary:active {
+  transform: scale(0.975);
+}
+
+.eh-pill-electric {
+  background-color: var(--eh-electric-cyan);
+  color: var(--eh-electric-cyan-ink);
+  border-radius: var(--radius-pill);
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    transform 200ms var(--ease-spring);
+}
+
+.eh-pill-electric:hover {
+  background-color: var(--eh-electric-cyan-hover);
+}
+
+.eh-pill-electric:active {
+  transform: scale(0.975);
+}
+
+.eh-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Compositor-Only Stage Reveal (No-JS Safe) */
+html.js-ready .eh-reveal {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-glide),
+    transform var(--duration-slow) var(--ease-glide);
+  transition-delay: var(--eh-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .eh-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Compositor-Only Keyframes (5 Registered Motion Profiles) */
+@keyframes ehStageCardGlide {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes ehCyanPillSpring {
+  0% {
+    transform: scale(0.95);
+  }
+  55% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes ehDeployProgressSweep {
+  0% {
+    transform: translate3d(-110%, 0, 0);
+  }
+  100% {
+    transform: translate3d(250%, 0, 0);
+  }
+}
+
+@keyframes ehRegionDotPulse {
+  0%,
+  100% {
+    opacity: 0.92;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(1.42);
+  }
+}
+
+@keyframes ehTabRailShift {
+  from {
+    opacity: 0;
+    transform: translate3d(6px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.eh-stage-glide {
+  animation: ehStageCardGlide var(--duration-slow) var(--ease-glide) both;
+}
+
+.eh-pill-spring {
+  animation: ehCyanPillSpring 240ms var(--ease-spring);
+}
+
+.eh-tab-panel {
+  animation: ehTabRailShift 220ms var(--ease-rail) both;
+}
+
+.eh-deploy-track {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background-color: var(--eh-surface-muted);
+}
+
+.eh-deploy-sweep {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 40%;
+  border-radius: var(--radius-pill);
+  background-color: var(--eh-highlight);
+  animation: ehDeployProgressSweep 1.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.eh-region-dot {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eh-region-dot::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 9999px;
+  border: 1.5px solid var(--eh-highlight);
+  animation: ehRegionDotPulse 2.2s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations Whenever Container Scrolls Offscreen */
+[data-offscreen="true"] *,
+[data-offscreen="true"] *::before,
+[data-offscreen="true"] *::after {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .eh-reveal,
+  html.js-ready .eh-reveal.is-in,
+  .eh-reveal,
+  .eh-reveal.is-in,
+  .eh-stage,
+  .eh-stage-glide,
+  .eh-pill-primary,
+  .eh-pill-electric,
+  .eh-pill-spring,
+  .eh-tab-panel,
+  .eh-deploy-sweep,
+  .eh-region-dot::after {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .eh-reveal,
+  .eh-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --eh-contrast-border: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+    --highlight: Highlight;
+  }
+}

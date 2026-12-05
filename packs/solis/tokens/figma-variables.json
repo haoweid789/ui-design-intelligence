@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Solis — Biometric Wellness",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#f7f1e8", "Dark": "#141210" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#efe6db", "Dark": "#191613" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#1e1b18" } },
+    { "name": "color/surface-muted", "type": "COLOR", "valuesByMode": { "Light": "#ede4d8", "Dark": "#27231f" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#2f241f", "Dark": "#f5efe6" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#5d554d", "Dark": "#aca398" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#2a72de", "Dark": "#5c9dff" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#224228", "Dark": "#2f5a38" } },
+    { "name": "color/forest-ink", "type": "COLOR", "valuesByMode": { "Light": "#224228", "Dark": "#8fc99a" } },
+    { "name": "color/ochre", "type": "COLOR", "valuesByMode": { "Light": "#bc924c", "Dark": "#e0b56a" } },
+    { "name": "color/clay", "type": "COLOR", "valuesByMode": { "Light": "#6b443d", "Dark": "#c9887b" } },
+    { "name": "color/sage", "type": "COLOR", "valuesByMode": { "Light": "#7c8e6c", "Dark": "#9cb289" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#c93722", "Dark": "#f47a69" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#dfd6c9", "Dark": "#302b26" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#2a72de", "Dark": "#5c9dff" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#224228", "Dark": "#8fc99a" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#bc924c", "Dark": "#e0b56a" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#6b443d", "Dark": "#c9887b" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#7c8e6c", "Dark": "#9cb289" } },
+    { "name": "radius/input", "type": "FLOAT", "valuesByMode": { "Light": 12, "Dark": 12 } },
+    { "name": "radius/card", "type": "FLOAT", "valuesByMode": { "Light": 16, "Dark": 16 } },
+    { "name": "radius/pill", "type": "FLOAT", "valuesByMode": { "Light": 9999, "Dark": 9999 } }
+  ]
+}

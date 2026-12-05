@@ -1,0 +1,118 @@
+{
+  "id": "spark",
+  "name": "Spark — Build Framework",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-web",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/spark-hero.webp"
+  },
+  "tagline": "Modern web framework showcase pairing dark hairline-ruled cells, electric-violet and mint highlights, instant HMR benchmark bars, and serif doc bands.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#101116",
+    "surface": "#181a22",
+    "ink": "#f3f4f8",
+    "accent": "#34d399",
+    "highlight": "#8b5cf6"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (17.15:1 AAA ink on #101116 canvas; 9.22:1 AAA #071c14 ink on #34d399 mint; 16.99:1 AAA #16181d ink on #fafaf8 editorial paper; 5.48:1 AA white on #047857 light emerald)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes hero halo breathing, disables hairline glow sweeps, HMR bar race animations, code-tab underline glides, pill spring snaps, and scroll reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K docs and CLI command palette with ArrowUp/ArrowDown/Enter and nested Escape, tablist keyboard navigation for package managers, and 2px focus-visible mint rings"
+  },
+  "motionProfile": [
+    "cell-hairline-glow",
+    "hmr-bar-race",
+    "code-tab-glide",
+    "pill-spring-snap",
+    "hero-halo-breathe"
+  ],
+  "recommendedFor": [
+    "Frontend build tools, zero-config bundlers & compiler toolchains",
+    "Full-stack web framework showcases, interactive CLI playgrounds & module registries",
+    "Editorial technical documentation portals, API references & migration guides",
+    "Live HMR latency comparators, bundle telemetry consoles & developer portals"
+  ],
+  "keywords": [
+    "spark",
+    "devtools-web",
+    "build-framework",
+    "bundler",
+    "hmr",
+    "benchmarks",
+    "module-graph",
+    "docs",
+    "editorial-serif",
+    "mint",
+    "violet",
+    "dark",
+    "hairline-grid",
+    "cli",
+    "command-palette"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/FrameworkDocsShell.tsx",
+    "templates/HmrBenchmarkPanel.tsx",
+    "templates/ModuleGraphGrid.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

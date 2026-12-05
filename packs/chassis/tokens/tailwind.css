@@ -1,0 +1,55 @@
+/* Chassis — Industrial Hardware Tailwind CSS v4 @theme Bridge (v2.2.0) */
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-app-bg: var(--app-bg);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-highlight: var(--highlight);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+  --color-bay-bg: var(--bay-bg);
+  --color-bay-foreground: var(--bay-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-display: var(--font-display);
+
+  --radius-none: 0px;
+  --radius-sm: var(--radius);
+  --radius-md: var(--ch-keycap-radius);
+  --radius-lg: var(--ch-bezel-radius);
+
+  --ease-out: var(--ease-out);
+  --ease-detent: var(--ease-detent);
+  --ease-snap: var(--ease-snap);
+
+  --animate-ch-bulge: chBulge 240ms var(--ease-detent);
+  --animate-ch-fade-rise: chFadeRise 380ms var(--ease-detent) both;
+  --animate-ch-sweep: chSweep 2.4s linear infinite;
+  --animate-ch-led-pulse: chLedPulse 1.6s ease-in-out infinite;
+  --animate-ch-skeleton: chSkeletonPulse 1.5s ease-in-out infinite;
+}

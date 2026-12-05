@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Chassis — Industrial Hardware",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#d3d4d7", "Dark": "#111111" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#c9cacd", "Dark": "#0b0b0c" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#e5e5e5", "Dark": "#1c1c1a" } },
+    { "name": "color/card", "type": "COLOR", "valuesByMode": { "Light": "#eaeae8", "Dark": "#1c1c1a" } },
+    { "name": "color/bay-black", "type": "COLOR", "valuesByMode": { "Light": "#000000", "Dark": "#000000" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#000000", "Dark": "#f1f2f2" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#555552", "Dark": "#a1a19c" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#ff4d00", "Dark": "#ff4d00" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#0f0e12", "Dark": "#f1f2f2" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#d92d20", "Dark": "#f87171" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#92400e", "Dark": "#fbbf24" } },
+    { "name": "color/success", "type": "COLOR", "valuesByMode": { "Light": "#166534", "Dark": "#34d399" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#00000029", "Dark": "#f1f2f229" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#ff4d00", "Dark": "#ff4d00" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#000000", "Dark": "#f1f2f2" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#22c55e", "Dark": "#34d399" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#f59e0b", "Dark": "#fbbf24" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#d92d20", "Dark": "#f87171" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 0, "Dark": 0 } },
+    { "name": "radius/keycap", "type": "FLOAT", "valuesByMode": { "Light": 4, "Dark": 4 } },
+    { "name": "radius/bezel", "type": "FLOAT", "valuesByMode": { "Light": 8.67, "Dark": 8.67 } }
+  ]
+}

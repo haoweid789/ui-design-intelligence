@@ -1,0 +1,426 @@
+/* Strata — Database Studio — Design Tokens, Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Database Studio Palette */
+  --st-db-bg: #fcfcfc;
+  --st-db-surface: #f4f5f4;
+  --st-db-surface-tint: #f8faf9;
+  --st-db-dark: #121212;
+  --st-db-dark-surface: #1c1c1c;
+  --st-db-ink: #171717;
+  --st-db-muted: #525252;
+
+  /* Emerald Brand Accent & Semantic Studio Tokens */
+  --st-emerald: #3ecf8e;
+  --st-emerald-deep: #168053;
+  --st-emerald-hover: #136c46;
+  --st-emerald-wash: rgba(62, 207, 142, 0.14);
+  --st-danger: #dc2626;
+  --st-amber: #f59e0b;
+
+  /* Semantic Status Washes & Hairline Borders */
+  --accent-wash: rgba(62, 207, 142, 0.14);
+  --accent-border: rgba(22, 128, 83, 0.28);
+  --warning: #b45309;
+  --warning-wash: rgba(245, 158, 11, 0.14);
+  --warning-border: rgba(180, 83, 9, 0.30);
+  --destructive-wash: rgba(220, 38, 38, 0.10);
+  --destructive-border: rgba(220, 38, 38, 0.30);
+
+  /* SQL Terminal Surface Tokens */
+  --st-code-bg: #121212;
+  --st-code-fg: #ededed;
+  --st-code-muted: #a1a1aa;
+  --st-code-accent: #3ecf8e;
+  --st-code-border: rgba(255, 255, 255, 0.14);
+
+  /* Surfaces, Glass & Backdrop */
+  --app-bg: #f8faf9;
+  --topbar-bg: rgba(244, 245, 244, 0.88);
+  --backdrop: rgba(18, 18, 18, 0.50);
+
+  /* Empirically Audited Hairline Insets, Radii & Dot Grids */
+  --st-inset-hairline: inset 0 0 0 1px rgba(23, 23, 23, 0.08);
+  --st-dot-grid: radial-gradient(rgba(62, 207, 142, 0.28) 1px, transparent 1px);
+  --st-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 20px rgba(0, 0, 0, 0.04);
+  --st-focus-ring: 0 0 0 3px rgba(62, 207, 142, 0.35);
+  --radius-sm: 0.375rem;
+  --radius: 0.5rem;
+  --radius-card: 10.67px;
+  --radius-bento: 15px;
+  --radius-pill: 21.33px;
+
+  /* Fonts (Manrope Display + Inter UI + JetBrains Mono SQL) */
+  --st-font-display: var(--font-manrope, "Manrope", "Inter", system-ui, sans-serif);
+  --st-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --st-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+  --font-sans: var(--st-font-sans);
+  --font-mono: var(--st-font-mono);
+  --font-display: var(--st-font-display);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --bg: #fcfcfc;
+  --background: #fcfcfc;
+  --foreground: #171717;
+  --surface: #f4f5f4;
+  --card: #ffffff;
+  --card-foreground: #171717;
+  --popover: #ffffff;
+  --popover-foreground: #171717;
+  --primary: #168053;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f5f4;
+  --secondary-foreground: #171717;
+  --ink: #171717;
+  --muted: #f4f5f4;
+  --muted-foreground: #525252;
+  --accent: #168053;
+  --accent-foreground: #ffffff;
+  --highlight: #3ecf8e;
+  --danger: #dc2626;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: rgba(23, 23, 23, 0.12);
+  --input: rgba(23, 23, 23, 0.16);
+  --ring: #168053;
+
+  /* Motion Curves & Budgets */
+  --duration-fast: 150ms;
+  --duration-base: 260ms;
+  --duration-slow: 420ms;
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.24, 0, 0.22, 0.99);
+  --ease-bento: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: var(--ease-expo);
+
+  /* Interactive States */
+  --focus-ring: #168053;
+  --selection-bg: rgba(62, 207, 142, 0.25);
+  --disabled-opacity: 0.5;
+
+  /* Data Visualization (Colorblind-Safe 5-Series) */
+  --chart-1: #168053;
+  --chart-2: #3ecf8e;
+  --chart-3: #0284c7;
+  --chart-4: #f59e0b;
+  --chart-5: #dc2626;
+  --chart-grid: rgba(23, 23, 23, 0.08);
+  --chart-axis: #525252;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f4f5f4;
+  --border-strong: rgba(23, 23, 23, 0.16);
+  --success: #168053;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Dark Studio Brand Tokens */
+  --st-db-bg: #121212;
+  --st-db-surface: #1c1c1c;
+  --st-db-surface-tint: #17241e;
+  --st-db-ink: #ededed;
+  --st-db-muted: #a1a1aa;
+  --st-emerald-hover: #2eb87c;
+  --st-emerald-wash: rgba(62, 207, 142, 0.16);
+  --st-danger: #f87171;
+  --st-amber: #fbbf24;
+
+  /* Dark Status Washes & Hairlines */
+  --accent-wash: rgba(62, 207, 142, 0.16);
+  --accent-border: rgba(62, 207, 142, 0.34);
+  --warning: #fbbf24;
+  --warning-wash: rgba(251, 191, 36, 0.16);
+  --warning-border: rgba(251, 191, 36, 0.34);
+  --destructive-wash: rgba(248, 113, 113, 0.16);
+  --destructive-border: rgba(248, 113, 113, 0.34);
+
+  /* Dark SQL Terminal Surface Tokens */
+  --st-code-bg: #0c0c0c;
+  --st-code-fg: #ededed;
+  --st-code-muted: #a1a1aa;
+  --st-code-accent: #3ecf8e;
+  --st-code-border: rgba(255, 255, 255, 0.14);
+
+  /* Dark Surfaces & Elevation */
+  --app-bg: #0f0f0f;
+  --topbar-bg: rgba(28, 28, 28, 0.88);
+  --backdrop: rgba(0, 0, 0, 0.68);
+  --st-inset-hairline: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+  --st-dot-grid: radial-gradient(rgba(62, 207, 142, 0.24) 1px, transparent 1px);
+  --st-shadow-card: 0 2px 6px rgba(0, 0, 0, 0.45);
+
+  /* Dark Semantic Bridge */
+  --bg: #121212;
+  --background: #121212;
+  --foreground: #ededed;
+  --surface: #1c1c1c;
+  --card: #171717;
+  --card-foreground: #ededed;
+  --popover: #1c1c1c;
+  --popover-foreground: #ededed;
+  --primary: #3ecf8e;
+  --primary-foreground: #091811;
+  --secondary: #1c1c1c;
+  --secondary-foreground: #ededed;
+  --ink: #ededed;
+  --muted: #1c1c1c;
+  --muted-foreground: #a1a1aa;
+  --accent: #3ecf8e;
+  --accent-foreground: #091811;
+  --highlight: #3ecf8e;
+  --danger: #f87171;
+  --destructive: #f87171;
+  --destructive-foreground: #121212;
+  --border: rgba(255, 255, 255, 0.12);
+  --input: rgba(255, 255, 255, 0.16);
+  --ring: #3ecf8e;
+  --focus-ring: #3ecf8e;
+  --selection-bg: rgba(62, 207, 142, 0.28);
+
+  /* Dark Data Visualization */
+  --chart-1: #3ecf8e;
+  --chart-2: #6ee7b7;
+  --chart-3: #38bdf8;
+  --chart-4: #fbbf24;
+  --chart-5: #f87171;
+  --chart-grid: rgba(255, 255, 255, 0.10);
+  --chart-axis: #a1a1aa;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1c1c1c;
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --success: #3ecf8e;
+  --disabled-opacity: 0.45;
+}
+
+/* Studio Structural Surfaces */
+.st-db-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.st-surface {
+  background-color: var(--surface);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  box-shadow: var(--st-inset-hairline);
+  border-radius: var(--radius);
+}
+
+.st-bento-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  box-shadow: var(--st-inset-hairline), var(--st-shadow-card);
+  border-radius: var(--radius-card);
+  transition:
+    border-color var(--duration-fast) var(--ease-expo),
+    transform var(--duration-base) var(--ease-bento);
+}
+
+.st-bento-card:hover {
+  border-color: var(--accent-border);
+}
+
+.st-dot-banner {
+  background-image: var(--st-dot-grid);
+  background-size: 10px 10px;
+}
+
+.st-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius-sm);
+  transition:
+    opacity var(--duration-fast) var(--ease-expo),
+    transform 160ms var(--ease-snap);
+}
+
+.st-btn-primary:hover {
+  opacity: 0.92;
+}
+
+.st-btn-primary:active {
+  transform: scale(0.985);
+}
+
+.st-arrow-cta svg,
+.st-arrow-cta .st-chevron {
+  transition: transform 200ms var(--ease-expo);
+}
+
+.st-arrow-cta:hover svg,
+.st-arrow-cta:hover .st-chevron {
+  transform: translateX(3px);
+}
+
+.st-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Compositor-Only Studio Reveal (No-JS Safe via html.js-ready) */
+html.js-ready .st-db-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-expo),
+    transform var(--duration-slow) var(--ease-expo);
+  transition-delay: var(--st-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .st-db-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Compositor-Only Keyframes */
+@keyframes stFadeRise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes stSweep {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate3d(100%, 0, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes stEmeraldPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.86);
+  }
+}
+
+@keyframes stSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.42;
+  }
+  50% {
+    opacity: 0.92;
+  }
+}
+
+.st-fade-rise {
+  animation: stFadeRise var(--duration-slow) var(--ease-bento) both;
+}
+
+.st-query-sweep {
+  animation: stSweep 1.2s var(--ease-expo) infinite;
+}
+
+.st-emerald-pulse {
+  animation: stEmeraldPulse 2.2s ease-in-out infinite;
+}
+
+.st-skeleton-shimmer {
+  background-color: var(--surface);
+  animation: stSkeletonPulse 1.6s ease-in-out infinite;
+}
+
+/* Pause ambient animations when containers are marked offscreen */
+[data-offscreen="true"] .st-query-sweep,
+[data-offscreen="true"] .st-emerald-pulse,
+[data-offscreen="true"] .st-skeleton-shimmer,
+.st-query-sweep[data-offscreen="true"],
+.st-emerald-pulse[data-offscreen="true"],
+.st-skeleton-shimmer[data-offscreen="true"] {
+  animation-play-state: paused;
+}
+
+/* Smooth CSS Grid Accordion */
+.st-accordion-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 320ms var(--ease-expo),
+    opacity 240ms var(--ease-expo);
+}
+
+.st-accordion-body[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.st-accordion-body > div {
+  overflow: hidden;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .st-db-reveal,
+  .st-db-reveal,
+  .st-bento-card,
+  .st-btn-primary,
+  .st-arrow-cta svg,
+  .st-arrow-cta .st-chevron,
+  .st-accordion-body,
+  .st-fade-rise,
+  .st-query-sweep,
+  .st-emerald-pulse,
+  .st-skeleton-shimmer {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    animation: none;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .st-db-reveal,
+  .st-db-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+  }
+}

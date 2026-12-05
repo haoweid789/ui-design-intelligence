@@ -1,0 +1,114 @@
+{
+  "id": "kiosk",
+  "name": "Kiosk \u2014 Commerce Platform",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ecommerce-platform",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "radius": "0.5rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/kiosk-hero.webp"
+  },
+  "tagline": "Obsidian-teal (#02090a/#061a1c) editorial commerce platform paired with #ffffff express checkout and #5fd5b6/#95bf47/#008060 mint-emerald.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#02090a",
+    "surface": "#061a1c",
+    "ink": "#ffffff",
+    "accent": "#5fd5b6",
+    "highlight": "#95bf47"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables reveal transforms, marquee loops, and sweep animations",
+    "keyboardNav": "Esc closes overlays in nested order, focus trap in mobile drawer, Cmd/Ctrl+K opens quick search, focus-visible mint/emerald rings"
+  },
+  "motionProfile": [
+    "checkout-slide",
+    "revenue-rise",
+    "pill-spring",
+    "merchant-marquee",
+    "shimmer-sweep"
+  ],
+  "recommendedFor": [
+    "Obsidian-teal editorial storefronts & express checkout conversion surfaces",
+    "Merchant order fulfillment queues & multi-currency analytics dashboards",
+    "B2B / DTC commerce platforms needing dark editorial and light checkout parity",
+    "Headless retail consoles, POS terminals, and omnichannel inventory ops"
+  ],
+  "keywords": [
+    "kiosk",
+    "commerce",
+    "merchant",
+    "checkout",
+    "pos",
+    "retail",
+    "fulfillment",
+    "storefront",
+    "emerald",
+    "obsidian-teal",
+    "dark"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/MerchantConsoleShell.tsx",
+    "templates/StorefrontConversionCard.tsx",
+    "templates/MerchantOrderFulfillment.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

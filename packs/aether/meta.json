@@ -1,0 +1,119 @@
+{
+  "id": "aether",
+  "name": "Aether — Weightless Frontier",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ai-platform",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Weightless frontier AI & agent platform system with radial particle canvases, multi-surface switchers, 24px bento cards, and pill CTAs.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f8f9fc",
+    "ink": "#121317",
+    "accent": "#3279f9",
+    "highlight": "#0ebc5f"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1360px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce pauses particle canvas loop and disables reveal/chip/pulse animations",
+    "keyboardNav": "Universal skip link, Cmd/Ctrl+K command palette, nested Esc modal/drawer dismissal, arrow navigation across surface tabs, and focus-visible cobalt rings"
+  },
+  "motionProfile": [
+    "orbital-particle-field",
+    "chip-spring-settle",
+    "surface-bar-glide",
+    "orbital-pulse-ring",
+    "editorial-card-lift"
+  ],
+  "recommendedFor": [
+    "Agentic developer platforms & multi-surface AI workspaces",
+    "Frontier AI model showcases & research labs",
+    "Technical documentation portals with live interactive IDE previews",
+    "SaaS pricing matrices & filterable use-case directories"
+  ],
+  "keywords": [
+    "aether",
+    "weightless",
+    "frontier",
+    "ai",
+    "agent",
+    "orbital",
+    "particle",
+    "canvas",
+    "blue",
+    "white",
+    "light",
+    "clean",
+    "pill",
+    "research",
+    "docs",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ScrollReveal.tsx",
+    "templates/OrbitalParticleCanvas.tsx",
+    "templates/AgentSurfaceSwitcher.tsx",
+    "templates/UseCaseFilterGrid.tsx",
+    "templates/PlanTierGrid.tsx",
+    "templates/EditorialBentoCard.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "1rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/aether-hero.webp"
+  }
+}

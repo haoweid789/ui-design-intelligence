@@ -1,0 +1,34 @@
+{
+  "geometry": "sharp",
+  "maxCornerRadiusRem": 0.25,
+  "bannedClasses": [
+    "rounded-md",
+    "rounded-lg",
+    "rounded-xl",
+    "rounded-2xl",
+    "rounded-3xl",
+    "rounded-full",
+    "shadow-xl",
+    "shadow-2xl",
+    "blur-3xl",
+    "bg-gradient-to-r from-indigo-500",
+    "bg-gradient-to-r from-purple-500",
+    "bg-slate-900",
+    "bg-zinc-950"
+  ],
+  "requiredTokens": [
+    "--background",
+    "--foreground",
+    "--surface",
+    "--card",
+    "--primary",
+    "--accent",
+    "--highlight",
+    "--border",
+    "--zp-orange",
+    "--zp-violet"
+  ],
+  "forbidVibecodeGradients": true,
+  "forbidPlaceholders": true,
+  "requireIconLibrary": "@phosphor-icons/react"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Newswire — Global News",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#101010" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#f6f6f6", "Dark": "#1a1a1a" } },
+    { "name": "color/surface-raised", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#222222" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#111111", "Dark": "#f2f2f2" } },
+    { "name": "color/ink-body", "type": "COLOR", "valuesByMode": { "Light": "#2c2c2c", "Dark": "#d6d6d6" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#525252", "Dark": "#a3a3a3" } },
+    { "name": "color/faint-ink", "type": "COLOR", "valuesByMode": { "Light": "#666666", "Dark": "#8a8a8a" } },
+    { "name": "color/live-crimson", "type": "COLOR", "valuesByMode": { "Light": "#c81e1e", "Dark": "#ef4444" } },
+    { "name": "color/live-crimson-ink", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#101010" } },
+    { "name": "color/amber-marker", "type": "COLOR", "valuesByMode": { "Light": "#d97706", "Dark": "#f59e0b" } },
+    { "name": "color/amber-text", "type": "COLOR", "valuesByMode": { "Light": "#9a4d04", "Dark": "#fbbf24" } },
+    { "name": "color/action-pill", "type": "COLOR", "valuesByMode": { "Light": "#111111", "Dark": "#f2f2f2" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#dfdfdf", "Dark": "#2c2c2c" } },
+    { "name": "color/rule-ink", "type": "COLOR", "valuesByMode": { "Light": "#111111", "Dark": "#f2f2f2" } },
+    { "name": "color/success", "type": "COLOR", "valuesByMode": { "Light": "#157347", "Dark": "#34d399" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#c81e1e", "Dark": "#ef4444" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#d97706", "Dark": "#f59e0b" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#1d4ed8", "Dark": "#60a5fa" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#157347", "Dark": "#34d399" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#525252", "Dark": "#a3a3a3" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 4, "Dark": 4 } },
+    { "name": "radius/pill", "type": "FLOAT", "valuesByMode": { "Light": 18, "Dark": 18 } }
+  ]
+}

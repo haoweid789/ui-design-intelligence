@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Canopy — Forest Technical",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#062314" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#fafbf9", "Dark": "#041a0f" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#f6fbf8", "Dark": "#0a311d" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#062314", "Dark": "#f0fdf4" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#06231494", "Dark": "#f0fdf4b3" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#118d4f", "Dark": "#4dea9c" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#4dea9c", "Dark": "#1be480" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#b3402a", "Dark": "#f87171" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#06231429", "Dark": "#4dea9c38" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#118d4f", "Dark": "#4dea9c" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#0284c7", "Dark": "#38bdf8" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#d97706", "Dark": "#fbbf24" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#475569", "Dark": "#94a3b8" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#b3402a", "Dark": "#f87171" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 2, "Dark": 2 } }
+  ]
+}

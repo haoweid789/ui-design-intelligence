@@ -1,0 +1,117 @@
+{
+  "id": "harbor",
+  "name": "Harbor — Container Platform",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-containers",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/harbor-hero.webp"
+  },
+  "tagline": "Warm off-white container runtime platform alternating crisp engineering-blue and charcoal bands with layer-size tables and build cache gauges.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#faf9f7",
+    "surface": "#ffffff",
+    "ink": "#141923",
+    "accent": "#1d63ed",
+    "highlight": "#0f172a"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1344px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (16.73:1 AAA #141923 ink on #faf9f7 ground, 5.17:1 AA #ffffff on #1d63ed blue, 5.15:1 AA #0d1117 ink on #3b82f6 dark accent)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes container status pulses, disables layer-bar stack fills, band contrast rises, copy confirms, panel slides, and scroll reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K runtime command palette with ArrowUp/ArrowDown/Enter and nested Escape, Tab-navigable OS/arch switchers, Esc closes layer drawers and mobile sidebars with focus restoration"
+  },
+  "motionProfile": [
+    "layer-bar-stack",
+    "container-status-pulse",
+    "band-contrast-rise",
+    "cmd-copy-confirm",
+    "panel-crisp-open"
+  ],
+  "recommendedFor": [
+    "Container runtimes, OCI image registries & layer vulnerability scanners",
+    "Local Compose stack orchestrators & developer desktop workbenches",
+    "Remote build cache dashboards, multi-arch CI builders & artifact hubs",
+    "Infrastructure developer marketing sites with alternating contrast bands & docs"
+  ],
+  "keywords": [
+    "harbor",
+    "containers",
+    "oci-registry",
+    "image-layers",
+    "build-cache",
+    "compose-stack",
+    "runtime",
+    "devtools",
+    "warm-off-white",
+    "engineering-blue",
+    "charcoal-bands",
+    "terminal",
+    "infrastructure",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ContainerHubShell.tsx",
+    "templates/ImageLayerInspector.tsx",
+    "templates/ComposeStackPanel.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

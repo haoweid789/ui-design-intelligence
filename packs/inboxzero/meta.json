@@ -1,0 +1,119 @@
+{
+  "id": "inboxzero",
+  "name": "Inboxzero — Velocity Comms",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "productivity-comms",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "tagline": "Keyboard-first dark inbox and async video-thread client with subtle violet crown glow, J/K rapid triage shortcuts, and distraction-free thread splits.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0c0b10",
+    "surface": "#16151d",
+    "ink": "#f4f3f8",
+    "accent": "#8b5cf6",
+    "highlight": "#3b82f6"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (17.76:1 AAA dark ink on #0c0b10, 5.70:1 AA white on #7c3aed action violet, 18.12:1 AAA light ink on #ffffff, 7.10:1 AAA white on #6d28d9)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables triage snaps, keycap fades, crown breathing, pane slides, clip waveforms, and scroll reveals",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K opens CommandPalette, J/K moves triage focus, E archives, H snoozes, R focuses reply, Esc closes topmost overlay and restores focus"
+  },
+  "motionProfile": [
+    "triage-swipe-snap",
+    "kbd-hint-fade",
+    "violet-crown-breathe",
+    "thread-pane-slide",
+    "clip-wave-pulse"
+  ],
+  "recommendedFor": [
+    "Keyboard-first email clients & split-inbox triage consoles",
+    "Async video-thread messaging & screen walkthrough workspaces",
+    "High-velocity team channels & operational dispatch hubs",
+    "Command-palette-driven productivity & communication suites"
+  ],
+  "keywords": [
+    "inboxzero",
+    "velocity",
+    "comms",
+    "email",
+    "inbox",
+    "triage",
+    "keyboard",
+    "shortcuts",
+    "async-video",
+    "clips",
+    "channels",
+    "command-palette",
+    "dark",
+    "violet",
+    "cobalt",
+    "inter"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/VelocityInboxShell.tsx",
+    "templates/TriageMessageList.tsx",
+    "templates/AsyncClipRecorderCard.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/inboxzero-hero.webp"
+  }
+}

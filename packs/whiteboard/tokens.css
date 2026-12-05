@@ -1,0 +1,411 @@
+/* uikit-whiteboard v2.2.0 — Whiteboard Infinite Canvas Design Tokens, Dot Grid & Motion Primitives
+ * Warm dot-grid canvas (#fbfbfa), sunlit studio yellow (#ffd02f) ALWAYS paired with #050038 midnight-indigo ink (13.46:1 AAA),
+ * crisp studio cobalt (#3b5bfd) connectors & primary controls (5.12:1 AA), tactile pastel sticky notes,
+ * floating white toolbars, full Light/Dark parity, and compositor-only GPU keyframes.
+ */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Dot-Grid Canvas & Midnight Ink */
+  --wb-bg: #fbfbfa;
+  --wb-app-bg: #f3f4f6;
+  --wb-surface: #ffffff;
+  --wb-surface-muted: #f5f6fa;
+  --wb-surface-hover: rgba(5, 0, 56, 0.05);
+  --wb-surface-active: rgba(59, 91, 253, 0.11);
+  --wb-dot-color: rgba(5, 0, 56, 0.14);
+  --wb-ink: #050038;
+  --wb-ink-secondary: #2c2d4a;
+  --wb-ink-muted: #4c516d;
+  --wb-ink-faint: #6f7491;
+  --wb-border: #e0e2eb;
+  --wb-border-strong: #c2c6d9;
+
+  /* Studio Yellow, Cobalt & Pastel Sticky Palette (All AAA with #050038 Ink) */
+  --wb-yellow: #ffd02f;
+  --wb-yellow-deep: #f4be0b;
+  --wb-yellow-soft: #fff6cf;
+  --wb-yellow-ink: #050038;
+  --wb-cobalt: #3b5bfd;
+  --wb-cobalt-hover: #2c49e0;
+  --wb-cobalt-ink: #ffffff;
+  --wb-sticky-yellow: #ffd02f;
+  --wb-sticky-mint: #bff5e4;
+  --wb-sticky-coral: #ffd1cc;
+  --wb-sticky-sky: #cde6ff;
+  --wb-sticky-ink: #050038;
+
+  /* Floating Toolbar & Sticky Elevations */
+  --wb-shadow-dock: inset 0 1px 0 rgba(255, 255, 255, 0.96), 0 8px 24px rgba(5, 0, 56, 0.09), 0 1px 3px rgba(5, 0, 56, 0.06);
+  --wb-shadow-sticky: 0 6px 16px rgba(5, 0, 56, 0.10), 0 1px 2px rgba(5, 0, 56, 0.06);
+  --wb-shadow-stage: inset 0 1px 0 rgba(255, 255, 255, 0.96), 0 18px 42px rgba(5, 0, 56, 0.10);
+  --wb-topbar-bg: rgba(255, 255, 255, 0.90);
+  --wb-backdrop: rgba(5, 0, 56, 0.44);
+
+  /* Semantic Status Washes */
+  --accent-wash: rgba(59, 91, 253, 0.11);
+  --success: #0f766e;
+  --success-wash: rgba(15, 118, 110, 0.12);
+  --success-border: rgba(15, 118, 110, 0.28);
+  --warning: #92400e;
+  --warning-wash: rgba(255, 208, 47, 0.34);
+  --warning-border: rgba(146, 64, 14, 0.28);
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --destructive-wash: rgba(190, 18, 60, 0.10);
+  --destructive-border: rgba(190, 18, 60, 0.28);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --bg: #fbfbfa;
+  --background: #fbfbfa;
+  --app-bg: #f3f4f6;
+  --foreground: #050038;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #050038;
+  --popover: #ffffff;
+  --popover-foreground: #050038;
+  --primary: #3b5bfd;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f6fa;
+  --secondary-foreground: #050038;
+  --ink: #050038;
+  --muted: #f0f2f7;
+  --muted-foreground: #4c516d;
+  --accent: #3b5bfd;
+  --accent-foreground: #ffffff;
+  --highlight: #ffd02f;
+  --highlight-foreground: #050038;
+  --danger: #be123c;
+  --border: #e0e2eb;
+  --input: #c2c6d9;
+  --ring: #3b5bfd;
+
+  /* Geometry */
+  --radius: 0.75rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --wb-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --wb-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+  --font-sans: var(--wb-font-sans);
+  --font-mono: var(--wb-font-mono);
+  --font-display: var(--wb-font-sans);
+
+  /* Motion Tokens */
+  --wb-ease-spring: cubic-bezier(0.24, 1.38, 0.44, 1);
+  --wb-ease-glide: cubic-bezier(0.22, 1, 0.36, 1);
+  --wb-ease-snap: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+  --ease-out: var(--wb-ease-glide);
+
+  /* Interactive States */
+  --focus-ring: #3b5bfd;
+  --selection-bg: rgba(255, 208, 47, 0.45);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Workshop Telemetry Palette */
+  --chart-1: #3b5bfd;
+  --chart-2: #0f766e;
+  --chart-3: #d97706;
+  --chart-4: #be123c;
+  --chart-5: #6d28d9;
+  --chart-grid: rgba(5, 0, 56, 0.08);
+  --chart-axis: #4c516d;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f0f2f7;
+  --border-strong: #c2c6d9;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Dark Midnight Canvas & Floating Toolbars */
+  --wb-bg: #11121d;
+  --wb-app-bg: #0c0d16;
+  --wb-surface: #1a1c2b;
+  --wb-surface-muted: #22253a;
+  --wb-surface-hover: rgba(245, 246, 252, 0.07);
+  --wb-surface-active: rgba(96, 165, 250, 0.16);
+  --wb-dot-color: rgba(245, 246, 252, 0.15);
+  --wb-ink: #f5f6fc;
+  --wb-ink-secondary: #d5daf0;
+  --wb-ink-muted: #a8aec7;
+  --wb-ink-faint: #7d84a3;
+  --wb-border: rgba(245, 246, 252, 0.14);
+  --wb-border-strong: rgba(245, 246, 252, 0.28);
+
+  /* Dark-Calibrated Cobalt & Persistent Sunlit Sticky Notes */
+  --wb-yellow: #ffd02f;
+  --wb-yellow-deep: #f4be0b;
+  --wb-yellow-soft: rgba(255, 208, 47, 0.18);
+  --wb-yellow-ink: #050038;
+  --wb-cobalt: #60a5fa;
+  --wb-cobalt-hover: #93c5fd;
+  --wb-cobalt-ink: #081226;
+  --wb-sticky-yellow: #ffd02f;
+  --wb-sticky-mint: #bff5e4;
+  --wb-sticky-coral: #ffd1cc;
+  --wb-sticky-sky: #cde6ff;
+  --wb-sticky-ink: #050038;
+
+  /* Dark Elevations */
+  --wb-shadow-dock: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 14px 36px rgba(0, 0, 0, 0.48);
+  --wb-shadow-sticky: 0 10px 24px rgba(0, 0, 0, 0.38);
+  --wb-shadow-stage: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 22px 52px rgba(0, 0, 0, 0.56);
+  --wb-topbar-bg: rgba(17, 18, 29, 0.88);
+  --wb-backdrop: rgba(6, 7, 14, 0.72);
+
+  /* Dark Status Washes */
+  --accent-wash: rgba(96, 165, 250, 0.18);
+  --success: #34d399;
+  --success-wash: rgba(52, 211, 153, 0.15);
+  --success-border: rgba(52, 211, 153, 0.34);
+  --warning: #ffd02f;
+  --warning-wash: rgba(255, 208, 47, 0.16);
+  --warning-border: rgba(255, 208, 47, 0.34);
+  --destructive: #fb7185;
+  --destructive-foreground: #11121d;
+  --destructive-wash: rgba(251, 113, 133, 0.16);
+  --destructive-border: rgba(251, 113, 133, 0.34);
+
+  /* Dark Semantic Bridge */
+  --bg: #11121d;
+  --background: #11121d;
+  --app-bg: #0c0d16;
+  --foreground: #f5f6fc;
+  --surface: #1a1c2b;
+  --card: #1a1c2b;
+  --card-foreground: #f5f6fc;
+  --popover: #22253a;
+  --popover-foreground: #f5f6fc;
+  --primary: #60a5fa;
+  --primary-foreground: #081226;
+  --secondary: #22253a;
+  --secondary-foreground: #f5f6fc;
+  --ink: #f5f6fc;
+  --muted: #22253a;
+  --muted-foreground: #a8aec7;
+  --accent: #60a5fa;
+  --accent-foreground: #081226;
+  --highlight: #ffd02f;
+  --highlight-foreground: #050038;
+  --danger: #fb7185;
+  --border: rgba(245, 246, 252, 0.14);
+  --input: rgba(245, 246, 252, 0.24);
+  --ring: #60a5fa;
+  --focus-ring: #60a5fa;
+  --selection-bg: rgba(96, 165, 250, 0.30);
+
+  /* Dark Telemetry Palette */
+  --chart-1: #60a5fa;
+  --chart-2: #34d399;
+  --chart-3: #ffd02f;
+  --chart-4: #fb7185;
+  --chart-5: #c4b5fd;
+  --chart-grid: rgba(245, 246, 252, 0.10);
+  --chart-axis: #a8aec7;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #22253a;
+  --border-strong: rgba(245, 246, 252, 0.28);
+  --disabled-opacity: 0.45;
+}
+
+/* Base Canvas & Dot Grid Surface */
+.wb-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.wb-dot-grid {
+  background-color: var(--background);
+  background-image: radial-gradient(circle, var(--wb-dot-color) 1.25px, transparent 1.25px);
+  background-size: 20px 20px;
+}
+
+.wb-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.wb-dock {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--wb-shadow-dock);
+}
+
+.wb-sticky {
+  color: var(--wb-sticky-ink);
+  border-radius: var(--radius);
+  box-shadow: var(--wb-shadow-sticky);
+  transition: transform var(--duration-base) var(--wb-ease-spring);
+}
+
+.wb-sticky:hover {
+  transform: translate3d(0, -3px, 0) rotate(-0.6deg);
+}
+
+/* Compositor-Only Motion Keyframes */
+@keyframes wbStickyNoteTilt {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) rotate(-1.8deg) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes wbToolDockSpring {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes wbConnectorCurveDraw {
+  0% {
+    stroke-dashoffset: 220;
+    opacity: 0.4;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes wbCursorTagGlide {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(10px, -6px, 0);
+  }
+}
+
+@keyframes wbZoomPanelSettle {
+  0% {
+    opacity: 0.86;
+    transform: scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.wb-sticky-enter {
+  animation: wbStickyNoteTilt var(--duration-base) var(--wb-ease-spring) both;
+}
+
+.wb-dock-enter {
+  animation: wbToolDockSpring var(--duration-base) var(--wb-ease-spring) both;
+}
+
+.wb-connector-draw {
+  stroke-dasharray: 220;
+  animation: wbConnectorCurveDraw 640ms var(--wb-ease-glide) both;
+}
+
+.wb-cursor-glide {
+  animation: wbCursorTagGlide 5.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+.wb-zoom-settle {
+  animation: wbZoomPanelSettle var(--duration-fast) var(--wb-ease-snap) both;
+}
+
+/* Progressive JS-Ready Safe Scroll Reveal */
+html.js-ready .wb-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--wb-ease-glide),
+    transform var(--duration-slow) var(--wb-ease-glide);
+  transition-delay: var(--wb-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .wb-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Pause Ambient Animations When Offscreen */
+[data-offscreen="true"] *,
+[data-offscreen="true"] *::before,
+[data-offscreen="true"] *::after {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wb-sticky-enter,
+  .wb-dock-enter,
+  .wb-connector-draw,
+  .wb-cursor-glide,
+  .wb-zoom-settle,
+  .wb-sticky {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+
+  .wb-reveal,
+  html.js-ready .wb-reveal,
+  html.js-ready .wb-reveal.is-in {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+@media (scripting: none) {
+  .wb-reveal,
+  html.js-ready .wb-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

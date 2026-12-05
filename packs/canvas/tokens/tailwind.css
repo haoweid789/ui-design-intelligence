@@ -1,0 +1,55 @@
+/* Canvas — Multiplayer Studio Tailwind CSS v4 @theme Bridge (v2.2.0) */
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-app-bg: var(--app-bg);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-highlight: var(--highlight);
+  --color-highlight-foreground: var(--highlight-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-display: var(--font-display);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-artboard: var(--radius-artboard);
+
+  --ease-out: var(--ease-out);
+  --ease-glide: var(--ease-glide);
+  --ease-snap: var(--ease-snap);
+  --ease-swift: var(--ease-swift);
+
+  --animate-cv-fade-rise: cvFadeRise 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-cv-cursor-glide: cvCursorGlide 4.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  --animate-cv-prompt-pop: cvPromptPop 0.18s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-cv-selection-march: cvSelectionMarch 0.9s linear infinite;
+  --animate-cv-sweep: cvSweep 1.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}

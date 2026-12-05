@@ -1,0 +1,118 @@
+{
+  "id": "touring",
+  "name": "Touring — German Motorsport",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "automotive-motorsport",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Precision dark-surface motorsport engineering showcase with 2px corners, iconic tri-tone performance telemetry bars, and lap/torque configurators.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0c0e12",
+    "surface": "#161a22",
+    "ink": "#f4f6fa",
+    "accent": "#1c69d4",
+    "highlight": "#e11d48"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Barlow Condensed"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1360px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce halts tachometer needle sweep, tri-pinstripe draw, and telemetry bar transitions while keeping live weight and downforce specs interactive",
+    "keyboardNav": "Cmd/Ctrl+K motorsport palette, Arrow keys step circuit filters and build options, Escape dismisses selects, drawers, and dialogs cleanly"
+  },
+  "motionProfile": [
+    "tachometer-sweep",
+    "tri-pinstripe-draw",
+    "trim-swatch-snap",
+    "spec-counter-roll",
+    "panel-precision-rise"
+  ],
+  "recommendedFor": [
+    "Performance automotive divisions & bespoke motorsport ateliers",
+    "Track-day lap telemetry & chassis allocation portals",
+    "High-contrast 2px sharp industrial engineering showcases",
+    "Dark-graphite configurators with real weight & downforce calculators"
+  ],
+  "keywords": [
+    "touring",
+    "motorsport",
+    "automotive",
+    "performance",
+    "graphite",
+    "cobalt",
+    "crimson",
+    "sharp",
+    "2px",
+    "telemetry",
+    "tachometer",
+    "track-day",
+    "configurator",
+    "downforce",
+    "atelier"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/MotorsportShowcaseShell.tsx",
+    "templates/PowertrainTelemetryPanel.tsx",
+    "templates/TrimBespokeConfigurator.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.125rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/touring-hero.webp"
+  }
+}

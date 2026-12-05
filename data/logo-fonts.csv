@@ -1,0 +1,19 @@
+No,Brand,Industry,Logo Font,Font Type,Closest Free Alternative,Keywords,Notes
+1,Google,Technology,Product Sans,Custom (proprietary),DM Sans,"google logo font, product sans, what font does google use, geometric sans",Custom since the 2015 rebrand; not publicly downloadable
+2,Netflix,Technology,Netflix Sans,Custom (proprietary),Inter,"netflix logo font, netflix sans, what font does netflix use, grotesque sans",Custom face saves external licensing; the wordmark is a grotesque rather than condensed caps
+3,Microsoft,Technology,Segoe UI,Modified commercial,Open Sans,"microsoft logo font, segoe ui, what font does microsoft use, humanist sans",Ships with Windows; Segoe UI Variable is the current system face
+4,Apple,Technology,SF Pro (San Francisco),Custom (proprietary),Inter,"apple logo font, sf pro, san francisco, what font does apple use, neo-grotesque",Tight tracking at large sizes; Inter is the closest free stand-in
+5,Amazon,Retail / Technology,Amazon Ember (Officina Sans base),Modified commercial,Source Sans 3,"amazon logo font, amazon ember, what font does amazon use, offica sans",Ember evolved from Officina Sans
+6,Spotify,Technology,Circular,Modified commercial,DM Sans,"spotify logo font, circular, what font does spotify use, geometric sans",Lineto Circular is commercial; DM Sans approximates the geometry
+7,Airbnb,Travel / Technology,Cereal,Custom (proprietary),Plus Jakarta Sans,"airbnb logo font, cereal, what font does airbnb use, rounded sans",Cereal is exclusive; Plus Jakarta Sans is the common free approximation
+8,IBM,Technology,IBM Plex Sans,Custom (open-sourced),IBM Plex Sans,"ibm logo font, plex, what font does ibm use, open source",Plex is IBM's custom face but free under OFL — use it directly
+9,Tesla,Automotive,Gotham-derived custom,Custom (proprietary),Montserrat,"tesla logo font, what font does tesla use, gotham, geometric sans",Wordmark derives from Gotham-style geometry
+10,BMW,Automotive,BMW Type,Custom (proprietary),Archivo,"bmw logo font, bmw type, what font does bmw use, grotesque",Custom corporate grotesque family
+11,Nike,Sport / Apparel,Futura Bold (modified),Modified commercial,Jost,"nike logo font, what font does nike use, futura, geometric sans",Futura Bold modified for the wordmark; Jost is the free Futura-style option
+12,Supreme,Fashion / Streetwear,Futura Heavy Oblique,Off-the-shelf,Jost,"supreme logo font, what font does supreme use, futura heavy oblique, italic",Stock font with no modification — proof that context beats exclusivity
+13,Chanel,Fashion,Custom serif (Didot-like),Custom (proprietary),Playfair Display,"chanel logo font, what font does chanel use, didot, high contrast serif",High-contrast serif codes luxury
+14,Zara,Fashion,Didot (modified),Modified commercial,Playfair Display,"zara logo font, what font does zara use, didot, tight kerning",2019 rebrand collapsed letterforms into overlapping kerning
+15,Coca-Cola,Food & Beverage,Spencerian script (custom),Custom (proprietary),Pacifico,"coca cola logo font, what font does coca cola use, spencerian script, script",Custom Spencerian; script logos need careful small-size testing
+16,McDonald's,Food & Beverage,Speedee-inspired custom sans,Custom (proprietary),Nunito Sans,"mcdonalds logo font, what font does mcdonalds use, speedee, rounded sans",Current wordmark family; rounded friendly sans
+17,IKEA,Retail,Noto Sans,Off-the-shelf,Noto Sans,"ikea logo font, what font does ikea use, noto sans, humanist sans",2019 switch from Futura to Noto Sans for global language coverage
+18,FedEx,Logistics,Futura-derived custom,Custom (proprietary),Jost,"fedex logo font, what font does fedex use, futura, geometric sans",Wordmark descends from Futura Bold; Jost covers the geometry

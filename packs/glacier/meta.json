@@ -1,0 +1,116 @@
+{
+  "id": "glacier",
+  "name": "Glacier — Data Cloud",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "data-cloud",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/glacier-hero.webp"
+  },
+  "tagline": "Cool-white and ice-grey enterprise data warehouse pairing decisive sky-blue actions, heavy geometric display headers, and warehouse compute meters.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f2f6fa",
+    "ink": "#0f1d2e",
+    "accent": "#0284c7",
+    "highlight": "#0ea5e9"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (17.00:1 AAA #0f1d2e ink on #ffffff, 15.65:1 AAA on #f2f6fa, 5.93:1 AA #0369a1 links/hover, 8.86:1 AAA #09111a ink on #38bdf8 dark accent)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes warehouse status pulses and skeletons, disables credit meter fills, band rises, tab snaps, row fades, and pill lifts",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K data cloud palette with ArrowUp/ArrowDown/Enter and nested Escape, Cmd/Ctrl+Enter SQL execution, Esc closes mobile nav drawer with focus restoration"
+  },
+  "motionProfile": [
+    "credit-meter-fill",
+    "band-cool-rise",
+    "query-tab-snap",
+    "schema-row-fade",
+    "pill-hover-lift"
+  ],
+  "recommendedFor": [
+    "Enterprise cloud data warehouses & elastic SQL analytics platforms",
+    "Virtual warehouse compute monitors, credit governance & FinOps consoles",
+    "Multi-tab SQL query workbenches & partition pruning profilers",
+    "Enterprise data platform marketing sites, tier pricing & SQL docs"
+  ],
+  "keywords": [
+    "glacier",
+    "data-cloud",
+    "data-warehouse",
+    "sql-workbench",
+    "compute-credits",
+    "storage-tb",
+    "finops",
+    "analytics",
+    "sky-blue",
+    "ice-grey",
+    "space-grotesk",
+    "enterprise",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/DataCloudShell.tsx",
+    "templates/WarehouseCostTable.tsx",
+    "templates/SqlQueryWorkbench.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

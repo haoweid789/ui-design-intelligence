@@ -1,0 +1,115 @@
+{
+  "id": "chassis",
+  "name": "Chassis — Industrial Hardware",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "hardware-industrial",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0px",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/chassis-hero.webp"
+  },
+  "tagline": "Molded matte aluminum grid and pitch-black technical schematic bar with safety-orange hardware accents.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#d3d4d7",
+    "surface": "#e5e5e5",
+    "ink": "#000000",
+    "accent": "#ff4d00",
+    "highlight": "#0f0e12"
+  },
+  "typography": {
+    "sans": "Space Grotesk",
+    "mono": "Space Mono",
+    "display": "Space Mono"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables detent bulge, reveal offsets, LED pulse, and scanline sweeps",
+    "keyboardNav": "Esc closes overlays, focus trap in mobile drawer and command palette, Cmd/Ctrl+K opens quick search, focus-visible safety-orange rings"
+  },
+  "motionProfile": [
+    "mechanical-detent",
+    "dial-step-snap",
+    "led-pulse",
+    "sequencer-sweep",
+    "bezel-reveal"
+  ],
+  "recommendedFor": [
+    "Hardware & audio synth product showcases",
+    "Industrial IoT, embedded & device spec portals",
+    "Tactile e-commerce & schematic configurators",
+    "DSP consoles, firmware telemetry & modular instrument interfaces"
+  ],
+  "keywords": [
+    "chassis",
+    "hardware",
+    "industrial",
+    "aluminum",
+    "orange",
+    "grid",
+    "synth",
+    "tactile",
+    "oled",
+    "sequencer",
+    "dsp",
+    "schematic"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/HardwareGridShell.tsx",
+    "templates/HardwareKnobGrid.tsx",
+    "templates/SequencerStepMatrix.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

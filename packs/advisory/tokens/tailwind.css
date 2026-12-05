@@ -1,0 +1,55 @@
+/* Advisory — Consulting Hub — Tailwind CSS v4 @theme Bridge (v2.2.0) */
+
+@theme {
+  --color-background: var(--background);
+  --color-app-bg: var(--app-bg);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-highlight: var(--highlight);
+  --color-highlight-foreground: var(--highlight-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+
+  --radius-none: 0px;
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+
+  --ease-editorial: var(--ease-editorial);
+  --ease-rule: var(--ease-rule);
+  --ease-snappy: var(--ease-snappy);
+
+  --animate-editorial-band-rise: avEditorialBandRise 460ms var(--ease-editorial) both;
+  --animate-hairline-rule-expand: avHairlineRuleExpand 460ms var(--ease-rule) both;
+  --animate-report-card-lift: avReportCardLift 260ms var(--ease-editorial) both;
+  --animate-drawer-formal-slide: avDrawerFormalSlide 260ms var(--ease-editorial) both;
+  --animate-metric-settle: avMetricSettle 260ms var(--ease-editorial) both;
+}

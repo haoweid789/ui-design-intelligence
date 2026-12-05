@@ -1,0 +1,117 @@
+{
+  "id": "console",
+  "name": "Console — Internal Ops",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-internal",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.25rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/console-hero.webp"
+  },
+  "tagline": "Warm bone and charcoal internal-tools builder with hairline grids, SQL/API query panels, build job matrices, and crisp utilitarian pill actions.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#f5f4f0",
+    "surface": "#ffffff",
+    "ink": "#1c1b19",
+    "accent": "#2563eb",
+    "highlight": "#1c1b19"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1220px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (15.64:1 AAA #1c1b19 ink on #f5f4f0 bone, 5.17:1 AA #ffffff on #2563eb blue, 7.25:1 AAA #141413 ink on #60a5fa dark accent)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes query-run pulses and status-dot fades, disables panel settles, row snaps, drawer slides, and scroll reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K ops command palette with ArrowUp/ArrowDown/Enter and nested Escape, Cmd/Ctrl+Enter query execution, Esc closes job log and mobile drawers with focus restoration"
+  },
+  "motionProfile": [
+    "grid-panel-settle",
+    "query-run-pulse",
+    "row-select-snap",
+    "drawer-crisp-open",
+    "status-dot-fade"
+  ],
+  "recommendedFor": [
+    "Internal-tools app builders, admin workbenches & back-office consoles",
+    "SQL, REST & GraphQL query runners with tabular result inspectors",
+    "CI/CD build job matrices, release pipelines & runner fleet consoles",
+    "Enterprise ops portals, audit logs, role-access consoles & developer docs"
+  ],
+  "keywords": [
+    "console",
+    "internal-ops",
+    "internal-tools",
+    "sql-query",
+    "api-runner",
+    "build-matrix",
+    "ci-cd",
+    "pipelines",
+    "warm-bone",
+    "charcoal",
+    "hairline-grid",
+    "devtools",
+    "admin-workbench",
+    "light"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/InternalOpsShell.tsx",
+    "templates/QueryBuilderPanel.tsx",
+    "templates/BuildPipelineMatrix.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "mint",
+  "name": "Mint — Developer Docs",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "docs-portal",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/mint-hero.webp"
+  },
+  "tagline": "Reading-optimized white drafting sheet for developer docs and interactive REST playgrounds with #0d9373 emerald active rails and faint blueprint rules.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f8faf9",
+    "ink": "#11181c",
+    "accent": "#0d9373",
+    "highlight": "#0284c7"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large/UI; 17.93:1 AAA ink on white, 5.30:1 AA deep emerald links, 9.51:1 AAA dark emerald controls)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables rail slides, JSON response reveals, callout rises, copy badge springs, and skeleton pulses",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K documentation command palette, ArrowUp/ArrowDown navigation, nested Esc clears query before closing, focus-visible emerald rings"
+  },
+  "motionProfile": [
+    "rail-indicator-slide",
+    "response-json-reveal",
+    "callout-subtle-rise",
+    "copy-badge-confirm",
+    "toc-heading-fade"
+  ],
+  "recommendedFor": [
+    "Developer documentation portals, technical handbooks & MDX knowledge bases",
+    "Interactive OpenAPI / REST reference consoles with live Try-It playgrounds",
+    "Multi-language SDK quickstarts, webhook guides & schema property tables",
+    "Platform API telemetry, changelog hubs & developer portal dashboards"
+  ],
+  "keywords": [
+    "mint",
+    "docs",
+    "documentation",
+    "api-reference",
+    "rest-playground",
+    "sdk",
+    "developer-portal",
+    "emerald",
+    "drafting-sheet",
+    "blueprint",
+    "openapi",
+    "light",
+    "toc",
+    "docs-portal"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/DocsPortalShell.tsx",
+    "templates/ApiPlaygroundPanel.tsx",
+    "templates/CalloutCodeCard.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

@@ -1,0 +1,453 @@
+/* Haven — Hospitality & Stays — Design Tokens, Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Hospitality Marketplace Palette */
+  --hv-bg: #ffffff;
+  --hv-surface: #f7f7f7;
+  --hv-surface-strong: #f2f2f2;
+  --hv-ink: #222222;
+  --hv-body-secondary: #3f3f3f;
+  --hv-muted: #6a6a6a;
+  --hv-muted-soft: #929292;
+  --hv-dusk: #1f2937;
+  --hv-dusk-foreground: #ffffff;
+  --hv-dusk-muted: #cbd5e1;
+
+  /* Coral-Rose Primary Accent & Semantic Palette */
+  --hv-coral: #e63956;
+  --hv-coral-hover: #cc2945;
+  --hv-coral-text: #c42742;
+  --hv-coral-soft: #fde8ec;
+  --hv-coral-disabled: #f6b3bf;
+  --hv-danger: #c13515;
+  --hv-danger-hover: #a82b0f;
+  --hv-amber: #b45309;
+  --hv-teal: #0f766e;
+
+  /* Structural Hairlines */
+  --hv-hairline: #dddddd;
+  --hv-hairline-soft: #ebebeb;
+  --hv-border-strong: #c1c1c1;
+
+  /* Semantic Status Washes & Overlays */
+  --accent-wash: rgba(230, 57, 86, 0.10);
+  --success: #0f766e;
+  --success-wash: rgba(15, 118, 110, 0.10);
+  --success-border: rgba(15, 118, 110, 0.28);
+  --warning: #b45309;
+  --warning-wash: rgba(180, 83, 9, 0.12);
+  --warning-border: rgba(180, 83, 9, 0.30);
+  --destructive-wash: rgba(193, 53, 21, 0.10);
+  --destructive-border: rgba(193, 53, 21, 0.28);
+  --saved-foreground: #c42742;
+  --saved-wash: rgba(230, 57, 86, 0.10);
+  --saved-border: rgba(230, 57, 86, 0.30);
+
+  /* Architectural Stay Swatches & Photo Overlays (Zero Placeholder Media) */
+  --hv-swatch-1: radial-gradient(circle at 22% 18%, #3b4b63 0%, #1f2937 62%, #131a24 100%);
+  --hv-swatch-2: radial-gradient(circle at 75% 22%, #7c5c49 0%, #4b382c 60%, #2a1f19 100%);
+  --hv-swatch-3: radial-gradient(circle at 30% 25%, #2b5c5b 0%, #1b3d3e 62%, #112627 100%);
+  --hv-swatch-4: radial-gradient(circle at 68% 20%, #8a4b58 0%, #4c2732 60%, #28151c 100%);
+  --hv-overlay-scrim: rgba(15, 17, 21, 0.44);
+  --hv-overlay-scrim-hover: rgba(15, 17, 21, 0.66);
+  --hv-overlay-ink: #ffffff;
+  --topbar-bg: rgba(255, 255, 255, 0.92);
+  --backdrop: rgba(15, 17, 21, 0.48);
+
+  /* Restrained Single-Tier Marketplace Elevation */
+  --hv-shadow-card: 0 0 0 1px rgba(0, 0, 0, 0.02), 0 4px 14px rgba(0, 0, 0, 0.08);
+  --hv-shadow-pill: 0 1px 2px rgba(0, 0, 0, 0.06), 0 4px 12px rgba(0, 0, 0, 0.08);
+  --hv-shadow-float: 0 0 0 1px rgba(0, 0, 0, 0.03), 0 8px 24px rgba(0, 0, 0, 0.12);
+  --hv-focus-ring: 0 0 0 3px rgba(230, 57, 86, 0.28);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --bg: #ffffff;
+  --background: #ffffff;
+  --app-bg: #f7f7f7;
+  --foreground: #222222;
+  --surface: #f7f7f7;
+  --card: #ffffff;
+  --card-foreground: #222222;
+  --popover: #ffffff;
+  --popover-foreground: #222222;
+  --primary: #e63956;
+  --primary-foreground: #ffffff;
+  --secondary: #f2f2f2;
+  --secondary-foreground: #222222;
+  --ink: #222222;
+  --muted: #f2f2f2;
+  --muted-foreground: #6a6a6a;
+  --accent: #e63956;
+  --accent-foreground: #ffffff;
+  --highlight: #1f2937;
+  --highlight-foreground: #ffffff;
+  --danger: #c13515;
+  --destructive: #c13515;
+  --destructive-foreground: #ffffff;
+  --border: #dddddd;
+  --input: #dddddd;
+  --ring: #e63956;
+  --radius: 0.875rem;
+  --radius-btn: 0.5rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 9999px;
+
+  /* Typography Stacks */
+  --hv-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", system-ui, "Segoe UI", sans-serif);
+  --hv-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+  --font-sans: var(--hv-font-sans);
+  --font-mono: var(--hv-font-mono);
+  --font-display: var(--hv-font-sans);
+
+  /* Motion Curves & Durations */
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 400ms;
+  --ease-glide: cubic-bezier(0.2, 0, 0, 1);
+  --ease-spring: cubic-bezier(0.175, 0.885, 0.35, 1.1);
+  --ease-expand: cubic-bezier(0.1, 0.9, 0.2, 1);
+  --ease-out: var(--ease-glide);
+
+  /* Interactive States */
+  --focus-ring: #e63956;
+  --selection-bg: rgba(230, 57, 86, 0.20);
+  --disabled-opacity: 0.48;
+
+  /* Data Visualization (5-Series Hospitality Rate & Occupancy Palette) */
+  --chart-1: #e63956;
+  --chart-2: #1f2937;
+  --chart-3: #0f766e;
+  --chart-4: #d97706;
+  --chart-5: #7c3aed;
+  --chart-grid: rgba(34, 34, 34, 0.08);
+  --chart-axis: #6a6a6a;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f2f2f2;
+  --border-strong: #c1c1c1;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Dark Hospitality Marketplace Tokens */
+  --hv-bg: #0f1115;
+  --hv-surface: #181b22;
+  --hv-surface-strong: #222631;
+  --hv-ink: #f5f5f7;
+  --hv-body-secondary: #d1d5db;
+  --hv-muted: #9ca3af;
+  --hv-muted-soft: #6b7280;
+  --hv-dusk: #1f2937;
+  --hv-dusk-foreground: #f5f5f7;
+  --hv-dusk-muted: #cbd5e1;
+
+  --hv-coral: #ff5470;
+  --hv-coral-hover: #ff6b84;
+  --hv-coral-text: #ff6b84;
+  --hv-coral-soft: rgba(255, 84, 112, 0.16);
+  --hv-coral-disabled: rgba(255, 84, 112, 0.32);
+  --hv-danger: #fb7185;
+  --hv-danger-hover: #fda4af;
+  --hv-amber: #fbbf24;
+  --hv-teal: #2dd4bf;
+
+  --hv-hairline: rgba(245, 245, 247, 0.14);
+  --hv-hairline-soft: rgba(245, 245, 247, 0.08);
+  --hv-border-strong: rgba(245, 245, 247, 0.24);
+
+  /* Dark Status Washes & Overlays */
+  --accent-wash: rgba(255, 84, 112, 0.16);
+  --success: #2dd4bf;
+  --success-wash: rgba(45, 212, 191, 0.14);
+  --success-border: rgba(45, 212, 191, 0.32);
+  --warning: #fbbf24;
+  --warning-wash: rgba(251, 191, 36, 0.14);
+  --warning-border: rgba(251, 191, 36, 0.32);
+  --destructive-wash: rgba(251, 113, 133, 0.16);
+  --destructive-border: rgba(251, 113, 133, 0.34);
+  --saved-foreground: #ff6b84;
+  --saved-wash: rgba(255, 84, 112, 0.16);
+  --saved-border: rgba(255, 84, 112, 0.34);
+
+  --topbar-bg: rgba(15, 17, 21, 0.90);
+  --backdrop: rgba(6, 8, 12, 0.72);
+  --hv-shadow-card: 0 0 0 1px rgba(245, 245, 247, 0.06), 0 8px 24px rgba(0, 0, 0, 0.44);
+  --hv-shadow-pill: 0 2px 12px rgba(0, 0, 0, 0.48);
+  --hv-shadow-float: 0 0 0 1px rgba(245, 245, 247, 0.08), 0 12px 30px rgba(0, 0, 0, 0.56);
+  --hv-focus-ring: 0 0 0 3px rgba(255, 84, 112, 0.34);
+
+  /* Dark Semantic Bridge */
+  --bg: #0f1115;
+  --background: #0f1115;
+  --app-bg: #0b0d11;
+  --foreground: #f5f5f7;
+  --surface: #181b22;
+  --card: #181b22;
+  --card-foreground: #f5f5f7;
+  --popover: #222631;
+  --popover-foreground: #f5f5f7;
+  --primary: #ff5470;
+  --primary-foreground: #0f1115;
+  --secondary: #222631;
+  --secondary-foreground: #f5f5f7;
+  --ink: #f5f5f7;
+  --muted: #222631;
+  --muted-foreground: #9ca3af;
+  --accent: #ff5470;
+  --accent-foreground: #0f1115;
+  --highlight: #f5f5f7;
+  --highlight-foreground: #0f1115;
+  --danger: #fb7185;
+  --destructive: #fb7185;
+  --destructive-foreground: #0f1115;
+  --border: rgba(245, 245, 247, 0.14);
+  --input: rgba(245, 245, 247, 0.18);
+  --ring: #ff5470;
+  --focus-ring: #ff5470;
+  --selection-bg: rgba(255, 84, 112, 0.28);
+
+  /* Dark Data Visualization */
+  --chart-1: #ff5470;
+  --chart-2: #93c5fd;
+  --chart-3: #2dd4bf;
+  --chart-4: #fbbf24;
+  --chart-5: #c4b5fd;
+  --chart-grid: rgba(245, 245, 247, 0.10);
+  --chart-axis: #9ca3af;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #222631;
+  --border-strong: rgba(245, 245, 247, 0.24);
+  --disabled-opacity: 0.45;
+}
+
+.hv-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.hv-surface {
+  background-color: var(--surface);
+  border: 1px solid var(--hv-hairline-soft);
+  border-radius: var(--radius);
+}
+
+.hv-stay-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border-radius: var(--radius);
+  transition:
+    transform var(--duration-base) var(--ease-spring),
+    box-shadow var(--duration-base) var(--ease-glide);
+}
+
+.hv-stay-card:hover {
+  transform: translate3d(0, -3px, 0);
+}
+
+.hv-search-pill {
+  background-color: var(--card);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  box-shadow: var(--hv-shadow-pill);
+  border-radius: var(--radius-pill);
+  transition:
+    box-shadow var(--duration-base) var(--ease-expand),
+    border-color var(--duration-fast) var(--ease-glide);
+}
+
+.hv-search-pill:focus-within {
+  box-shadow: var(--hv-shadow-float);
+}
+
+.hv-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius-btn);
+  transition:
+    background-color var(--duration-fast) var(--ease-glide),
+    transform 180ms var(--ease-spring);
+}
+
+.hv-btn-primary:hover {
+  background-color: var(--hv-coral-hover);
+}
+
+.hv-btn-primary:active {
+  transform: scale(0.985);
+}
+
+.hv-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Compositor-Only Stay Card Reveal (No-JS Safe) */
+html.js-ready .hv-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-glide),
+    transform var(--duration-slow) var(--ease-glide);
+  transition-delay: var(--hv-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .hv-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Compositor-Only Keyframes */
+@keyframes hvCardReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hvHeartPop {
+  0% {
+    transform: scale(0.84);
+  }
+  55% {
+    transform: scale(1.22);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes hvGalleryFade {
+  from {
+    opacity: 0.45;
+    transform: scale(1.015);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes hvSheetGlide {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hvShimmer {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+  }
+  100% {
+    transform: translate3d(100%, 0, 0);
+  }
+}
+
+.hv-card-reveal {
+  animation: hvCardReveal var(--duration-slow) var(--ease-glide) both;
+}
+
+.hv-heart-pop {
+  animation: hvHeartPop 240ms var(--ease-spring);
+}
+
+.hv-gallery-fade {
+  animation: hvGalleryFade 260ms var(--ease-glide) both;
+}
+
+.hv-sheet-glide {
+  animation: hvSheetGlide var(--duration-base) var(--ease-expand) both;
+}
+
+.hv-shimmer-track {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--surface);
+  border-radius: var(--radius);
+}
+
+.hv-shimmer-track::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    var(--accent-wash) 0%,
+    transparent 72%
+  );
+  animation: hvShimmer 1.5s cubic-bezier(0, 0, 1, 1) infinite;
+}
+
+/* Pause ambient animations whenever container scrolls offscreen */
+[data-offscreen="true"] *,
+[data-offscreen="true"] *::before,
+[data-offscreen="true"] *::after {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .hv-reveal,
+  html.js-ready .hv-reveal.is-in,
+  .hv-reveal,
+  .hv-reveal.is-in,
+  .hv-stay-card,
+  .hv-search-pill,
+  .hv-btn-primary,
+  .hv-card-reveal,
+  .hv-heart-pop,
+  .hv-gallery-fade,
+  .hv-sheet-glide,
+  .hv-shimmer-track::after {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .hv-reveal,
+  .hv-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

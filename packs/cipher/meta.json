@@ -1,0 +1,115 @@
+{
+  "id": "cipher",
+  "name": "Cipher — Developer API Craft",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-api",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "radius": "0.5rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/cipher-hero.webp"
+  },
+  "tagline": "Pitch-black developer API platform pairing high-contrast editorial serif headlines with metallic silver sheen.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#000000",
+    "surface": "#0a0a0c",
+    "ink": "#f0f0f0",
+    "accent": "#ffffff",
+    "highlight": "#38bdf8"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Newsreader"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables reveal transforms, metallic sheen sweeps, and ambient telemetry pulses",
+    "keyboardNav": "Esc closes overlays, focus trap in mobile drawer, Cmd/Ctrl+K opens command palette, focus-visible cyan rings"
+  },
+  "motionProfile": [
+    "metallic-sheen-sweep",
+    "api-stream-reveal",
+    "pill-hover-glow",
+    "panel-drawer-snap",
+    "telemetry-pulse"
+  ],
+  "recommendedFor": [
+    "Developer APIs, transactional email & webhook infrastructure",
+    "Dark-mode SDK docs & interactive API playgrounds",
+    "CLI, observability & backend-as-a-service consoles"
+  ],
+  "keywords": [
+    "cipher",
+    "api",
+    "developer",
+    "dark",
+    "black",
+    "obsidian",
+    "serif",
+    "sdk",
+    "webhooks",
+    "email",
+    "console",
+    "telemetry",
+    "devtools"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ApiConsoleShell.tsx",
+    "templates/SdkEmailTester.tsx",
+    "templates/WebhookDeliveryTable.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

@@ -1,0 +1,458 @@
+/* Erpgrid — Enterprise Suite — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Warm Neutral Application-Frame Ladder (Default Light) */
+  --ep-bg: #f8f7f5;
+  --ep-app-bg: #f1efec;
+  --ep-surface: #ffffff;
+  --ep-surface-raised: #ffffff;
+  --ep-surface-hover: #f4f2ef;
+  --ep-surface-active: #ebe8e3;
+  --ep-panel-inset: #f3f1ee;
+  --ep-chrome-bar: #ffffff;
+
+  /* Charcoal Ink Hierarchy & Primary Control Register */
+  --ep-charcoal: #1a1918;
+  --ep-charcoal-hover: #2f2d2b;
+  --ep-charcoal-ink: #ffffff;
+  --ep-ink: #1a1918;
+  --ep-ink-secondary: #3f3d3a;
+  --ep-muted: #57534e;
+  --ep-faint: #78716c;
+
+  /* Flat Enterprise Cobalt Primary & Sparse Crimson Exception Signal */
+  --ep-cobalt: #0a6ed1;
+  --ep-cobalt-hover: #0856a6;
+  --ep-cobalt-deep: #063d7a;
+  --ep-cobalt-ink: #ffffff;
+  --ep-cobalt-wash: rgba(10, 110, 209, 0.09);
+  --ep-cobalt-border: rgba(10, 110, 209, 0.34);
+
+  --ep-crimson: #c73828;
+  --ep-crimson-ink: #ffffff;
+  --ep-crimson-wash: rgba(199, 56, 40, 0.09);
+  --ep-crimson-border: rgba(199, 56, 40, 0.36);
+
+  --ep-success: #157347;
+  --ep-success-wash: rgba(21, 115, 71, 0.09);
+  --ep-success-border: rgba(21, 115, 71, 0.34);
+
+  --ep-warning: #9a5b00;
+  --ep-warning-wash: rgba(154, 91, 0, 0.10);
+  --ep-warning-border: rgba(154, 91, 0, 0.36);
+
+  --ep-neutral-wash: rgba(26, 25, 24, 0.06);
+  --ep-neutral-border: rgba(26, 25, 24, 0.22);
+
+  /* Crisp Warm Stone Borders & Specular Frame Lighting */
+  --ep-border: #e2ded8;
+  --ep-border-strong: #cbc5bc;
+  --ep-border-subtle: #edeae4;
+  --ep-backdrop: rgba(26, 25, 24, 0.56);
+  --ep-shadow-frame: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 1px 2px rgba(26, 25, 24, 0.06), 0 8px 22px rgba(26, 25, 24, 0.04);
+  --ep-shadow-drawer: -12px 0 34px rgba(26, 25, 24, 0.14);
+  --ep-code-bg: #1a1918;
+  --ep-code-fg: #f4f3f1;
+  --ep-code-border: #32302d;
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #f8f7f5;
+  --app-bg: #f1efec;
+  --foreground: #1a1918;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #1a1918;
+  --popover: #ffffff;
+  --popover-foreground: #1a1918;
+  --primary: #0a6ed1;
+  --primary-foreground: #ffffff;
+  --secondary: #1a1918;
+  --secondary-foreground: #ffffff;
+  --muted: #f1efec;
+  --muted-foreground: #57534e;
+  --accent: #0a6ed1;
+  --accent-foreground: #ffffff;
+  --highlight: #c73828;
+  --highlight-foreground: #ffffff;
+  --success: #157347;
+  --warning: #9a5b00;
+  --destructive: #c73828;
+  --destructive-foreground: #ffffff;
+  --border: #e2ded8;
+  --border-strong: var(--ep-border-strong);
+  --border-subtle: var(--ep-border-subtle);
+  --input: #cbc5bc;
+  --ring: #0a6ed1;
+
+  /* Disciplined 0.25rem (4px) Enterprise Frame Radii */
+  --radius: 0.25rem;
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+
+  /* Typography */
+  --ep-font-display: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --ep-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --ep-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--ep-font-display);
+  --font-sans: var(--ep-font-sans);
+  --font-mono: var(--ep-font-mono);
+
+  /* Crisp Enterprise Application-Frame Motion Physics */
+  --duration-fast: 130ms;
+  --duration-base: 210ms;
+  --duration-slow: 340ms;
+  --ease-frame: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-steady: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* Interactive States */
+  --focus-ring: #0a6ed1;
+  --selection-bg: rgba(10, 110, 209, 0.16);
+  --disabled-opacity: 0.46;
+
+  /* 5-Series Enterprise Finance & Supply Data Palette */
+  --chart-1: #0a6ed1;
+  --chart-2: #1a1918;
+  --chart-3: #157347;
+  --chart-4: #9a5b00;
+  --chart-5: #c73828;
+  --chart-grid: rgba(26, 25, 24, 0.09);
+  --chart-axis: #57534e;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f1efec;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --ep-bg: #121211;
+  --ep-app-bg: #0c0c0b;
+  --ep-surface: #1c1b1a;
+  --ep-surface-raised: #242321;
+  --ep-surface-hover: #2a2826;
+  --ep-surface-active: #33312e;
+  --ep-panel-inset: #161514;
+  --ep-chrome-bar: #161514;
+
+  --ep-charcoal: #f4f3f1;
+  --ep-charcoal-hover: #e5e2dd;
+  --ep-charcoal-ink: #121211;
+  --ep-ink: #f4f3f1;
+  --ep-ink-secondary: #d6d3ce;
+  --ep-muted: #a8a29e;
+  --ep-faint: #78716c;
+
+  --ep-cobalt: #60a5fa;
+  --ep-cobalt-hover: #93c5fd;
+  --ep-cobalt-deep: #1e3a8a;
+  --ep-cobalt-ink: #121211;
+  --ep-cobalt-wash: rgba(96, 165, 250, 0.14);
+  --ep-cobalt-border: rgba(96, 165, 250, 0.40);
+
+  --ep-crimson: #f87171;
+  --ep-crimson-ink: #121211;
+  --ep-crimson-wash: rgba(248, 113, 113, 0.15);
+  --ep-crimson-border: rgba(248, 113, 113, 0.42);
+
+  --ep-success: #4ade80;
+  --ep-success-wash: rgba(74, 222, 128, 0.14);
+  --ep-success-border: rgba(74, 222, 128, 0.38);
+
+  --ep-warning: #fbbf24;
+  --ep-warning-wash: rgba(251, 191, 36, 0.14);
+  --ep-warning-border: rgba(251, 191, 36, 0.40);
+
+  --ep-neutral-wash: rgba(244, 243, 241, 0.08);
+  --ep-neutral-border: rgba(244, 243, 241, 0.22);
+
+  --ep-border: #2e2c29;
+  --ep-border-strong: #44413c;
+  --ep-border-subtle: #23211f;
+  --ep-backdrop: rgba(6, 6, 5, 0.76);
+  --ep-shadow-frame: 0 1px 0 rgba(255, 255, 255, 0.08) inset, 0 10px 26px rgba(0, 0, 0, 0.38);
+  --ep-shadow-drawer: -12px 0 42px rgba(0, 0, 0, 0.56);
+  --ep-code-bg: #0c0c0b;
+  --ep-code-fg: #f4f3f1;
+  --ep-code-border: #2e2c29;
+
+  --background: #121211;
+  --app-bg: #0c0c0b;
+  --foreground: #f4f3f1;
+  --surface: #1c1b1a;
+  --card: #1c1b1a;
+  --card-foreground: #f4f3f1;
+  --popover: #242321;
+  --popover-foreground: #f4f3f1;
+  --primary: #60a5fa;
+  --primary-foreground: #121211;
+  --secondary: #f4f3f1;
+  --secondary-foreground: #121211;
+  --muted: #242321;
+  --muted-foreground: #a8a29e;
+  --accent: #60a5fa;
+  --accent-foreground: #121211;
+  --highlight: #f87171;
+  --highlight-foreground: #121211;
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --destructive: #f87171;
+  --destructive-foreground: #121211;
+  --border: #2e2c29;
+  --border-strong: var(--ep-border-strong);
+  --border-subtle: var(--ep-border-subtle);
+  --input: #44413c;
+  --ring: #60a5fa;
+
+  --focus-ring: #60a5fa;
+  --selection-bg: rgba(96, 165, 250, 0.24);
+
+  --chart-1: #60a5fa;
+  --chart-2: #d6d3ce;
+  --chart-3: #4ade80;
+  --chart-4: #fbbf24;
+  --chart-5: #f87171;
+  --chart-grid: rgba(244, 243, 241, 0.10);
+  --chart-axis: #a8a29e;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #242321;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Application-Frame Shell Helpers */
+.ep-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--ep-font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.ep-mono {
+  font-family: var(--ep-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.ep-frame {
+  background-color: var(--surface);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--ep-shadow-frame);
+}
+
+.ep-btn-charcoal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--ep-charcoal);
+  background-color: var(--ep-charcoal);
+  color: var(--ep-charcoal-ink);
+  font-weight: 500;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.ep-btn-charcoal:hover:not(:disabled) {
+  background-color: var(--ep-charcoal-hover);
+  border-color: var(--ep-charcoal-hover);
+}
+
+.ep-btn-cobalt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--ep-cobalt);
+  background-color: var(--ep-cobalt);
+  color: var(--ep-cobalt-ink);
+  font-weight: 500;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.ep-btn-cobalt:hover:not(:disabled) {
+  background-color: var(--ep-cobalt-hover);
+  border-color: var(--ep-cobalt-hover);
+}
+
+.ep-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface);
+  color: var(--foreground);
+  font-weight: 500;
+  transition:
+    border-color var(--duration-fast) var(--ease-snappy),
+    color var(--duration-fast) var(--ease-snappy),
+    background-color var(--duration-fast) var(--ease-snappy);
+}
+
+.ep-btn-outline:hover:not(:disabled) {
+  border-color: var(--ep-cobalt);
+  color: var(--ep-cobalt);
+}
+
+/* Registered Enterprise Frame Motion Keyframes */
+@keyframes epFramePanelSnap {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes epRowFocusGlide {
+  from {
+    background-color: var(--ep-cobalt-wash);
+  }
+  to {
+    background-color: transparent;
+  }
+}
+
+@keyframes epKpiTileSettle {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 5px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes epTabBarShift {
+  from {
+    transform: scaleX(0.35);
+    opacity: 0.6;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes epDrawerSteadyOpen {
+  from {
+    opacity: 0;
+    transform: translate3d(20px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes epTelemetryPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.ep-panel-snap {
+  animation: epFramePanelSnap var(--duration-base) var(--ease-frame) both;
+}
+
+.ep-kpi-settle {
+  animation: epKpiTileSettle var(--duration-base) var(--ease-frame) both;
+}
+
+.ep-drawer-open {
+  animation: epDrawerSteadyOpen var(--duration-base) var(--ease-steady) both;
+}
+
+.ep-live-dot {
+  animation: epTelemetryPulse 2.4s ease-in-out infinite;
+}
+
+/* Progressive-Enhancement Scroll Reveal (Visible Without JS) */
+.ep-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .ep-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-frame) var(--reveal-delay, 0ms),
+    transform var(--duration-slow) var(--ease-frame) var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.js-ready .ep-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+/* Offscreen Animation Pause */
+[data-offscreen="true"] .ep-live-dot {
+  animation-play-state: paused !important;
+}
+
+/* No-JS Visibility Guarantee */
+@media (scripting: none) {
+  .ep-reveal,
+  .js-ready .ep-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .ep-reveal,
+  .js-ready .ep-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Forced Colors / High Contrast Support */
+@media (forced-colors: active) {
+  .ep-frame,
+  .ep-btn-charcoal,
+  .ep-btn-cobalt,
+  .ep-btn-outline {
+    border: 1px solid CanvasText;
+    forced-color-adjust: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

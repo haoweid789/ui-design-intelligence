@@ -1,0 +1,517 @@
+/* Modelhub — Open ML Registry — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Pure-White Hub Palette (Default Light) */
+  --mh-bg: #ffffff;
+  --mh-surface: #f7f8fa;
+  --mh-surface-raised: #f1f3f6;
+  --mh-surface-hover: #eceff3;
+  --mh-surface-active: #e5e7eb;
+  --mh-ink: #111827;
+  --mh-ink-secondary: #374151;
+  --mh-muted: #4b5563;
+  --mh-faint: #6b7280;
+
+  /* Inverted Hero & CLI Code Well Surfaces */
+  --mh-night: #0b0f19;
+  --mh-night-surface: #141926;
+  --mh-night-ink: #f3f4f6;
+  --mh-night-muted: #9ca3af;
+  --mh-night-border: rgba(255, 255, 255, 0.12);
+
+  /* Action Jet Ink, Warm Amber Registry Accent & Semantic Signals */
+  --mh-action: #111827;
+  --mh-action-hover: #1f2937;
+  --mh-action-ink: #ffffff;
+  --mh-amber: #d97706;
+  --mh-amber-hover: #b45309;
+  --mh-amber-ink: #92400e;
+  --mh-amber-on-solid: #111827;
+  --mh-blue: #1d4ed8;
+  --mh-emerald: #047857;
+  --mh-violet: #6d28d9;
+  --mh-rose: #be123c;
+
+  /* Tinted Category & Verification Washes */
+  --accent-wash: #fffbeb;
+  --accent-border: rgba(217, 119, 6, 0.34);
+  --blue-wash: #eff6ff;
+  --blue-border: rgba(29, 78, 216, 0.24);
+  --success: #047857;
+  --success-wash: #ecfdf5;
+  --success-border: rgba(4, 120, 87, 0.26);
+  --violet-wash: #f5f3ff;
+  --violet-border: rgba(109, 40, 217, 0.24);
+  --warning: #d97706;
+  --warning-wash: #fffbeb;
+  --warning-border: rgba(217, 119, 6, 0.34);
+  --destructive-wash: #fff1f2;
+  --destructive-border: rgba(190, 18, 60, 0.28);
+
+  /* Crisp 1px Hairlines & Restrained Elevation */
+  --mh-border: #e5e7eb;
+  --mh-border-strong: #d1d5db;
+  --mh-topbar-bg: rgba(255, 255, 255, 0.92);
+  --backdrop: rgba(17, 24, 39, 0.48);
+  --mh-shadow-card: 0 1px 2px rgba(17, 24, 39, 0.05);
+  --mh-shadow-elevated: 0 4px 12px rgba(17, 24, 39, 0.07), 0 1px 2px rgba(17, 24, 39, 0.05);
+  --mh-shadow-palette: 0 20px 48px rgba(17, 24, 39, 0.16), 0 0 0 1px rgba(17, 24, 39, 0.08);
+  --mh-shadow-inset: inset 0 1px 2px rgba(17, 24, 39, 0.05);
+  --mh-header-sheen: linear-gradient(180deg, #f7f8fa 0%, #ffffff 100%);
+  --mh-focus-glow: 0 0 0 2px #ffffff, 0 0 0 4px #d97706;
+
+  /* shadcn/ui & Tailwind CSS v4 Semantic Token Bridge */
+  --background: #ffffff;
+  --app-bg: #f7f8fa;
+  --foreground: #111827;
+  --surface: #f7f8fa;
+  --card: #ffffff;
+  --card-foreground: #111827;
+  --popover: #ffffff;
+  --popover-foreground: #111827;
+  --primary: #111827;
+  --primary-foreground: #ffffff;
+  --secondary: #f7f8fa;
+  --secondary-foreground: #111827;
+  --muted: #f1f3f6;
+  --muted-foreground: #4b5563;
+  --accent: #d97706;
+  --accent-foreground: #111827;
+  --highlight: #111827;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #e5e7eb;
+  --input: #d1d5db;
+  --ring: #d97706;
+
+  /* Developer-Dense Rounded Geometry (0.375rem Default) */
+  --radius: 0.375rem;
+  --radius-xs: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --mh-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --mh-font-mono: var(--font-ibm-plex-mono, "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-sans: var(--mh-font-sans);
+  --font-mono: var(--mh-font-mono);
+  --font-display: var(--mh-font-sans);
+
+  /* Empirically Calibrated Motion Durations & Easing */
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 360ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-snap: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-crisp: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Interactive States */
+  --focus-ring: #d97706;
+  --selection-bg: rgba(217, 119, 6, 0.18);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Registry & Evaluation Data Visualization Palette */
+  --chart-1: #d97706;
+  --chart-2: #1d4ed8;
+  --chart-3: #047857;
+  --chart-4: #6d28d9;
+  --chart-5: #be123c;
+  --chart-grid: rgba(17, 24, 39, 0.08);
+  --chart-axis: #4b5563;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f1f3f6;
+  --border-strong: #d1d5db;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Night Registry Surface Ladder */
+  --mh-bg: #0c0e12;
+  --mh-surface: #141820;
+  --mh-surface-raised: #1a202b;
+  --mh-surface-hover: #202735;
+  --mh-surface-active: #273041;
+  --mh-ink: #f3f4f6;
+  --mh-ink-secondary: #d1d5db;
+  --mh-muted: #9ca3af;
+  --mh-faint: #6b7280;
+
+  /* Deep Code Well & Hero Anchor in Dark Mode */
+  --mh-night: #080a0d;
+  --mh-night-surface: #11151d;
+  --mh-night-ink: #f3f4f6;
+  --mh-night-muted: #9ca3af;
+  --mh-night-border: rgba(255, 255, 255, 0.10);
+
+  /* Dark Action Pills & Warm Luminous Amber */
+  --mh-action: #f3f4f6;
+  --mh-action-hover: #ffffff;
+  --mh-action-ink: #0c0e12;
+  --mh-amber: #f59e0b;
+  --mh-amber-hover: #fbbf24;
+  --mh-amber-ink: #f59e0b;
+  --mh-amber-on-solid: #0c0e12;
+  --mh-blue: #60a5fa;
+  --mh-emerald: #34d399;
+  --mh-violet: #a78bfa;
+  --mh-rose: #fb7185;
+
+  /* Dark Tinted Category Washes */
+  --accent-wash: rgba(245, 158, 11, 0.14);
+  --accent-border: rgba(245, 158, 11, 0.36);
+  --blue-wash: rgba(96, 165, 250, 0.14);
+  --blue-border: rgba(96, 165, 250, 0.34);
+  --success: #34d399;
+  --success-wash: rgba(52, 211, 153, 0.13);
+  --success-border: rgba(52, 211, 153, 0.34);
+  --violet-wash: rgba(167, 139, 250, 0.14);
+  --violet-border: rgba(167, 139, 250, 0.34);
+  --warning: #f59e0b;
+  --warning-wash: rgba(245, 158, 11, 0.14);
+  --warning-border: rgba(245, 158, 11, 0.36);
+  --destructive-wash: rgba(244, 63, 94, 0.15);
+  --destructive-border: rgba(244, 63, 94, 0.36);
+
+  /* Dark Hairlines & Grounded Shadows */
+  --mh-border: rgba(255, 255, 255, 0.10);
+  --mh-border-strong: rgba(255, 255, 255, 0.18);
+  --mh-topbar-bg: rgba(12, 14, 18, 0.90);
+  --backdrop: rgba(4, 6, 10, 0.72);
+  --mh-shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 4px 12px rgba(0, 0, 0, 0.35);
+  --mh-shadow-elevated: 0 10px 28px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --mh-shadow-palette: 0 24px 60px rgba(0, 0, 0, 0.68), 0 0 0 1px rgba(255, 255, 255, 0.12);
+  --mh-shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.45);
+  --mh-header-sheen: linear-gradient(180deg, #141820 0%, #0c0e12 100%);
+  --mh-focus-glow: 0 0 0 2px #0c0e12, 0 0 0 4px #f59e0b;
+
+  /* Dark Semantic Bridge */
+  --background: #0c0e12;
+  --app-bg: #080a0d;
+  --foreground: #f3f4f6;
+  --surface: #141820;
+  --card: #141820;
+  --card-foreground: #f3f4f6;
+  --popover: #1a202b;
+  --popover-foreground: #f3f4f6;
+  --primary: #f3f4f6;
+  --primary-foreground: #0c0e12;
+  --secondary: #1a202b;
+  --secondary-foreground: #f3f4f6;
+  --muted: #1a202b;
+  --muted-foreground: #9ca3af;
+  --accent: #f59e0b;
+  --accent-foreground: #0c0e12;
+  --highlight: #f3f4f6;
+  --destructive: #f43f5e;
+  --destructive-foreground: #0c0e12;
+  --border: rgba(255, 255, 255, 0.10);
+  --input: rgba(255, 255, 255, 0.18);
+  --ring: #f59e0b;
+
+  /* Dark Interactive States */
+  --focus-ring: #f59e0b;
+  --selection-bg: rgba(245, 158, 11, 0.28);
+
+  /* Dark 5-Series Registry Data Visualization Palette */
+  --chart-1: #f59e0b;
+  --chart-2: #60a5fa;
+  --chart-3: #34d399;
+  --chart-4: #a78bfa;
+  --chart-5: #fb7185;
+  --chart-grid: rgba(255, 255, 255, 0.08);
+  --chart-axis: #9ca3af;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1a202b;
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --disabled-opacity: 0.45;
+}
+
+/* Base Registry Surface & Typography Utilities */
+.mh-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.mh-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.mh-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--mh-shadow-card);
+}
+
+.mh-surface-header {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.mh-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    transform var(--duration-fast) var(--ease-standard);
+}
+
+.mh-btn-primary:hover {
+  background-color: var(--mh-action-hover);
+}
+
+.mh-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.mh-btn-amber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius);
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    transform var(--duration-fast) var(--ease-standard);
+}
+
+.mh-btn-amber:hover {
+  background-color: var(--mh-amber-hover);
+}
+
+.mh-btn-amber:active {
+  transform: scale(0.98);
+}
+
+.mh-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius);
+  background-color: var(--card);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  font-weight: 500;
+  transition:
+    background-color var(--duration-fast) var(--ease-snap),
+    border-color var(--duration-fast) var(--ease-snap);
+}
+
+.mh-btn-secondary:hover {
+  background-color: var(--mh-surface-hover);
+  border-color: var(--mh-border-strong);
+}
+
+/* Gliding Registry Tab Rail */
+.mh-tab {
+  position: relative;
+  transition:
+    color var(--duration-fast) var(--ease-snap),
+    background-color var(--duration-fast) var(--ease-snap);
+}
+
+.mh-tab[data-active="true"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background-color: var(--accent);
+  transform-origin: left center;
+  animation: mhTabRailSlide 180ms var(--ease-standard) both;
+}
+
+/* Progressive Scroll Reveal (No-JS Safe) */
+html.js-ready .mh-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--mh-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .mh-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Compositor-Only Keyframes (5 Registered Motion Profiles + Skeleton) */
+@keyframes mhRepoRowHighlight {
+  from {
+    opacity: 0.65;
+    transform: translate3d(-4px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes mhTokenCounterTick {
+  0% {
+    opacity: 0.5;
+    transform: translate3d(0, 4px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes mhTabRailSlide {
+  from {
+    opacity: 0.4;
+    transform: scaleX(0.32);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes mhBadgeSnapIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -4px, 0) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes mhTerminalPullFade {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes mhSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.mh-repo-row-enter {
+  animation: mhRepoRowHighlight 200ms var(--ease-standard) both;
+}
+
+.mh-counter-tick {
+  animation: mhTokenCounterTick 160ms var(--ease-out) both;
+}
+
+.mh-badge-snap {
+  animation: mhBadgeSnapIn 150ms var(--ease-crisp) both;
+}
+
+.mh-terminal-fade {
+  animation: mhTerminalPullFade var(--duration-base) var(--ease-standard) both;
+}
+
+.mh-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius-xs);
+  animation: mhSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+.mh-stream-pulse {
+  animation: mhSkeletonPulse 1.2s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations Whenever Container Scrolls Offscreen */
+[data-offscreen="true"] .mh-skeleton,
+[data-offscreen="true"] .mh-stream-pulse,
+.mh-skeleton[data-offscreen="true"],
+.mh-stream-pulse[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .mh-reveal,
+  html.js-ready .mh-reveal.is-in,
+  .mh-reveal,
+  .mh-reveal.is-in,
+  .mh-btn-primary,
+  .mh-btn-amber,
+  .mh-btn-secondary,
+  .mh-tab,
+  .mh-tab[data-active="true"]::after,
+  .mh-repo-row-enter,
+  .mh-counter-tick,
+  .mh-badge-snap,
+  .mh-terminal-fade,
+  .mh-skeleton,
+  .mh-stream-pulse {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .mh-reveal,
+  .mh-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

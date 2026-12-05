@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Beacon — Glass Launcher",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#f8f8fa", "Dark": "#07080a" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f1f2f5", "Dark": "#0b0c10" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#111215" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#111215", "Dark": "#ffffff" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#52525b", "Dark": "#a1a1aa" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#e11d48", "Dark": "#ff6363" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#0284c7", "Dark": "#58a6ff" } },
+    { "name": "color/mint", "type": "COLOR", "valuesByMode": { "Light": "#059669", "Dark": "#59d499" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#d97706", "Dark": "#f59e0b" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#dc2626", "Dark": "#ff6363" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#e11d48", "Dark": "#ff6363" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#0284c7", "Dark": "#58a6ff" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#059669", "Dark": "#59d499" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#d97706", "Dark": "#f59e0b" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#7c3aed", "Dark": "#a78bfa" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 12, "Dark": 12 } },
+    { "name": "radius/launcher", "type": "FLOAT", "valuesByMode": { "Light": 14, "Dark": 14 } }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "modelhub",
+  "name": "Modelhub — Open ML Registry",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ai-registry",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.375rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/modelhub-hero.webp"
+  },
+  "tagline": "Developer-dense open-weight ML model hub with IBM Plex Mono repo slugs, crisp white cards, warm amber tags, and live inference playground.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f7f8fa",
+    "ink": "#111827",
+    "accent": "#d97706",
+    "highlight": "#111827"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "IBM Plex Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (17.74:1 AAA #111827 on #ffffff; 5.57:1 AA #111827 on #d97706 light; 8.99:1 AAA #0c0e12 on #f59e0b dark)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables row slide, counter tick, tab rail glide, badge snap, and terminal pull animations while keeping all content visible",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K registry palette with ArrowUp/ArrowDown/Enter and nested Escape, keyboard-navigable tabs and filter chips, 2px warm amber focus rings"
+  },
+  "motionProfile": [
+    "repo-row-highlight",
+    "token-counter-tick",
+    "tab-rail-slide",
+    "badge-snap-in",
+    "terminal-pull-fade"
+  ],
+  "recommendedFor": [
+    "Open-weight ML model registries, checkpoints & safetensors hubs",
+    "Dataset catalogs, evaluation leaderboards & quantization indices",
+    "Local model runner CLI portals & live inference sandboxes",
+    "AI compute hardware pricing, API docs & model deployment consoles"
+  ],
+  "keywords": [
+    "modelhub",
+    "ml-registry",
+    "ai-registry",
+    "open-weights",
+    "inference",
+    "playground",
+    "datasets",
+    "quantization",
+    "cli",
+    "checkpoints",
+    "amber",
+    "light",
+    "mono",
+    "developer-tools"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/RegistryHubShell.tsx",
+    "templates/ModelCardTable.tsx",
+    "templates/InferenceSandboxPanel.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

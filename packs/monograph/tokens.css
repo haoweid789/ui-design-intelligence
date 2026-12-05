@@ -1,0 +1,505 @@
+/* Monograph — Plain-Text DB — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Plain-Text Engineering Manual Palette (Default Light) */
+  --mg-bg: #ffffff;
+  --mg-app-bg: #fafaf9;
+  --mg-surface: #f5f5f4;
+  --mg-surface-raised: #ffffff;
+  --mg-surface-hover: #ececea;
+  --mg-surface-active: #e4e4e0;
+  --mg-panel-inset: #f0f0ed;
+  --mg-code-bg: #f5f5f4;
+  --mg-code-foreground: #111111;
+  --mg-code-border: #404040;
+
+  /* High-Contrast Pure Ink Hierarchy */
+  --mg-ink: #111111;
+  --mg-ink-secondary: #2e2e2c;
+  --mg-muted: #52524e;
+  --mg-faint: #73736e;
+
+  /* Restrained Burnt-Orange Action, Manual Link Blue & Semantic Signals */
+  --mg-orange: #c2410c;
+  --mg-orange-hover: #9a3412;
+  --mg-orange-ink: #ffffff;
+  --mg-link: #0b5cad;
+  --mg-link-soft: #e6f2ff;
+  --mg-announcement: #facc15;
+  --mg-announcement-ink: #111111;
+  --mg-mark-bg: #fef08a;
+  --mg-mark-ink: #111111;
+  --mg-emerald: #15692b;
+  --mg-amber: #9a5800;
+  --mg-crimson: #b91c1c;
+  --mg-slate: #3f3f46;
+
+  /* Semantic Washes & Crisp Rule Borders */
+  --mg-orange-wash: rgba(194, 65, 12, 0.10);
+  --mg-orange-border: rgba(194, 65, 12, 0.42);
+  --mg-link-wash: rgba(11, 92, 173, 0.10);
+  --mg-link-border: rgba(11, 92, 173, 0.36);
+  --mg-emerald-wash: rgba(21, 105, 43, 0.10);
+  --mg-emerald-border: rgba(21, 105, 43, 0.38);
+  --mg-amber-wash: rgba(154, 88, 0, 0.10);
+  --mg-amber-border: rgba(154, 88, 0, 0.38);
+  --mg-crimson-wash: rgba(185, 28, 28, 0.10);
+  --mg-crimson-border: rgba(185, 28, 28, 0.40);
+
+  /* 1px Plain-Text Box Rules & Hairlines (Zero Soft Shadows) */
+  --mg-border: #d4d4d0;
+  --mg-rule: #404040;
+  --mg-rule-strong: #111111;
+  --mg-hairline: #b8b8b2;
+  --backdrop: rgba(17, 17, 17, 0.48);
+  --mg-shadow-panel: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 1px 0 rgba(17, 17, 17, 0.08);
+  --mg-shadow-drawer: 4px 4px 0 rgba(17, 17, 17, 0.12);
+  --mg-double-frame: inset 0 0 0 1px #111111, inset 0 0 0 3px #f5f5f4, inset 0 0 0 4px #111111;
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #ffffff;
+  --app-bg: #fafaf9;
+  --foreground: #111111;
+  --surface: #f5f5f4;
+  --card: #ffffff;
+  --card-foreground: #111111;
+  --popover: #ffffff;
+  --popover-foreground: #111111;
+  --primary: #c2410c;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f5f4;
+  --secondary-foreground: #111111;
+  --muted: #f0f0ed;
+  --muted-foreground: #52524e;
+  --accent: #c2410c;
+  --accent-foreground: #ffffff;
+  --highlight: #111111;
+  --highlight-foreground: #ffffff;
+  --success: #15692b;
+  --warning: #9a5800;
+  --destructive: #b91c1c;
+  --destructive-foreground: #ffffff;
+  --border: #d4d4d0;
+  --input: #404040;
+  --ring: #c2410c;
+
+  /* Strict 0px Sharp Geometry */
+  --radius: 0px;
+  --radius-none: 0px;
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+
+  /* Unified Monospace Typography */
+  --mg-font-mono: var(--font-ibm-plex-mono, "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  --font-display: var(--mg-font-mono);
+  --font-sans: var(--mg-font-mono);
+  --font-mono: var(--mg-font-mono);
+
+  /* Crisp Mechanical Manual Motion Physics */
+  --duration-fast: 110ms;
+  --duration-base: 180ms;
+  --duration-slow: 300ms;
+  --ease-out: cubic-bezier(0.2, 0.9, 0.25, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-step: steps(2, end);
+
+  /* Interactive States */
+  --focus-ring: #c2410c;
+  --selection-bg: #fef08a;
+  --disabled-opacity: 0.45;
+
+  /* 5-Series Colorblind-Safe Database Telemetry Palette */
+  --chart-1: #c2410c;
+  --chart-2: #0b5cad;
+  --chart-3: #15692b;
+  --chart-4: #9a5800;
+  --chart-5: #3f3f46;
+  --chart-grid: rgba(17, 17, 17, 0.14);
+  --chart-axis: #52524e;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f0f0ed;
+  --border-strong: #404040;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Dark Terminal Manual Companion Surfaces */
+  --mg-bg: #101010;
+  --mg-app-bg: #0b0b0b;
+  --mg-surface: #191919;
+  --mg-surface-raised: #212121;
+  --mg-surface-hover: #262626;
+  --mg-surface-active: #2e2e2d;
+  --mg-panel-inset: #141414;
+  --mg-code-bg: #141414;
+  --mg-code-foreground: #f0f0ee;
+  --mg-code-border: #3d3d3a;
+
+  /* Warm Alabaster Terminal Ink */
+  --mg-ink: #f0f0ee;
+  --mg-ink-secondary: #d6d6d2;
+  --mg-muted: #a3a39e;
+  --mg-faint: #7a7a75;
+
+  /* Accessible Warm Orange Accent (#fb923c with #101010 ink = 8.88:1 AAA) */
+  --mg-orange: #fb923c;
+  --mg-orange-hover: #fdba74;
+  --mg-orange-ink: #101010;
+  --mg-link: #60a5fa;
+  --mg-link-soft: rgba(96, 165, 250, 0.14);
+  --mg-announcement: #facc15;
+  --mg-announcement-ink: #101010;
+  --mg-mark-bg: rgba(250, 204, 21, 0.24);
+  --mg-mark-ink: #fef08a;
+  --mg-emerald: #4ade80;
+  --mg-amber: #facc15;
+  --mg-crimson: #f87171;
+  --mg-slate: #a1a1aa;
+
+  /* Dark Semantic Washes */
+  --mg-orange-wash: rgba(251, 146, 60, 0.14);
+  --mg-orange-border: rgba(251, 146, 60, 0.45);
+  --mg-link-wash: rgba(96, 165, 250, 0.14);
+  --mg-link-border: rgba(96, 165, 250, 0.42);
+  --mg-emerald-wash: rgba(74, 222, 128, 0.14);
+  --mg-emerald-border: rgba(74, 222, 128, 0.40);
+  --mg-amber-wash: rgba(250, 204, 21, 0.14);
+  --mg-amber-border: rgba(250, 204, 21, 0.40);
+  --mg-crimson-wash: rgba(248, 113, 113, 0.15);
+  --mg-crimson-border: rgba(248, 113, 113, 0.42);
+
+  /* Dark 1px Box Rules */
+  --mg-border: #2e2e2c;
+  --mg-rule: #5c5c58;
+  --mg-rule-strong: #f0f0ee;
+  --mg-hairline: #3d3d3a;
+  --backdrop: rgba(0, 0, 0, 0.72);
+  --mg-shadow-panel: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 1px 0 rgba(0, 0, 0, 0.6);
+  --mg-shadow-drawer: 4px 4px 0 rgba(0, 0, 0, 0.55);
+  --mg-double-frame: inset 0 0 0 1px #f0f0ee, inset 0 0 0 3px #191919, inset 0 0 0 4px #f0f0ee;
+
+  /* Complete Semantic UI Bridge (Dark) */
+  --background: #101010;
+  --app-bg: #0b0b0b;
+  --foreground: #f0f0ee;
+  --surface: #191919;
+  --card: #191919;
+  --card-foreground: #f0f0ee;
+  --popover: #212121;
+  --popover-foreground: #f0f0ee;
+  --primary: #fb923c;
+  --primary-foreground: #101010;
+  --secondary: #191919;
+  --secondary-foreground: #f0f0ee;
+  --muted: #1f1f1d;
+  --muted-foreground: #a3a39e;
+  --accent: #fb923c;
+  --accent-foreground: #101010;
+  --highlight: #f0f0ee;
+  --highlight-foreground: #101010;
+  --success: #4ade80;
+  --warning: #facc15;
+  --destructive: #f87171;
+  --destructive-foreground: #101010;
+  --border: #2e2e2c;
+  --input: #5c5c58;
+  --ring: #fb923c;
+
+  /* Dark Interactive States */
+  --focus-ring: #fb923c;
+  --selection-bg: rgba(251, 146, 60, 0.28);
+
+  /* Dark 5-Series Telemetry Palette */
+  --chart-1: #fb923c;
+  --chart-2: #60a5fa;
+  --chart-3: #4ade80;
+  --chart-4: #facc15;
+  --chart-5: #a1a1aa;
+  --chart-grid: rgba(240, 240, 238, 0.14);
+  --chart-axis: #a3a39e;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1f1f1d;
+  --border-strong: #5c5c58;
+  --disabled-opacity: 0.45;
+}
+
+/* Structural & Manual Typography Primitives */
+.mg-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+.mg-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.mg-box {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--mg-rule);
+  border-radius: 0px;
+  box-shadow: var(--mg-shadow-panel);
+}
+
+.mg-box-double {
+  background-color: var(--surface);
+  color: var(--foreground);
+  border-radius: 0px;
+  box-shadow: var(--mg-double-frame);
+}
+
+.mg-box-dashed {
+  background-color: var(--background);
+  color: var(--foreground);
+  border: 1px dashed var(--mg-rule);
+  border-radius: 0px;
+}
+
+.mg-title-bar {
+  border-left: 2px solid var(--primary);
+  padding-left: 0.75rem;
+}
+
+.mg-section-heading {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--foreground);
+  border-bottom: 1px solid var(--mg-hairline);
+  padding-bottom: 2px;
+}
+
+.mg-dotted-rule {
+  height: 1px;
+  border: 0;
+  border-top: 1px dotted var(--mg-rule);
+}
+
+.mg-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0px;
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-family: var(--font-mono);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy);
+}
+
+.mg-btn-primary:hover {
+  background-color: var(--mg-orange-hover);
+}
+
+.mg-btn-primary:active {
+  transform: translateY(1px);
+}
+
+.mg-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0px;
+  border: 1px solid var(--mg-rule);
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-mono);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.mg-btn-outline:hover {
+  background-color: var(--surface);
+  border-color: var(--mg-rule-strong);
+}
+
+.mg-btn-inverted {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0px;
+  background-color: var(--highlight);
+  color: var(--highlight-foreground);
+  font-family: var(--font-mono);
+  font-weight: 600;
+  transition: opacity var(--duration-fast) var(--ease-snappy);
+}
+
+.mg-btn-inverted:hover {
+  opacity: 0.88;
+}
+
+/* Progressive Scroll Reveal (No-JS Safe) */
+html.js-ready .mg-reveal {
+  opacity: 0;
+  transform: translate3d(0, 8px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--mg-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .mg-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* 5 Signature Monograph Manual Motion Keyframes (Compositor-Only) */
+@keyframes mgRuleDrawHorizontal {
+  from {
+    opacity: 0.35;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes mgAsciiLineFade {
+  from {
+    opacity: 0;
+    transform: translate3d(-4px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes mgSpecRowSnap {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 4px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes mgCursorBlockBlink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes mgTabUnderlineShift {
+  from {
+    opacity: 0.4;
+    transform: scaleX(0.35);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+.mg-rule-draw {
+  transform-origin: left center;
+  animation: mgRuleDrawHorizontal 260ms var(--ease-out) both;
+}
+
+.mg-ascii-line {
+  animation: mgAsciiLineFade 200ms var(--ease-out) both;
+  animation-delay: var(--mg-stagger, 0ms);
+}
+
+.mg-spec-snap {
+  animation: mgSpecRowSnap 160ms var(--ease-snappy) both;
+  animation-delay: var(--mg-stagger, 0ms);
+}
+
+.mg-cursor-blink {
+  animation: mgCursorBlockBlink 1.05s var(--ease-step) infinite;
+}
+
+.mg-tab-shift {
+  transform-origin: left center;
+  animation: mgTabUnderlineShift 180ms var(--ease-snappy) both;
+}
+
+/* Pause Repeating Cursor Animations Offscreen */
+[data-offscreen="true"] .mg-cursor-blink,
+.mg-cursor-blink[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--foreground);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .mg-reveal,
+  html.js-ready .mg-reveal.is-in,
+  .mg-reveal,
+  .mg-reveal.is-in,
+  .mg-btn-primary,
+  .mg-btn-outline,
+  .mg-btn-inverted,
+  .mg-rule-draw,
+  .mg-ascii-line,
+  .mg-spec-snap,
+  .mg-cursor-blink,
+  .mg-tab-shift {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .mg-reveal,
+  .mg-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --mg-rule: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

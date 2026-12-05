@@ -1,0 +1,511 @@
+/* Ratewise — Finance Compare — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Deep Spruce-Green & Mint-Wash Editorial Finance Palette (Default Light) */
+  --rw-bg: #ffffff;
+  --rw-app-bg: #f6faf8;
+  --rw-surface: #eef6f2;
+  --rw-surface-card: #ffffff;
+  --rw-surface-mint-100: #dff1e8;
+  --rw-surface-mint-200: #c3e4d4;
+  --rw-surface-hover: #e7f3ed;
+  --rw-surface-active: #d9ede3;
+  --rw-panel-inset: #f4f9f6;
+  --rw-lime-panel: #e8f8c2;
+  --rw-lime-border: #b9dc6f;
+  --rw-code-bg: #0b1411;
+  --rw-code-foreground: #edf7f2;
+  --rw-code-muted: #96b4a8;
+  --rw-code-border: #213930;
+
+  /* Deep Spruce Ink Ladder */
+  --rw-ink: #102820;
+  --rw-ink-secondary: #284239;
+  --rw-muted: #3f584f;
+  --rw-faint: #647c73;
+
+  /* Spruce-Emerald Primary CTA, Forest Hero & Supporting Reference Blue */
+  --rw-primary: #0c6b48;
+  --rw-primary-hover: #085438;
+  --rw-primary-ink: #ffffff;
+  --rw-forest: #074730;
+  --rw-accent: #0c6b48;
+  --rw-highlight: #10b981;
+  --rw-highlight-ink: #072217;
+  --rw-link-blue: #0b5cad;
+  --rw-amber: #a15407;
+  --rw-crimson: #b91c1c;
+
+  /* Tinted Semantic Washes */
+  --rw-spruce-wash: rgba(12, 107, 72, 0.10);
+  --rw-spruce-border: rgba(12, 107, 72, 0.30);
+  --rw-emerald-wash: rgba(16, 185, 129, 0.14);
+  --rw-emerald-border: rgba(16, 185, 129, 0.38);
+  --rw-blue-wash: rgba(11, 92, 173, 0.10);
+  --rw-blue-border: rgba(11, 92, 173, 0.28);
+  --rw-amber-wash: rgba(161, 84, 7, 0.10);
+  --rw-amber-border: rgba(161, 84, 7, 0.30);
+  --rw-crimson-wash: rgba(185, 28, 28, 0.10);
+  --rw-crimson-border: rgba(185, 28, 28, 0.30);
+
+  /* Flat Hairline Separation & Restrained Layered Elevation */
+  --rw-border: #d6e5de;
+  --rw-border-strong: #b8d1c6;
+  --rw-border-subtle: #e6f0eb;
+  --backdrop: rgba(11, 20, 17, 0.48);
+  --rw-shadow-panel: 0 1px 2px rgba(16, 40, 32, 0.04), 0 6px 18px rgba(12, 107, 72, 0.04);
+  --rw-shadow-hero-card: 0 1px 2px rgba(16, 40, 32, 0.06), 0 14px 34px rgba(16, 40, 32, 0.08);
+  --rw-shadow-drawer: 0 20px 48px rgba(11, 20, 17, 0.18), 0 0 0 1px #b8d1c6;
+  --rw-hero-band: linear-gradient(112deg, #074730 0%, #0c6b48 62%, #0e7c54 100%);
+  --rw-focus-glow: 0 0 0 2px #ffffff, 0 0 0 4px #0c6b48;
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #ffffff;
+  --app-bg: #f6faf8;
+  --foreground: #102820;
+  --surface: #eef6f2;
+  --card: #ffffff;
+  --card-foreground: #102820;
+  --popover: #ffffff;
+  --popover-foreground: #102820;
+  --primary: #0c6b48;
+  --primary-foreground: #ffffff;
+  --secondary: #eef6f2;
+  --secondary-foreground: #102820;
+  --muted: #eef6f2;
+  --muted-foreground: #3f584f;
+  --accent: #0c6b48;
+  --accent-foreground: #ffffff;
+  --highlight: #10b981;
+  --highlight-foreground: #072217;
+  --success: #0c6b48;
+  --warning: #a15407;
+  --destructive: #b91c1c;
+  --destructive-foreground: #ffffff;
+  --border: #d6e5de;
+  --input: #b8d1c6;
+  --ring: #0c6b48;
+
+  /* Crisp 4px (0.25rem) Rectilinear Control Scale */
+  --radius: 0.25rem;
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --rw-font-display: var(--font-space-grotesk, "Space Grotesk", ui-sans-serif, system-ui, sans-serif);
+  --rw-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --rw-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--rw-font-display);
+  --font-sans: var(--rw-font-sans);
+  --font-mono: var(--rw-font-mono);
+
+  /* Crisp Editorial Comparison Motion Physics */
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 360ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-decel: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.42, 0.64, 1);
+
+  /* Interactive States */
+  --focus-ring: #0c6b48;
+  --selection-bg: rgba(12, 107, 72, 0.16);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Colorblind-Safe Financial Rate Telemetry Palette */
+  --chart-1: #0c6b48;
+  --chart-2: #10b981;
+  --chart-3: #0b5cad;
+  --chart-4: #a15407;
+  --chart-5: #6d28d9;
+  --chart-grid: rgba(16, 40, 32, 0.09);
+  --chart-axis: #3f584f;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eef6f2;
+  --border-strong: #b8d1c6;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Spruce-Dark Companion Surfaces */
+  --rw-bg: #0b1411;
+  --rw-app-bg: #080f0d;
+  --rw-surface: #13221d;
+  --rw-surface-card: #13221d;
+  --rw-surface-mint-100: #182d26;
+  --rw-surface-mint-200: #1f3930;
+  --rw-surface-hover: #1b2f28;
+  --rw-surface-active: #223b32;
+  --rw-panel-inset: #0e1a16;
+  --rw-lime-panel: #1b2d1b;
+  --rw-lime-border: #4d7c30;
+  --rw-code-bg: #070c0a;
+  --rw-code-foreground: #edf7f2;
+  --rw-code-muted: #96b4a8;
+  --rw-code-border: #213930;
+
+  /* Crisp Pale-Mint Ink Ladder */
+  --rw-ink: #edf7f2;
+  --rw-ink-secondary: #cbe0d6;
+  --rw-muted: #96b4a8;
+  --rw-faint: #6c8a7e;
+
+  /* Vibrant Accessible Emerald Primary (#34d399 with #0b1411 dark ink = 10.64:1 AAA) */
+  --rw-primary: #34d399;
+  --rw-primary-hover: #10b981;
+  --rw-primary-ink: #0b1411;
+  --rw-forest: #0a2e20;
+  --rw-accent: #34d399;
+  --rw-highlight: #a3e635;
+  --rw-highlight-ink: #0b1411;
+  --rw-link-blue: #60a5fa;
+  --rw-amber: #fbbf24;
+  --rw-crimson: #fb7185;
+
+  /* Dark Tinted Washes */
+  --rw-spruce-wash: rgba(52, 211, 153, 0.14);
+  --rw-spruce-border: rgba(52, 211, 153, 0.38);
+  --rw-emerald-wash: rgba(163, 230, 53, 0.14);
+  --rw-emerald-border: rgba(163, 230, 53, 0.36);
+  --rw-blue-wash: rgba(96, 165, 250, 0.14);
+  --rw-blue-border: rgba(96, 165, 250, 0.36);
+  --rw-amber-wash: rgba(251, 191, 36, 0.14);
+  --rw-amber-border: rgba(251, 191, 36, 0.38);
+  --rw-crimson-wash: rgba(251, 113, 133, 0.16);
+  --rw-crimson-border: rgba(251, 113, 133, 0.40);
+
+  /* Dark Hairlines & Subtle Depth */
+  --rw-border: #213930;
+  --rw-border-strong: #2f5145;
+  --rw-border-subtle: #182b24;
+  --backdrop: rgba(4, 9, 7, 0.78);
+  --rw-shadow-panel: inset 0 1px 0 rgba(237, 247, 242, 0.06), 0 10px 26px rgba(4, 9, 7, 0.44);
+  --rw-shadow-hero-card: inset 0 1px 0 rgba(237, 247, 242, 0.10), 0 18px 42px rgba(4, 9, 7, 0.60);
+  --rw-shadow-drawer: 0 24px 60px rgba(4, 9, 7, 0.76), 0 0 0 1px #2f5145;
+  --rw-hero-band: linear-gradient(112deg, #0d241b 0%, #123628 62%, #154231 100%);
+  --rw-focus-glow: 0 0 0 2px #0b1411, 0 0 0 4px #34d399;
+
+  /* Semantic UI Bridge (Dark) */
+  --background: #0b1411;
+  --app-bg: #080f0d;
+  --foreground: #edf7f2;
+  --surface: #13221d;
+  --card: #13221d;
+  --card-foreground: #edf7f2;
+  --popover: #182d26;
+  --popover-foreground: #edf7f2;
+  --primary: #34d399;
+  --primary-foreground: #0b1411;
+  --secondary: #182d26;
+  --secondary-foreground: #edf7f2;
+  --muted: #182b24;
+  --muted-foreground: #96b4a8;
+  --accent: #34d399;
+  --accent-foreground: #0b1411;
+  --highlight: #a3e635;
+  --highlight-foreground: #0b1411;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #0b1411;
+  --border: #213930;
+  --input: #2f5145;
+  --ring: #34d399;
+
+  /* Dark Interactive States */
+  --focus-ring: #34d399;
+  --selection-bg: rgba(52, 211, 153, 0.24);
+
+  /* Dark 5-Series Telemetry Palette */
+  --chart-1: #34d399;
+  --chart-2: #a3e635;
+  --chart-3: #60a5fa;
+  --chart-4: #fbbf24;
+  --chart-5: #c084fc;
+  --chart-grid: rgba(237, 247, 242, 0.09);
+  --chart-axis: #96b4a8;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #182b24;
+  --border-strong: #2f5145;
+  --disabled-opacity: 0.45;
+}
+
+/* Structural & Typographic Primitives */
+.rw-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.rw-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+
+.rw-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.rw-hero-band {
+  background-image: var(--rw-hero-band);
+  color: #ffffff;
+}
+
+.rw-panel {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--rw-shadow-panel);
+}
+
+.rw-mint-band {
+  background-color: var(--surface);
+  color: var(--foreground);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.rw-lime-callout {
+  background-color: var(--rw-lime-panel);
+  color: var(--foreground);
+  border: 1px solid var(--rw-lime-border);
+  border-radius: var(--radius-md);
+}
+
+/* Crisp 4px Rectilinear Editorial Action Buttons */
+.rw-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy);
+}
+
+.rw-btn-primary:hover {
+  background-color: var(--rw-primary-hover);
+}
+
+.rw-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.rw-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--input);
+  background-color: var(--card);
+  color: var(--primary);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.rw-btn-outline:hover {
+  background-color: var(--rw-surface-hover);
+  border-color: var(--primary);
+}
+
+/* Progressive Scroll Reveal (No-JS Safe) */
+html.js-ready .rw-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--rw-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .rw-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Ratewise Motion Keyframes (6 Compositor-Only Primitives) */
+@keyframes rwRankRowSettle {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rwSliderBarGlide {
+  from {
+    opacity: 0.55;
+    transform: scaleX(0.2);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes rwMintWashFade {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rwBadgePickPop {
+  from {
+    opacity: 0.5;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes rwFilterTabSnap {
+  from {
+    opacity: 0.65;
+    transform: translate3d(0, 3px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rwSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.rw-rank-settle {
+  animation: rwRankRowSettle 210ms var(--ease-out) both;
+  animation-delay: var(--rw-stagger, 0ms);
+}
+
+.rw-bar-glide {
+  transform-origin: left center;
+  animation: rwSliderBarGlide 240ms var(--ease-snappy) both;
+}
+
+.rw-mint-fade {
+  animation: rwMintWashFade 320ms var(--ease-decel) both;
+}
+
+.rw-badge-pop {
+  animation: rwBadgePickPop 190ms var(--ease-spring) both;
+}
+
+.rw-tab-snap {
+  animation: rwFilterTabSnap 170ms var(--ease-snappy) both;
+}
+
+.rw-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius-xs);
+  animation: rwSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+.rw-live-dot {
+  animation: rwSkeletonPulse 1.9s ease-in-out infinite;
+}
+
+/* Pause Repeating Animations Whenever Enclosing Stage Is Offscreen */
+[data-offscreen="true"] .rw-skeleton,
+[data-offscreen="true"] .rw-live-dot,
+.rw-skeleton[data-offscreen="true"],
+.rw-live-dot[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .rw-reveal,
+  html.js-ready .rw-reveal.is-in,
+  .rw-reveal,
+  .rw-reveal.is-in,
+  .rw-btn-primary,
+  .rw-btn-outline,
+  .rw-rank-settle,
+  .rw-bar-glide,
+  .rw-mint-fade,
+  .rw-badge-pop,
+  .rw-tab-snap,
+  .rw-skeleton,
+  .rw-live-dot {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .rw-reveal,
+  .rw-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+    --highlight: Highlight;
+  }
+}

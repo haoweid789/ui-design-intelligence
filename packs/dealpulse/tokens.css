@@ -1,0 +1,306 @@
+/* Dealpulse — Community Deals — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Cool-Grey Feed Ground & Crisp White Deal Cards (Default Light) */
+  --dp-bg: #f2f4f7;
+  --dp-app-bg: #e8ecf2;
+  --dp-surface: #ffffff;
+  --dp-surface-raised: #ffffff;
+  --dp-surface-hover: #f7f9fc;
+  --dp-surface-active: #eef2f8;
+  --dp-panel-inset: #f2f4f7;
+  --dp-code-bg: #151922;
+  --dp-code-foreground: #f1f5f9;
+  --dp-code-muted: #94a3b8;
+  --dp-code-border: #283142;
+
+  --dp-ink: #151922;
+  --dp-ink-secondary: #394152;
+  --dp-muted: #525b6e;
+  --dp-faint: #758096;
+
+  /* Accessible Deal-Hunter Green Primary & Hot/Cold Temperature Signals */
+  --dp-green: #15803d;
+  --dp-green-hover: #166534;
+  --dp-green-ink: #ffffff;
+  --dp-hot: #c81e3f;
+  --dp-hot-bright: #e11d48;
+  --dp-warm: #c2410c;
+  --dp-cold: #1d4ed8;
+  --dp-expired: #64748b;
+
+  /* Tinted Temperature & Discount Washes */
+  --dp-green-wash: rgba(21, 128, 61, 0.11);
+  --dp-green-border: rgba(21, 128, 61, 0.34);
+  --dp-hot-wash: rgba(225, 29, 72, 0.11);
+  --dp-hot-border: rgba(225, 29, 72, 0.34);
+  --dp-warm-wash: rgba(194, 65, 12, 0.11);
+  --dp-warm-border: rgba(194, 65, 12, 0.34);
+  --dp-cold-wash: rgba(29, 78, 216, 0.1);
+  --dp-cold-border: rgba(29, 78, 216, 0.32);
+
+  /* Clean Feed Hairlines & Card Elevation */
+  --dp-border: #dce1ea;
+  --dp-border-strong: #c2cad8;
+  --backdrop: rgba(21, 25, 34, 0.56);
+  --dp-shadow-card: 0 1px 0 rgba(255, 255, 255, 0.96) inset, 0 2px 8px rgba(21, 25, 34, 0.05);
+  --dp-shadow-elevated: 0 1px 0 rgba(255, 255, 255, 0.98) inset, 0 14px 32px rgba(21, 25, 34, 0.12);
+  --dp-focus-ring: 0 0 0 2px #ffffff, 0 0 0 4px #15803d;
+
+  /* Complete Semantic UI Bridge */
+  --background: #f2f4f7;
+  --app-bg: #e8ecf2;
+  --foreground: #151922;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #151922;
+  --popover: #ffffff;
+  --popover-foreground: #151922;
+  --primary: #15803d;
+  --primary-foreground: #ffffff;
+  --secondary: #e8ecf2;
+  --secondary-foreground: #151922;
+  --muted: #eef1f6;
+  --muted-foreground: #525b6e;
+  --accent: #15803d;
+  --accent-foreground: #ffffff;
+  --highlight: #e11d48;
+  --highlight-foreground: #ffffff;
+  --success: #15803d;
+  --warning: #c2410c;
+  --destructive: #c81e3f;
+  --destructive-foreground: #ffffff;
+  --border: #dce1ea;
+  --border-strong: var(--dp-border-strong);
+  --input: #c2cad8;
+  --ring: #15803d;
+
+  --chart-1: #15803d;
+  --chart-2: #e11d48;
+  --chart-3: #1d4ed8;
+  --chart-4: #c2410c;
+  --chart-5: #6d28d9;
+
+  --radius: 0.5rem;
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 9999px;
+
+  --dp-font-display: var(--font-space-grotesk, "Space Grotesk", ui-sans-serif, system-ui, sans-serif);
+  --dp-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --dp-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--dp-font-display);
+  --font-sans: var(--dp-font-sans);
+  --font-mono: var(--dp-font-mono);
+
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 360ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.48, 0.64, 1);
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eef1f6;
+  --focus-ring: #15803d;
+  --disabled-opacity: 0.45;
+  --chart-grid: rgba(21, 25, 34, 0.08);
+  --chart-axis: #525b6e;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --dp-bg: #0d1017;
+  --dp-app-bg: #090b10;
+  --dp-surface: #161b26;
+  --dp-surface-raised: #1c2230;
+  --dp-surface-hover: #22293a;
+  --dp-surface-active: #283145;
+  --dp-panel-inset: #11151f;
+  --dp-code-bg: #080a0f;
+  --dp-code-foreground: #f1f5f9;
+  --dp-code-muted: #94a3b8;
+  --dp-code-border: #283142;
+
+  --dp-ink: #f1f5f9;
+  --dp-ink-secondary: #cbd5e1;
+  --dp-muted: #94a3b8;
+  --dp-faint: #64748b;
+
+  /* High-Contrast Luminous Green in Dark Mode (#081a0e dark ink >= 8.9:1 AAA) */
+  --dp-green: #22c55e;
+  --dp-green-hover: #4ade80;
+  --dp-green-ink: #081a0e;
+  --dp-hot: #fb7185;
+  --dp-hot-bright: #fb7185;
+  --dp-warm: #fb923c;
+  --dp-cold: #60a5fa;
+  --dp-expired: #94a3b8;
+
+  --dp-green-wash: rgba(34, 197, 94, 0.16);
+  --dp-green-border: rgba(34, 197, 94, 0.42);
+  --dp-hot-wash: rgba(251, 113, 133, 0.16);
+  --dp-hot-border: rgba(251, 113, 133, 0.4);
+  --dp-warm-wash: rgba(251, 146, 60, 0.16);
+  --dp-warm-border: rgba(251, 146, 60, 0.4);
+  --dp-cold-wash: rgba(96, 165, 250, 0.16);
+  --dp-cold-border: rgba(96, 165, 250, 0.4);
+
+  --dp-border: #283142;
+  --dp-border-strong: #39465e;
+  --backdrop: rgba(5, 7, 11, 0.78);
+  --dp-shadow-card: 0 1px 0 rgba(241, 245, 249, 0.08) inset, 0 8px 24px rgba(0, 0, 0, 0.38);
+  --dp-shadow-elevated: 0 1px 0 rgba(241, 245, 249, 0.14) inset, 0 20px 44px rgba(0, 0, 0, 0.56);
+  --dp-focus-ring: 0 0 0 2px #0d1017, 0 0 0 4px #22c55e;
+
+  --background: #0d1017;
+  --app-bg: #090b10;
+  --foreground: #f1f5f9;
+  --surface: #161b26;
+  --card: #161b26;
+  --card-foreground: #f1f5f9;
+  --popover: #1c2230;
+  --popover-foreground: #f1f5f9;
+  --primary: #22c55e;
+  --primary-foreground: #081a0e;
+  --secondary: #22293a;
+  --secondary-foreground: #f1f5f9;
+  --muted: #1c2230;
+  --muted-foreground: #94a3b8;
+  --accent: #22c55e;
+  --accent-foreground: #081a0e;
+  --highlight: #fb7185;
+  --highlight-foreground: #0d1017;
+  --success: #22c55e;
+  --warning: #fb923c;
+  --destructive: #fb7185;
+  --destructive-foreground: #0d1017;
+  --border: #283142;
+  --border-strong: var(--dp-border-strong);
+  --input: #39465e;
+  --ring: #22c55e;
+
+  --chart-1: #22c55e;
+  --chart-2: #fb7185;
+  --chart-3: #60a5fa;
+  --chart-4: #fb923c;
+  --chart-5: #a78bfa;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1c2230;
+  --focus-ring: #22c55e;
+  --disabled-opacity: 0.45;
+  --chart-grid: rgba(241, 245, 249, 0.10);
+  --chart-axis: #94a3b8;
+}
+
+.dp-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.dp-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes dpVoteTempPop {
+  0% { transform: scale(0.92); }
+  55% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+@keyframes dpDealRowInsert {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes dpBadgeHotPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.72; transform: scale(1.06); }
+}
+
+@keyframes dpFilterPillSnap {
+  from { opacity: 0.6; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes dpDrawerFastOpen {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.dp-vote-pop { animation: dpVoteTempPop var(--duration-base) var(--ease-spring) both; }
+.dp-row-insert { animation: dpDealRowInsert var(--duration-base) var(--ease-out) both; }
+.dp-hot-pulse { animation: dpBadgeHotPulse 2s ease-in-out infinite; }
+.dp-pill-snap { animation: dpFilterPillSnap var(--duration-fast) var(--ease-snappy) both; }
+.dp-drawer-open { animation: dpDrawerFastOpen var(--duration-base) var(--ease-out) both; }
+
+[data-offscreen="true"],
+[data-offscreen="true"] * {
+  animation-play-state: paused !important;
+}
+
+.dp-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .dp-reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity var(--duration-slow) var(--ease-out) var(--dp-delay, 0ms),
+    transform var(--duration-slow) var(--ease-out) var(--dp-delay, 0ms);
+}
+
+.js-ready .dp-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (scripting: none) {
+  .dp-reveal,
+  .js-ready .dp-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .dp-reveal,
+  .js-ready .dp-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  button,
+  input,
+  article {
+    border: 1px solid CanvasText;
+  }
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

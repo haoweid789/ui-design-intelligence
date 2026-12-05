@@ -1,0 +1,119 @@
+{
+  "id": "prism",
+  "name": "Prism — Product Analytics",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "analytics-bi",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/prism-hero.webp"
+  },
+  "tagline": "Hairline-ruled analytical sheet for conversion funnels, cohort retention heatmaps, and live event streams with violet #7856ff and coral #ff6b57 series accents.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#fbfbfd",
+    "surface": "#ffffff",
+    "ink": "#181826",
+    "accent": "#7856ff",
+    "highlight": "#ff6b57"
+  },
+  "typography": {
+    "sans": "Space Grotesk",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (16.97:1 AAA indigo ink on #fbfbfd canvas, 4.59:1 AA white on #7856ff violet, >= 4.59:1 across all 12 Light/Dark cohort heatmap tiers)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables funnel bar sweeps, cohort cascades, event row flashes, chip snaps, and scroll reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K opens metric & event command palette, arrow navigation across funnels and cohorts, nested Esc closes topmost overlay"
+  },
+  "motionProfile": [
+    "funnel-bar-grow",
+    "cohort-cell-cascade",
+    "metric-card-lift",
+    "event-row-flash",
+    "filter-chip-snap"
+  ],
+  "recommendedFor": [
+    "Product analytics studios, conversion funnel explorers & drop-off diagnostics",
+    "Cohort retention heatmaps, activation ladders & lifecycle reporting",
+    "A/B experimentation consoles, feature flag rollouts & uplift scorecards",
+    "Live event telemetry streams, SQL query workbenches & executive BI hubs"
+  ],
+  "keywords": [
+    "prism",
+    "analytics",
+    "product-analytics",
+    "bi",
+    "funnel",
+    "conversion",
+    "cohort",
+    "retention",
+    "heatmap",
+    "experiments",
+    "telemetry",
+    "events",
+    "dashboard",
+    "violet",
+    "coral",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/AnalyticsStudioShell.tsx",
+    "templates/ConversionFunnelChart.tsx",
+    "templates/RetentionCohortMatrix.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

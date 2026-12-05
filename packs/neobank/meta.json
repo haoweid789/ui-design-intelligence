@@ -1,0 +1,116 @@
+{
+  "id": "neobank",
+  "name": "Neobank — Metal Banking",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "fintech-neobank",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.75rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/neobank-hero.webp"
+  },
+  "tagline": "Sleek dark digital banking cockpit with brushed metallic cards, multi-currency FX wallets, instant freeze switches, and sharp pill actions.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0b0d12",
+    "surface": "#151923",
+    "ink": "#f5f7fb",
+    "accent": "#3b82f6",
+    "highlight": "#10b981"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (18.12:1 AAA #f5f7fb on #0b0d12 dark, 5.17:1 AA #ffffff on #2563eb cobalt CTA, 8.18:1 AAA #10b981 yield emerald on #0b0d12, 6.70:1 AA+ #ffffff on #1d4ed8 light)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes metallic sheen sweeps, live FX tick pulses, and skeleton shimmers, and disables pill springs and scroll reveals",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K command palette with ArrowUp/ArrowDown/Enter and nested Escape, keyboard-accessible card freeze & security switches, mobile drawer Escape focus restoration"
+  },
+  "motionProfile": [
+    "metal-card-shimmer",
+    "fx-rate-tick",
+    "pill-press-spring",
+    "sheet-rise-smooth",
+    "badge-glow-settle"
+  ],
+  "recommendedFor": [
+    "Multi-currency digital banking cockpits & metal card management apps",
+    "Cross-border FX conversion desks, interbank rate calculators & treasury wallets",
+    "Premium consumer fintech landing pages, metal tier subscription grids & mobile-first banking hubs",
+    "Card security controls, spending analytics & instant cross-border transfer ledgers"
+  ],
+  "keywords": [
+    "neobank",
+    "metal-banking",
+    "fintech",
+    "multi-currency",
+    "fx-converter",
+    "wallets",
+    "vaults",
+    "cards",
+    "pill-actions",
+    "midnight-slate",
+    "cobalt",
+    "emerald",
+    "dark"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/NeobankAppShell.tsx",
+    "templates/FxRateConverterCard.tsx",
+    "templates/MetalCardShowcase.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

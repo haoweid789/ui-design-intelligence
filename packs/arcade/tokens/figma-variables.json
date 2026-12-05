@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Arcade — Creator Commerce",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#141413" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f4f4f0", "Dark": "#0e0e0d" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#f4f4f0", "Dark": "#1f1f1d" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#000000", "Dark": "#f4f4f0" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#4a4a47", "Dark": "#b5b5ae" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#ff90e8", "Dark": "#ff90e8" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#ffc900", "Dark": "#ffc900" } },
+    { "name": "color/acid", "type": "COLOR", "valuesByMode": { "Light": "#f1f333", "Dark": "#f1f333" } },
+    { "name": "color/success", "type": "COLOR", "valuesByMode": { "Light": "#23a094", "Dark": "#34d399" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#ffc900", "Dark": "#ffc900" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#dc341e", "Dark": "#f87171" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#000000", "Dark": "#f4f4f0" } },
+    { "name": "color/shadow-ink", "type": "COLOR", "valuesByMode": { "Light": "#000000", "Dark": "#ff90e8" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#ff90e8", "Dark": "#ff90e8" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#ffc900", "Dark": "#ffc900" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#23a094", "Dark": "#34d399" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#f1f333", "Dark": "#f1f333" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#dc341e", "Dark": "#f87171" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 4, "Dark": 4 } },
+    { "name": "radius/card", "type": "FLOAT", "valuesByMode": { "Light": 6, "Dark": 6 } }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Retro96 — 1996 Web Catalog",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#141414" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#e8ebd5", "Dark": "#1f211c" } },
+    { "name": "color/panel", "type": "COLOR", "valuesByMode": { "Light": "#f4f5ea", "Dark": "#191b17" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#000000", "Dark": "#f4f4f0" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#3d3d3d", "Dark": "#b8b8ae" } },
+    { "name": "color/frame", "type": "COLOR", "valuesByMode": { "Light": "#000000", "Dark": "#000000" } },
+    { "name": "color/primary-crimson", "type": "COLOR", "valuesByMode": { "Light": "#d61f2c", "Dark": "#f87171" } },
+    { "name": "color/on-primary", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#141414" } },
+    { "name": "color/hypertext-link", "type": "COLOR", "valuesByMode": { "Light": "#0000cc", "Dark": "#8fb3ff" } },
+    { "name": "color/sticker-yellow", "type": "COLOR", "valuesByMode": { "Light": "#fcc20f", "Dark": "#fcc20f" } },
+    { "name": "color/ribbon-sage", "type": "COLOR", "valuesByMode": { "Light": "#c8d3a8", "Dark": "#2b3320" } },
+    { "name": "color/ribbon-salmon", "type": "COLOR", "valuesByMode": { "Light": "#e09696", "Dark": "#402121" } },
+    { "name": "color/ribbon-sky", "type": "COLOR", "valuesByMode": { "Light": "#a9c4d6", "Dark": "#1e303d" } },
+    { "name": "color/ribbon-peach", "type": "COLOR", "valuesByMode": { "Light": "#ebb084", "Dark": "#422b1b" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#000000", "Dark": "#6e7262" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#d61f2c", "Dark": "#f87171" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#0000cc", "Dark": "#8fb3ff" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#166534", "Dark": "#4ade80" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#9a5b00", "Dark": "#fbbf24" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 0, "Dark": 0 } }
+  ]
+}

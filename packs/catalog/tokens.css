@@ -1,0 +1,465 @@
+/* uikit-catalog v2.2.0 — Design System Tokens (Catalog — Component Workshop)
+ * Midnight-navy workshop chrome (#0f1422 / #171e30), coral-pink highlight pins (#f43f8e / #db2777),
+ * electric cyan active story links (#38bdf8), crisp white Light catalog stage (#ffffff / #f5f7fb),
+ * full semantic bridge, and compositor-only workshop motion keyframes.
+ */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Catalog Midnight-Navy Workshop Tokens */
+  --ct-bg: #0f1422;
+  --ct-app-bg: #0b101c;
+  --ct-sidebar-bg: #131a2b;
+  --ct-surface: #171e30;
+  --ct-surface-elevated: #1f2840;
+  --ct-surface-glass: rgba(23, 30, 48, 0.82);
+  --ct-surface-hover: rgba(244, 246, 252, 0.06);
+  --ct-surface-active: rgba(56, 189, 248, 0.14);
+  --ct-panel-inset: rgba(8, 12, 22, 0.52);
+  --ct-stage-bg: #0d1220;
+  --ct-stage-dot: rgba(244, 246, 252, 0.1);
+  --ct-footer-bg: #0a0e19;
+  --ct-ink: #f4f6fc;
+  --ct-ink-muted: #9aa7c7;
+  --ct-ink-faint: #7d8bad;
+  --ct-border: rgba(244, 246, 252, 0.11);
+  --ct-border-strong: rgba(244, 246, 252, 0.22);
+
+  /* Signature Workshop Accents */
+  --ct-coral: #f43f8e;
+  --ct-coral-solid: #db2777;
+  --ct-cyan: #38bdf8;
+  --ct-emerald: #34d399;
+  --ct-amber: #fbbf24;
+  --ct-violet: #a78bfa;
+  --ct-danger: #fb7185;
+
+  /* Highlight Pin & Pill Tints */
+  --ct-pin-coral-bg: rgba(244, 63, 142, 0.15);
+  --ct-pin-coral-border: rgba(244, 63, 142, 0.38);
+  --ct-pin-coral-ink: #ff8bc0;
+  --ct-pin-cyan-bg: rgba(56, 189, 248, 0.14);
+  --ct-pin-cyan-border: rgba(56, 189, 248, 0.36);
+  --ct-pin-cyan-ink: #7dd3fc;
+
+  /* Physical Keycap & Specular Elevation */
+  --ct-kbd-bg: rgba(244, 246, 252, 0.07);
+  --ct-kbd-border: rgba(244, 246, 252, 0.16);
+  --ct-kbd-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.55);
+  --ct-kbd-ink: #dbe3f6;
+  --ct-specular: inset 0 1px 0 rgba(244, 246, 252, 0.12);
+  --ct-button-inset: inset 0 1px 0 rgba(255, 255, 255, 0.2), inset 0 0 0 1px rgba(0, 0, 0, 0.18), 0 1px 2px rgba(0, 0, 0, 0.25);
+  --ct-chrome-shadow: inset 0 1px 0 rgba(244, 246, 252, 0.12), 0 20px 52px rgba(4, 7, 16, 0.62);
+  --ct-coral-glow: 0 0 24px rgba(244, 63, 142, 0.22);
+  --ct-cyan-glow: 0 0 22px rgba(56, 189, 248, 0.2);
+  --ct-hero-wash:
+    radial-gradient(48% 42% at 18% 12%, rgba(244, 63, 142, 0.2) 0%, transparent 72%),
+    radial-gradient(46% 42% at 84% 16%, rgba(56, 189, 248, 0.18) 0%, transparent 74%),
+    radial-gradient(40% 38% at 52% 4%, rgba(251, 146, 60, 0.11) 0%, transparent 72%);
+  --ct-conic-rim: conic-gradient(from 120deg at 50% 50%, var(--ct-coral), var(--ct-cyan), var(--ct-violet), var(--ct-coral));
+
+  /* Motion Curves & Durations */
+  --ct-ease-glide: cubic-bezier(0.16, 1, 0.3, 1);
+  --ct-ease-snap: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --ct-ease-tab: cubic-bezier(0.2, 0.85, 0.3, 1);
+  --ct-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ct-dur-knob: 150ms;
+  --ct-dur-tab: 180ms;
+  --ct-dur-stage: 260ms;
+  --ct-dur-reveal: 420ms;
+  --ct-dur-pulse: 5400ms;
+
+  /* Semantic Token Bridge */
+  --background: #0f1422;
+  --app-bg: #0b101c;
+  --foreground: #f4f6fc;
+  --surface: #171e30;
+  --card: #171e30;
+  --card-foreground: #f4f6fc;
+  --popover: #1f2840;
+  --popover-foreground: #f4f6fc;
+  --primary: #db2777;
+  --primary-foreground: #ffffff;
+  --secondary: #1f2840;
+  --secondary-foreground: #f4f6fc;
+  --muted: rgba(244, 246, 252, 0.07);
+  --muted-foreground: #9aa7c7;
+  --accent: #f43f8e;
+  --accent-foreground: #0f1422;
+  --destructive: #e11d48;
+  --destructive-foreground: #ffffff;
+  --border: rgba(244, 246, 252, 0.11);
+  --input: rgba(244, 246, 252, 0.22);
+  --ring: #f43f8e;
+  --radius: 0.5rem;
+
+  /* Typography */
+  --font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+  --font-display: var(--font-space-grotesk, "Space Grotesk", var(--font-sans));
+
+  /* Global Motion Bridge */
+  --duration-fast: 150ms;
+  --duration-base: 260ms;
+  --duration-slow: 420ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Interactive States */
+  --focus-ring: #38bdf8;
+  --selection-bg: rgba(244, 63, 142, 0.28);
+  --disabled-opacity: 0.5;
+
+  /* Data Visualization Palette */
+  --chart-1: #f43f8e;
+  --chart-2: #38bdf8;
+  --chart-3: #34d399;
+  --chart-4: #fbbf24;
+  --chart-5: #a78bfa;
+  --chart-grid: rgba(244, 246, 252, 0.08);
+  --chart-axis: #9aa7c7;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: rgba(244, 246, 252, 0.07);
+  --border-strong: rgba(244, 246, 252, 0.22);
+  --success: #34d399;
+  --warning: #fbbf24;
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Catalog Crisp White Stage & Cool Sidebar Light Tokens */
+  --ct-bg: #ffffff;
+  --ct-app-bg: #f5f7fb;
+  --ct-sidebar-bg: #f5f7fb;
+  --ct-surface: #ffffff;
+  --ct-surface-elevated: #eef2f9;
+  --ct-surface-glass: rgba(255, 255, 255, 0.86);
+  --ct-surface-hover: rgba(17, 24, 39, 0.05);
+  --ct-surface-active: rgba(3, 105, 161, 0.1);
+  --ct-panel-inset: #f5f7fb;
+  --ct-stage-bg: #ffffff;
+  --ct-stage-dot: rgba(17, 24, 39, 0.12);
+  --ct-footer-bg: #f5f7fb;
+  --ct-ink: #111827;
+  --ct-ink-muted: #4b5563;
+  --ct-ink-faint: #647082;
+  --ct-border: rgba(17, 24, 39, 0.11);
+  --ct-border-strong: rgba(17, 24, 39, 0.22);
+
+  /* Light-Calibrated AA Workshop Accents */
+  --ct-coral: #be185d;
+  --ct-coral-solid: #be185d;
+  --ct-cyan: #0369a1;
+  --ct-emerald: #047857;
+  --ct-amber: #b45309;
+  --ct-violet: #6d28d9;
+  --ct-danger: #be123c;
+
+  /* Light Highlight Pin & Pill Tints */
+  --ct-pin-coral-bg: rgba(190, 24, 93, 0.09);
+  --ct-pin-coral-border: rgba(190, 24, 93, 0.28);
+  --ct-pin-coral-ink: #9d174d;
+  --ct-pin-cyan-bg: rgba(3, 105, 161, 0.09);
+  --ct-pin-cyan-border: rgba(3, 105, 161, 0.28);
+  --ct-pin-cyan-ink: #075985;
+
+  /* Light Keycap & Surface Elevation */
+  --ct-kbd-bg: #eef2f9;
+  --ct-kbd-border: rgba(17, 24, 39, 0.16);
+  --ct-kbd-shadow: inset 0 -1px 0 rgba(17, 24, 39, 0.14);
+  --ct-kbd-ink: #1f2937;
+  --ct-specular: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --ct-button-inset: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 1px 2px rgba(17, 24, 39, 0.08);
+  --ct-chrome-shadow: 0 1px 2px rgba(17, 24, 39, 0.05), 0 18px 42px rgba(17, 24, 39, 0.1);
+  --ct-coral-glow: 0 0 20px rgba(190, 24, 93, 0.14);
+  --ct-cyan-glow: 0 0 20px rgba(3, 105, 161, 0.14);
+  --ct-hero-wash:
+    radial-gradient(50% 44% at 18% 12%, rgba(190, 24, 93, 0.08) 0%, transparent 72%),
+    radial-gradient(48% 44% at 82% 16%, rgba(3, 105, 161, 0.09) 0%, transparent 74%);
+  --ct-conic-rim: conic-gradient(from 120deg at 50% 50%, var(--ct-coral), var(--ct-cyan), var(--ct-violet), var(--ct-coral));
+
+  /* Semantic Token Bridge */
+  --background: #ffffff;
+  --app-bg: #f5f7fb;
+  --foreground: #111827;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #111827;
+  --popover: #ffffff;
+  --popover-foreground: #111827;
+  --primary: #be185d;
+  --primary-foreground: #ffffff;
+  --secondary: #eef2f9;
+  --secondary-foreground: #111827;
+  --muted: #eef2f9;
+  --muted-foreground: #4b5563;
+  --accent: #be185d;
+  --accent-foreground: #ffffff;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: rgba(17, 24, 39, 0.11);
+  --input: rgba(17, 24, 39, 0.22);
+  --ring: #be185d;
+  --focus-ring: #0369a1;
+  --selection-bg: rgba(190, 24, 93, 0.16);
+
+  /* Light Data Visualization Palette */
+  --chart-1: #be185d;
+  --chart-2: #0369a1;
+  --chart-3: #047857;
+  --chart-4: #b45309;
+  --chart-5: #6d28d9;
+  --chart-grid: rgba(17, 24, 39, 0.08);
+  --chart-axis: #4b5563;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eef2f9;
+  --border-strong: rgba(17, 24, 39, 0.22);
+  --success: #047857;
+  --warning: #b45309;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Root & Typographic Helpers */
+.ct-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.ct-display {
+  font-family: var(--font-display);
+}
+
+.ct-mono {
+  font-family: var(--font-mono);
+}
+
+/* Translucent Workshop Toolbar Chrome */
+.ct-chrome {
+  background: var(--ct-surface-glass);
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  border: 1px solid var(--border);
+  box-shadow: var(--ct-chrome-shadow);
+}
+
+/* Precision Component Stage Dot Grid */
+.ct-stage-canvas {
+  background-color: var(--ct-stage-bg);
+  background-image: radial-gradient(var(--ct-stage-dot) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Tactile Shortcut Keycap */
+.ct-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--ct-kbd-bg);
+  border: 1px solid var(--ct-kbd-border);
+  box-shadow: var(--ct-kbd-shadow);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ct-kbd-ink);
+  transition: transform var(--ct-dur-knob) var(--ct-ease-snap);
+}
+
+.ct-kbd:active {
+  transform: translate3d(0, 1px, 0) scale(0.95);
+}
+
+/* Coral-Pink Highlight Pin Pill */
+.ct-pin-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 9999px;
+  padding: 3px 10px;
+  background: var(--ct-pin-coral-bg);
+  border: 1px solid var(--ct-pin-coral-border);
+  color: var(--ct-pin-coral-ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* Compositor-Only Workshop Keyframes */
+@keyframes ctStageResizeGlide {
+  0% {
+    opacity: 0.78;
+    transform: translate3d(0, 4px, 0) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes ctPropKnobSnap {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  45% {
+    transform: translate3d(0, 0, 0) scale(0.92);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes ctStoryTreeReveal {
+  0% {
+    opacity: 0;
+    transform: translate3d(-6px, 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes ctGlowAccentPulse {
+  0%, 100% {
+    opacity: 0.72;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate3d(0, -2px, 0) scale(1.03);
+  }
+}
+
+@keyframes ctInspectorTabShift {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 5px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes ctSkeletonPulse {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.ct-stage-glide {
+  animation: ctStageResizeGlide var(--ct-dur-stage) var(--ct-ease-glide) both;
+}
+
+.ct-knob-snap {
+  animation: ctPropKnobSnap var(--ct-dur-knob) var(--ct-ease-snap);
+}
+
+.ct-tree-reveal {
+  animation: ctStoryTreeReveal var(--ct-dur-tab) var(--ct-ease-glide) both;
+}
+
+.ct-glow-pulse {
+  animation: ctGlowAccentPulse var(--ct-dur-pulse) ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
+.ct-tab-shift {
+  animation: ctInspectorTabShift var(--ct-dur-tab) var(--ct-ease-tab) both;
+}
+
+.ct-skeleton {
+  background-color: var(--muted);
+  animation: ctSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations When Offscreen */
+[data-offscreen="true"] .ct-glow-pulse,
+.ct-glow-pulse[data-offscreen="true"],
+[data-offscreen="true"] .ct-skeleton,
+.ct-skeleton[data-offscreen="true"] {
+  animation-play-state: paused;
+}
+
+/* Progressive JS-Ready Scroll Reveal */
+html.js-ready .ct-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--ct-dur-reveal) var(--ct-ease-glide),
+    transform var(--ct-dur-reveal) var(--ct-ease-glide);
+  transition-delay: var(--ct-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .ct-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ct-stage-glide,
+  .ct-knob-snap,
+  .ct-tree-reveal,
+  .ct-glow-pulse,
+  .ct-tab-shift,
+  .ct-skeleton {
+    animation: none !important;
+  }
+
+  .ct-reveal,
+  html.js-ready .ct-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .ct-kbd {
+    transition: none !important;
+  }
+}
+
+@media (scripting: none) {
+  .ct-reveal,
+  html.js-ready .ct-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="dark"],
+  .dark,
+  [data-theme="light"],
+  .light {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

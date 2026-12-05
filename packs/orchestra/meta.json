@@ -1,0 +1,117 @@
+{
+  "id": "orchestra",
+  "name": "Orchestra — Agent Graph",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ai-agents",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.375rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/orchestra-hero.webp"
+  },
+  "tagline": "Near-black agent orchestration platform lit in ice blue and emerald with ultra-light headlines, monospaced trace trees, and live tool-call graphs.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#090d12",
+    "surface": "#111822",
+    "ink": "#edf2f7",
+    "accent": "#38bdf8",
+    "highlight": "#10b981"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1240px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display; 8.76:1 AAA #07131c ink on #38bdf8 ice blue)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes live trace-edge dashes and node pulse rings, disables span bar expansion, drawer slide, log line append, and scroll reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K command palette with ArrowUp/ArrowDown/Enter and nested Esc, tree expand/collapse controls, focus-visible ice-blue outlines"
+  },
+  "motionProfile": [
+    "trace-edge-flow",
+    "span-bar-expand",
+    "node-ring-pulse",
+    "drawer-crisp-slide",
+    "log-line-append"
+  ],
+  "recommendedFor": [
+    "Multi-agent orchestration engines, DAG graph editors & runtime consoles",
+    "LLM trace observability workbenches, waterfall span trees & eval suites",
+    "AI tool connector hubs, OAuth action registries & sandbox execution monitors",
+    "Agent infrastructure marketing sites, SDK documentation & pricing calculators"
+  ],
+  "keywords": [
+    "orchestra",
+    "ai-agents",
+    "agent-graph",
+    "trace",
+    "waterfall",
+    "observability",
+    "tool-connectors",
+    "workflow",
+    "ice-blue",
+    "emerald",
+    "dark",
+    "monospace",
+    "devtools",
+    "telemetry"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/AgentGraphShell.tsx",
+    "templates/TraceWaterfallPanel.tsx",
+    "templates/ToolConnectorMatrix.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

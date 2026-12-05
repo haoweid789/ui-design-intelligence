@@ -1,0 +1,411 @@
+/* uikit-arena v2.2.0 — Design System Tokens (Arena — Console Store)
+ * Three-surface console showcase pairing midnight-navy theater bands (#0a0f1c),
+ * elevated midnight panels (#131c31), console cobalt pills (#0070d1),
+ * electric cyan hover-scale tile rings (#38bdf8 with #0a0f1c dark ink when filled),
+ * full Dark & Light dual-mode semantic parity, and compositor-only motion keyframes.
+ */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Arena Three-Surface Midnight Tokens */
+  --ar-bg: #0a0f1c;
+  --ar-app-bg: #0d1424;
+  --ar-surface: #131c31;
+  --ar-surface-raised: #1a2642;
+  --ar-surface-hover: rgba(56, 189, 248, 0.09);
+  --ar-surface-active: rgba(0, 112, 209, 0.22);
+  --ar-panel-inset: rgba(5, 9, 18, 0.56);
+  --ar-band-contrast: #10182b;
+  --ar-band-cobalt: #0070d1;
+  --ar-band-cobalt-ink: #ffffff;
+
+  /* Ink Hierarchy */
+  --ar-ink: #f2f6ff;
+  --ar-ink-muted: #9cb0d4;
+  --ar-ink-faint: #788db5;
+  --ar-border: rgba(156, 176, 212, 0.16);
+  --ar-border-strong: rgba(156, 176, 212, 0.30);
+  --ar-border-top: rgba(242, 246, 255, 0.14);
+
+  /* Signature Console Accents */
+  --ar-cobalt: #0070d1;
+  --ar-cobalt-hover: #005eb0;
+  --ar-cobalt-ink: #ffffff;
+  --ar-cyan: #38bdf8;
+  --ar-cyan-ink: #0a0f1c;
+  --ar-commerce: #c93d08;
+  --ar-commerce-hover: #a83206;
+  --ar-commerce-ink: #ffffff;
+  --ar-mint: #34d399;
+  --ar-amber: #fbbf24;
+  --ar-rose: #f43f5e;
+  --ar-violet: #a78bfa;
+
+  /* Tile Ring, Specular & Theater Elevation */
+  --ar-specular: inset 0 1px 0 rgba(242, 246, 255, 0.14);
+  --ar-tile-shadow: inset 0 1px 0 rgba(242, 246, 255, 0.12), 0 18px 42px rgba(3, 6, 14, 0.56);
+  --ar-cyan-ring: 0 0 0 2px #38bdf8, 0 16px 36px rgba(56, 189, 248, 0.22);
+  --ar-kbd-bg: rgba(242, 246, 255, 0.08);
+  --ar-kbd-border: rgba(156, 176, 212, 0.24);
+  --ar-kbd-ink: #dbe6fc;
+
+  /* Motion Curves & Durations */
+  --ar-ease-glide: cubic-bezier(0.22, 1, 0.36, 1);
+  --ar-ease-ring: cubic-bezier(0.34, 1.42, 0.64, 1);
+  --ar-ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ar-dur-snap: 160ms;
+  --ar-dur-tile: 220ms;
+  --ar-dur-reveal: 420ms;
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #0a0f1c;
+  --app-bg: #0d1424;
+  --foreground: #f2f6ff;
+  --surface: #131c31;
+  --card: #131c31;
+  --card-foreground: #f2f6ff;
+  --popover: #131c31;
+  --popover-foreground: #f2f6ff;
+  --primary: #0070d1;
+  --primary-foreground: #ffffff;
+  --secondary: #1a2642;
+  --secondary-foreground: #f2f6ff;
+  --muted: rgba(156, 176, 212, 0.12);
+  --muted-foreground: #9cb0d4;
+  --accent: #38bdf8;
+  --accent-foreground: #0a0f1c;
+  --destructive: #e11d48;
+  --destructive-foreground: #ffffff;
+  --border: rgba(156, 176, 212, 0.16);
+  --input: rgba(156, 176, 212, 0.28);
+  --ring: #38bdf8;
+  --radius: 0.75rem;
+
+  /* Typography */
+  --font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --font-display: var(--font-space-grotesk, "Space Grotesk", ui-sans-serif, system-ui, sans-serif);
+  --font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+
+  /* Global Motion Bridge */
+  --duration-fast: 160ms;
+  --duration-base: 220ms;
+  --duration-slow: 420ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Interactive States */
+  --focus-ring: #38bdf8;
+  --selection-bg: rgba(56, 189, 248, 0.28);
+  --disabled-opacity: 0.48;
+
+  /* Data Visualization Palette */
+  --chart-1: #38bdf8;
+  --chart-2: #0070d1;
+  --chart-3: #34d399;
+  --chart-4: #fbbf24;
+  --chart-5: #a78bfa;
+  --chart-grid: rgba(156, 176, 212, 0.12);
+  --chart-axis: #9cb0d4;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: rgba(156, 176, 212, 0.12);
+  --border-strong: rgba(156, 176, 212, 0.30);
+  --success: #34d399;
+  --warning: #fbbf24;
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Light Showcase Band Tokens */
+  --ar-bg: #f4f7fc;
+  --ar-app-bg: #eaf0f8;
+  --ar-surface: #ffffff;
+  --ar-surface-raised: #ffffff;
+  --ar-surface-hover: rgba(0, 91, 181, 0.06);
+  --ar-surface-active: rgba(0, 91, 181, 0.12);
+  --ar-panel-inset: #eef3fa;
+  --ar-band-contrast: #ffffff;
+  --ar-band-cobalt: #005bb5;
+  --ar-band-cobalt-ink: #ffffff;
+
+  /* Light Ink Hierarchy */
+  --ar-ink: #0f172a;
+  --ar-ink-muted: #475569;
+  --ar-ink-faint: #64748b;
+  --ar-border: rgba(15, 23, 42, 0.12);
+  --ar-border-strong: rgba(15, 23, 42, 0.24);
+  --ar-border-top: rgba(255, 255, 255, 0.94);
+
+  /* Light-Calibrated Console Accents */
+  --ar-cobalt: #005bb5;
+  --ar-cobalt-hover: #004994;
+  --ar-cobalt-ink: #ffffff;
+  --ar-cyan: #0369a1;
+  --ar-cyan-ink: #ffffff;
+  --ar-commerce: #c2410c;
+  --ar-commerce-hover: #9a3412;
+  --ar-commerce-ink: #ffffff;
+  --ar-mint: #047857;
+  --ar-amber: #b45309;
+  --ar-rose: #be123c;
+  --ar-violet: #6d28d9;
+
+  /* Light Tile & Elevation */
+  --ar-specular: inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --ar-tile-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 12px 28px rgba(15, 23, 42, 0.08);
+  --ar-cyan-ring: 0 0 0 2px #0284c7, 0 14px 30px rgba(2, 132, 199, 0.16);
+  --ar-kbd-bg: rgba(15, 23, 42, 0.05);
+  --ar-kbd-border: rgba(15, 23, 42, 0.16);
+  --ar-kbd-ink: #1e293b;
+
+  /* Semantic Token Bridge */
+  --background: #f4f7fc;
+  --app-bg: #eaf0f8;
+  --foreground: #0f172a;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --popover: #ffffff;
+  --popover-foreground: #0f172a;
+  --primary: #005bb5;
+  --primary-foreground: #ffffff;
+  --secondary: #e8eff9;
+  --secondary-foreground: #0f172a;
+  --muted: #e8eff9;
+  --muted-foreground: #475569;
+  --accent: #0369a1;
+  --accent-foreground: #ffffff;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: rgba(15, 23, 42, 0.12);
+  --input: rgba(15, 23, 42, 0.20);
+  --ring: #005bb5;
+  --focus-ring: #005bb5;
+  --selection-bg: rgba(0, 91, 181, 0.16);
+
+  /* Light Data Visualization Palette */
+  --chart-1: #0284c7;
+  --chart-2: #005bb5;
+  --chart-3: #047857;
+  --chart-4: #b45309;
+  --chart-5: #6d28d9;
+  --chart-grid: rgba(15, 23, 42, 0.08);
+  --chart-axis: #475569;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #e8eff9;
+  --border-strong: rgba(15, 23, 42, 0.24);
+  --success: #047857;
+  --warning: #b45309;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Root & Typography Helpers */
+.ar-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.ar-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.ar-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Elevated Midnight Console Tile with Hover Cyan Ring */
+.ar-tile {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--ar-tile-shadow);
+  transition:
+    transform var(--ar-dur-tile) var(--ar-ease-ring),
+    box-shadow var(--ar-dur-tile) var(--ar-ease-glide),
+    border-color var(--ar-dur-snap) var(--ar-ease-snappy);
+}
+
+.ar-tile:hover,
+.ar-tile:focus-within {
+  transform: translate3d(0, -3px, 0) scale(1.015);
+  border-color: var(--ring);
+  box-shadow: var(--ar-cyan-ring);
+}
+
+/* Tactile Keycap Badge */
+.ar-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 6px;
+  background-color: var(--ar-kbd-bg);
+  border: 1px solid var(--ar-kbd-border);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ar-kbd-ink);
+}
+
+/* Compositor-Only Motion Keyframes */
+@keyframes arChannelBandGlide {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes arHeroBackdropFade {
+  from {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes arBadgeLivePulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.42;
+    transform: scale(0.84);
+  }
+}
+
+@keyframes arTabPillShift {
+  0% {
+    transform: scale(0.96);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes arSkeletonPulse {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.ar-channel-glide {
+  animation: arChannelBandGlide var(--ar-dur-reveal) var(--ar-ease-glide) both;
+}
+
+.ar-hero-fade {
+  animation: arHeroBackdropFade 520ms var(--ar-ease-glide) both;
+}
+
+.ar-live-pulse {
+  animation: arBadgeLivePulse 2.4s ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
+.ar-pill-shift {
+  animation: arTabPillShift var(--ar-dur-snap) var(--ar-ease-ring);
+}
+
+.ar-skeleton {
+  background-color: var(--muted);
+  animation: arSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+/* Pause Ambient Animations When Offscreen */
+[data-offscreen="true"] .ar-live-pulse,
+.ar-live-pulse[data-offscreen="true"],
+[data-offscreen="true"] .ar-skeleton,
+.ar-skeleton[data-offscreen="true"] {
+  animation-play-state: paused;
+}
+
+/* Progressive JS-Ready Scroll Reveal */
+html.js-ready .ar-reveal {
+  opacity: 0;
+  transform: translate3d(0, 12px, 0);
+  transition:
+    opacity var(--ar-dur-reveal) var(--ar-ease-glide),
+    transform var(--ar-dur-reveal) var(--ar-ease-glide);
+  transition-delay: var(--ar-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .ar-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ar-channel-glide,
+  .ar-hero-fade,
+  .ar-live-pulse,
+  .ar-pill-shift,
+  .ar-skeleton {
+    animation: none !important;
+  }
+
+  .ar-tile,
+  .ar-tile:hover,
+  .ar-tile:focus-within {
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .ar-reveal,
+  html.js-ready .ar-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+@media (scripting: none) {
+  .ar-reveal,
+  html.js-ready .ar-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="dark"],
+  .dark,
+  [data-theme="light"],
+  .light {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

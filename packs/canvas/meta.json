@@ -1,0 +1,110 @@
+{
+  "id": "canvas",
+  "name": "Canvas — Multiplayer Studio",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "design-tools",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.25rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/canvas-hero.webp"
+  },
+  "tagline": "Crisp white multiplayer design canvas with staggered artboards, live cursors, and vibrant toolbars.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f5f5f5",
+    "ink": "#111111",
+    "accent": "#0d99ff",
+    "highlight": "#a259ff"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables reveal, cursor glide, marquee, and sheen transforms",
+    "keyboardNav": "Esc closes overlays, Cmd/Ctrl+K opens quick search, arrow keys navigate command palette, focus-visible accent rings"
+  },
+  "motionProfile": [
+    "cursor-glide",
+    "artboard-stagger",
+    "prompt-overlay-pop",
+    "selection-march",
+    "inspector-snap"
+  ],
+  "recommendedFor": [
+    "Design tools, whiteboards & visual editors",
+    "Multiplayer SaaS & creative AI studios",
+    "Component libraries & prototyping platforms"
+  ],
+  "keywords": [
+    "canvas",
+    "design",
+    "multiplayer",
+    "cursors",
+    "artboard",
+    "layers",
+    "studio",
+    "prototyping"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/StudioCanvasShell.tsx",
+    "templates/MultiplayerStage.tsx",
+    "templates/TokenInspectorPanel.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

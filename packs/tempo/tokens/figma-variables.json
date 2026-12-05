@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Tempo — Audio Studio",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#f8f9fa", "Dark": "#101012" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f1f3f5", "Dark": "#09090b" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#18181c" } },
+    { "name": "color/surface-hover", "type": "COLOR", "valuesByMode": { "Light": "#ebeff2", "Dark": "#24242b" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#e2e7ec", "Dark": "#2a2a32" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#111315", "Dark": "#f5f5f7" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#525866", "Dark": "#a1a1aa" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#128a3d", "Dark": "#1ed760" } },
+    { "name": "color/accent-ink", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#07140b" } },
+    { "name": "color/sky", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#38bdf8" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#f59e0b" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#dc2626", "Dark": "#f87171" } },
+    { "name": "color/favorite", "type": "COLOR", "valuesByMode": { "Light": "#be123c", "Dark": "#fb7185" } },
+    { "name": "color/violet", "type": "COLOR", "valuesByMode": { "Light": "#6d28d9", "Dark": "#a78bfa" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#1113151c", "Dark": "#f5f5f71a" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#128a3d", "Dark": "#1ed760" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#0369a1", "Dark": "#38bdf8" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#f59e0b" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#be123c", "Dark": "#fb7185" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#6d28d9", "Dark": "#a78bfa" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 12, "Dark": 12 } }
+  ]
+}

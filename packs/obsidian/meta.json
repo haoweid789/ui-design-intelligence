@@ -1,0 +1,120 @@
+{
+  "id": "obsidian",
+  "name": "Obsidian — Precision Workspace",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "saas-workspace",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Dark obsidian workspace system with hairline pricing columns, editorial case grids, and keyboard flows.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#08090a",
+    "surface": "#0f1011",
+    "ink": "#f7f8f8",
+    "accent": "#5e6ad2",
+    "highlight": "#828fff"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables reveals, beam sweeps, and arrow slides",
+    "keyboardNav": "Cmd/Ctrl+K opens command palette, J/K navigates rows, Esc closes panels, focus-visible indigo rings"
+  },
+  "motionProfile": [
+    "arrow-chevron-slide",
+    "cmdk-scale-in",
+    "surface-ladder-hover",
+    "staggered-list-reveal",
+    "hairline-beam"
+  ],
+  "recommendedFor": [
+    "Issue trackers, project workspaces & engineering tools",
+    "Keyboard-first SaaS apps & dark-mode developer consoles",
+    "High-density operational queues & triage workflows",
+    "AI engineering assistants & workflow orchestrators"
+  ],
+  "keywords": [
+    "obsidian",
+    "dark",
+    "saas",
+    "workspace",
+    "issue",
+    "tracker",
+    "command",
+    "palette",
+    "cmdk",
+    "indigo",
+    "inter",
+    "keyboard",
+    "productivity",
+    "dashboard",
+    "app",
+    "landing",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ScrollReveal.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/WorkspaceShell.tsx",
+    "templates/PricingColumns.tsx",
+    "templates/CustomerEditorialGrid.tsx",
+    "templates/IssueBadge.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.375rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/obsidian-hero.webp"
+  }
+}

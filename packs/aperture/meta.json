@@ -1,0 +1,118 @@
+{
+  "id": "aperture",
+  "name": "Aperture — Generative Cinema",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ai-creative",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Midnight-indigo generative media studio with cinematic dark hero frames, translucent glass pills, JetBrains Mono prompt decks, and storyboard rails.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0a0c14",
+    "surface": "#131726",
+    "ink": "#f5f7ff",
+    "accent": "#818cf8",
+    "highlight": "#f472b6"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables shutter reveals, render progress sweeps, and glass pill luminance pulses",
+    "keyboardNav": "Cmd+K command palette, Space toggles storyboard playback, Left/Right arrows scrub timeline keyframes, Esc clears filters before closing dialogs, focus-visible periwinkle rings"
+  },
+  "motionProfile": [
+    "frame-shutter-reveal",
+    "timeline-scrub-glide",
+    "glass-pill-glow",
+    "aspect-tile-lift",
+    "render-progress-sweep"
+  ],
+  "recommendedFor": [
+    "AI image & video generation studios",
+    "Film-festival editorial showreels & media showcases",
+    "Storyboard timelines, prompt parameter decks & render queues",
+    "Creative AI model hubs, pricing plans & developer docs"
+  ],
+  "keywords": [
+    "aperture",
+    "generative",
+    "cinema",
+    "video",
+    "storyboard",
+    "prompt",
+    "indigo",
+    "rose",
+    "glass",
+    "dark",
+    "editorial",
+    "timeline",
+    "render",
+    "ai-creative",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/CinemaStudioShell.tsx",
+    "templates/StoryboardTimelineRail.tsx",
+    "templates/PromptParameterDeck.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.5rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/aperture-hero.webp"
+  }
+}

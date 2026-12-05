@@ -1,0 +1,436 @@
+/* Console01 — Y2K Chrome Web — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Y2K 2001 Carbon-Indigo & Brushed-Periwinkle Console Chrome (Dark Default) */
+  --c1-bg: #151724;
+  --c1-app-bg: #10121d;
+  --c1-surface: #23283d;
+  --c1-surface-raised: #2b314b;
+  --c1-surface-hover: #323957;
+  --c1-surface-active: #3a4265;
+  --c1-panel-inset: #191c2c;
+  --c1-code-bg: #0e1019;
+  --c1-code-foreground: #e6ecff;
+  --c1-code-muted: #98a4cf;
+  --c1-code-border: #363e60;
+
+  /* Chrome Ink Ladder */
+  --c1-ink: #f2f5ff;
+  --c1-ink-secondary: #cfd7f5;
+  --c1-muted: #9ba7d4;
+  --c1-faint: #7582b3;
+
+  /* Glowing Amber LED Primary (#f59e0b + #120d00 dark ink = 9.9:1 AAA) & Periwinkle Highlight */
+  --c1-primary: #f59e0b;
+  --c1-primary-hover: #fbbf24;
+  --c1-primary-ink: #120d00;
+  --c1-amber-led: #f59e0b;
+  --c1-amber-deep: #d97706;
+  --c1-highlight: #818cf8;
+  --c1-highlight-ink: #0f1120;
+  --c1-circuit-cyan: #38bdf8;
+  --c1-emerald: #34d399;
+  --c1-crimson: #f87171;
+  --c1-crimson-ink: #1a0707;
+
+  /* Tinted Telemetry & LED Washes */
+  --c1-amber-wash: rgba(245, 158, 11, 0.16);
+  --c1-amber-border: rgba(245, 158, 11, 0.48);
+  --c1-indigo-wash: rgba(129, 140, 248, 0.16);
+  --c1-indigo-border: rgba(129, 140, 248, 0.42);
+  --c1-cyan-wash: rgba(56, 189, 248, 0.14);
+  --c1-cyan-border: rgba(56, 189, 248, 0.38);
+  --c1-emerald-wash: rgba(52, 211, 153, 0.14);
+  --c1-emerald-border: rgba(52, 211, 153, 0.38);
+  --c1-crimson-wash: rgba(248, 113, 113, 0.16);
+  --c1-crimson-border: rgba(248, 113, 113, 0.44);
+
+  /* Authentic Brushed-Metal Bevel Edges & Halftone Dots */
+  --c1-border: #3a4263;
+  --c1-border-strong: #525d8a;
+  --c1-bevel-light: rgba(242, 245, 255, 0.18);
+  --c1-bevel-dark: rgba(8, 10, 18, 0.72);
+  --c1-bevel-panel: inset 1px 1px 0 var(--c1-bevel-light), inset -1px -1px 0 var(--c1-bevel-dark), 0 8px 20px rgba(7, 9, 16, 0.42);
+  --c1-bevel-pressed: inset 1px 1px 0 var(--c1-bevel-dark), inset -1px -1px 0 var(--c1-bevel-light);
+  --c1-amber-glow: 0 0 12px rgba(245, 158, 11, 0.48);
+  --c1-halftone-dot: rgba(129, 140, 248, 0.15);
+  --backdrop: rgba(10, 12, 20, 0.78);
+  --c1-shadow-drawer: 0 24px 56px rgba(6, 8, 15, 0.76), 0 0 0 1px #525d8a;
+
+  /* Complete Semantic UI Bridge (Dark Default) */
+  --background: #151724;
+  --app-bg: #10121d;
+  --foreground: #f2f5ff;
+  --surface: #23283d;
+  --card: #23283d;
+  --card-foreground: #f2f5ff;
+  --popover: #2b314b;
+  --popover-foreground: #f2f5ff;
+  --primary: #f59e0b;
+  --primary-foreground: #120d00;
+  --secondary: #2b314b;
+  --secondary-foreground: #f2f5ff;
+  --muted: #191c2c;
+  --muted-foreground: #9ba7d4;
+  --accent: #f59e0b;
+  --accent-foreground: #120d00;
+  --highlight: #818cf8;
+  --highlight-foreground: #0f1120;
+  --success: #34d399;
+  --warning: #f59e0b;
+  --destructive: #f87171;
+  --destructive-foreground: #1a0707;
+  --border: #3a4263;
+  --border-strong: var(--c1-border-strong);
+  --input: #525d8a;
+  --ring: #f59e0b;
+
+  /* Crisp 4px Y2K Console Hardware Geometry */
+  --radius: 0.25rem;
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --c1-font-display: var(--font-barlow-condensed, "Barlow Condensed", ui-sans-serif, system-ui, sans-serif);
+  --c1-font-sans: var(--font-space-grotesk, "Space Grotesk", ui-sans-serif, system-ui, sans-serif);
+  --c1-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--c1-font-display);
+  --font-sans: var(--c1-font-sans);
+  --font-mono: var(--c1-font-mono);
+
+  /* Tactile Hardware Switch & LED Physics */
+  --duration-fast: 110ms;
+  --duration-base: 210ms;
+  --duration-slow: 340ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-detent: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #f59e0b;
+  --selection-bg: rgba(245, 158, 11, 0.28);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Colorblind-Safe Console HUD Telemetry Palette */
+  --chart-1: #f59e0b;
+  --chart-2: #818cf8;
+  --chart-3: #38bdf8;
+  --chart-4: #34d399;
+  --chart-5: #f87171;
+  --chart-grid: rgba(242, 245, 255, 0.1);
+  --chart-axis: #9ba7d4;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #191c2c;
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Brushed-Chrome Periwinkle Daylight Companion */
+  --c1-bg: #dce1f2;
+  --c1-app-bg: #ced5eb;
+  --c1-surface: #eef1fa;
+  --c1-surface-raised: #ffffff;
+  --c1-surface-hover: #e3e8f6;
+  --c1-surface-active: #d5ddf3;
+  --c1-panel-inset: #d8dff1;
+  --c1-code-bg: #151724;
+  --c1-code-foreground: #f2f5ff;
+  --c1-code-muted: #9ba7d4;
+  --c1-code-border: #3a4263;
+
+  --c1-ink: #151724;
+  --c1-ink-secondary: #2d334f;
+  --c1-muted: #4b547a;
+  --c1-faint: #677199;
+
+  /* Accessible Deep Amber Primary (#b45309 + #ffffff ink = 5.02:1 AA) */
+  --c1-primary: #b45309;
+  --c1-primary-hover: #92400e;
+  --c1-primary-ink: #ffffff;
+  --c1-amber-led: #d97706;
+  --c1-amber-deep: #92400e;
+  --c1-highlight: #4338ca;
+  --c1-highlight-ink: #ffffff;
+  --c1-circuit-cyan: #0369a1;
+  --c1-emerald: #047857;
+  --c1-crimson: #be123c;
+  --c1-crimson-ink: #ffffff;
+
+  --c1-amber-wash: rgba(180, 83, 9, 0.12);
+  --c1-amber-border: rgba(180, 83, 9, 0.34);
+  --c1-indigo-wash: rgba(67, 56, 202, 0.1);
+  --c1-indigo-border: rgba(67, 56, 202, 0.3);
+  --c1-cyan-wash: rgba(3, 105, 161, 0.1);
+  --c1-cyan-border: rgba(3, 105, 161, 0.3);
+  --c1-emerald-wash: rgba(4, 120, 87, 0.1);
+  --c1-emerald-border: rgba(4, 120, 87, 0.3);
+  --c1-crimson-wash: rgba(190, 18, 60, 0.1);
+  --c1-crimson-border: rgba(190, 18, 60, 0.32);
+
+  --c1-border: #aab4d6;
+  --c1-border-strong: #7b89ba;
+  --c1-bevel-light: rgba(255, 255, 255, 0.85);
+  --c1-bevel-dark: rgba(45, 51, 79, 0.24);
+  --c1-bevel-panel: inset 1px 1px 0 var(--c1-bevel-light), inset -1px -1px 0 var(--c1-bevel-dark), 0 4px 12px rgba(21, 23, 36, 0.08);
+  --c1-bevel-pressed: inset 1px 1px 0 var(--c1-bevel-dark), inset -1px -1px 0 var(--c1-bevel-light);
+  --c1-amber-glow: 0 0 8px rgba(180, 83, 9, 0.3);
+  --c1-halftone-dot: rgba(67, 56, 202, 0.14);
+  --backdrop: rgba(21, 23, 36, 0.48);
+  --c1-shadow-drawer: 0 20px 44px rgba(21, 23, 36, 0.18), 0 0 0 1px #7b89ba;
+
+  --background: #dce1f2;
+  --app-bg: #ced5eb;
+  --foreground: #151724;
+  --surface: #eef1fa;
+  --card: #eef1fa;
+  --card-foreground: #151724;
+  --popover: #ffffff;
+  --popover-foreground: #151724;
+  --primary: #b45309;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #151724;
+  --muted: #d8dff1;
+  --muted-foreground: #4b547a;
+  --accent: #b45309;
+  --accent-foreground: #ffffff;
+  --highlight: #4338ca;
+  --highlight-foreground: #ffffff;
+  --success: #047857;
+  --warning: #b45309;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #aab4d6;
+  --border-strong: var(--c1-border-strong);
+  --input: #7b89ba;
+  --ring: #b45309;
+
+  --focus-ring: #b45309;
+  --selection-bg: rgba(180, 83, 9, 0.18);
+
+  --chart-1: #b45309;
+  --chart-2: #4338ca;
+  --chart-3: #0369a1;
+  --chart-4: #047857;
+  --chart-5: #be123c;
+  --chart-grid: rgba(21, 23, 36, 0.12);
+  --chart-axis: #4b547a;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #d8dff1;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Shell & Typography */
+.c1-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.c1-halftone {
+  background-image: radial-gradient(var(--c1-halftone-dot) 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+
+.c1-display {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  line-height: 1.04;
+}
+
+.c1-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature Beveled Metal Faceplate Surfaces */
+.c1-bevel-panel {
+  background-color: var(--surface);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--c1-bevel-panel);
+}
+
+.c1-btn-bevel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border-radius: var(--radius);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: inset 1px 1px 0 var(--c1-bevel-light), inset -1px -1px 0 var(--c1-bevel-dark);
+  transition:
+    transform var(--duration-fast) var(--ease-detent),
+    background-color var(--duration-fast) var(--ease-snappy),
+    box-shadow var(--duration-fast) var(--ease-snappy);
+}
+
+.c1-btn-bevel:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: var(--c1-bevel-pressed);
+}
+
+.c1-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border: 1px solid var(--c1-amber-deep);
+}
+
+.c1-btn-primary:hover:not(:disabled) {
+  background-color: var(--c1-primary-hover);
+}
+
+/* Registered Console01 Y2K Motion Keyframes */
+@keyframes c1-bevel-press-detent {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(1.5px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes c1-amber-led-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.42;
+  }
+}
+
+@keyframes c1-circuit-trace-flow {
+  from {
+    stroke-dashoffset: 36;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes c1-cartridge-slot-slide {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes c1-marquee-pixel-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.c1-led-pulse {
+  animation: c1-amber-led-blink 1.8s steps(2, end) infinite;
+}
+
+.c1-circuit-flow {
+  stroke-dasharray: 6 6;
+  animation: c1-circuit-trace-flow 2.4s ease-in-out infinite;
+}
+
+.c1-slot-enter {
+  animation: c1-cartridge-slot-slide var(--duration-base) var(--ease-out) both;
+}
+
+.c1-marquee-track {
+  animation: c1-marquee-pixel-scroll 24s steps(120, end) infinite;
+}
+
+/* Progressive-Enhancement Scroll Reveal (Visible by default without JS) */
+.c1-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .c1-reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity var(--duration-slow) var(--ease-out) var(--c1-delay, 0ms),
+    transform var(--duration-slow) var(--ease-out) var(--c1-delay, 0ms);
+}
+
+.js-ready .c1-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Pause repeating ambient motion offscreen */
+[data-offscreen="true"],
+[data-offscreen="true"] * {
+  animation-play-state: paused !important;
+}
+
+/* Guaranteed No-JS Visibility */
+@media (scripting: none) {
+  .c1-reveal,
+  .js-ready .c1-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .c1-led-pulse,
+  .c1-circuit-flow,
+  .c1-slot-enter,
+  .c1-marquee-track {
+    animation: none !important;
+  }
+
+  .c1-reveal,
+  .js-ready .c1-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .c1-btn-bevel {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Forced Colors / High Contrast Mode */
+@media (forced-colors: active) {
+  .c1-bevel-panel,
+  .c1-btn-bevel {
+    border: 1px solid CanvasText;
+    box-shadow: none;
+  }
+
+  .c1-btn-bevel:focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

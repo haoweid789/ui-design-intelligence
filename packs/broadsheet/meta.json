@@ -1,0 +1,118 @@
+{
+  "id": "broadsheet",
+  "name": "Broadsheet — Tech Editorial",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "media-editorial",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "1.25rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/broadsheet-hero.webp"
+  },
+  "tagline": "High-voltage dark tech magazine and chronological StoryStream feed with #3cffd0 acid-mint and #6c2eff violet color-block story tiles and 1px hairline borders.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#111114",
+    "surface": "#1c1c21",
+    "ink": "#f4f4f6",
+    "accent": "#3cffd0",
+    "highlight": "#6c2eff"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display; 15.22:1 AAA #0b0d0e ink on #3cffd0 acid-mint)",
+    "reducedMotion": "prefers-reduced-motion: reduce pauses StoryStream ticker glide and disables headline slam-in, border pop, bookmark snap, and reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K story & desk command palette, ArrowUp/ArrowDown/Enter palette selection, nested Esc closes topmost dialog or mobile drawer, focus-visible acid-mint rings"
+  },
+  "motionProfile": [
+    "headline-slam-in",
+    "story-tile-border-pop",
+    "stream-ticker-glide",
+    "bookmark-snap",
+    "category-pill-shift"
+  ],
+  "recommendedFor": [
+    "High-voltage technology journalism portals & chronological StoryStream newsrooms",
+    "Hardware review magazines, live-blog coverage desks & digital issue editions",
+    "Headless editorial CMS studios, content modeling storefronts & publishing consoles",
+    "Independent tech newsletters, research dispatches & media subscription hubs"
+  ],
+  "keywords": [
+    "broadsheet",
+    "editorial",
+    "media-editorial",
+    "magazine",
+    "journalism",
+    "storystream",
+    "newsroom",
+    "cms",
+    "publishing",
+    "dark",
+    "acid-mint",
+    "violet",
+    "color-block",
+    "hairline",
+    "space-grotesk"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/EditorialStreamShell.tsx",
+    "templates/StoryStreamTimeline.tsx",
+    "templates/FeatureBlockCard.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

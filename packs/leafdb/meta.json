@@ -1,0 +1,117 @@
+{
+  "id": "leafdb",
+  "name": "Leafdb — Document Database",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "devtools-nosql",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, CSS v4 @theme, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/leafdb-hero.webp"
+  },
+  "tagline": "Deep evergreen-slate document database studio pairing #00ed64 spring-leaf accents on #001e2b dark canopies with interactive JSON aggregation pipelines.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#001e2b",
+    "surface": "#062a3a",
+    "ink": "#f2f8f5",
+    "accent": "#00ed64",
+    "highlight": "#00684a"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Instrument Serif"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (15.99:1 AAA #f2f8f5 ink on #001e2b canopy, 10.89:1 AAA #001e2b ink on #00ed64 spring-leaf CTA, 6.82:1 AA #ffffff on #00684a light forest CTA)",
+    "reducedMotion": "prefers-reduced-motion: reduce freezes stage-pipe-flow and leaf-pulse-glow, disables doc-tree-expand, shard-bar-calibrate, drawer-smooth-slide, and scroll reveal transforms",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K database palette with ArrowUp/ArrowDown/Enter and nested Escape, Cmd/Ctrl+Enter pipeline run, Esc closes node inspector and mobile drawers with focus restore"
+  },
+  "motionProfile": [
+    "stage-pipe-flow",
+    "leaf-pulse-glow",
+    "doc-tree-expand",
+    "shard-bar-calibrate",
+    "drawer-smooth-slide"
+  ],
+  "recommendedFor": [
+    "Cloud document database studios & JSON collection browsers",
+    "Interactive aggregation pipeline builders & vector search consoles",
+    "Distributed replica set & sharded cluster topology monitors",
+    "Developer documentation portals, schema validators & tier pricing calculators"
+  ],
+  "keywords": [
+    "leafdb",
+    "document-database",
+    "nosql",
+    "json-pipeline",
+    "aggregation",
+    "vector-search",
+    "sharding",
+    "replica-set",
+    "evergreen-slate",
+    "spring-leaf",
+    "instrument-serif",
+    "devtools",
+    "cloud-database",
+    "dark"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/DocumentDbShell.tsx",
+    "templates/AggregationPipelineCard.tsx",
+    "templates/ClusterTopologyGrid.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

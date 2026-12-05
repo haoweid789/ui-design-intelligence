@@ -1,0 +1,387 @@
+/* Workstation — Tech Retail Design Tokens, Binary Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Binary Light-First Gallery Palette */
+  --ws-bg: #ffffff;
+  --ws-app-bg: #f8fafc;
+  --ws-surface: #f4f6f9;
+  --ws-surface-raised: #ffffff;
+  --ws-surface-muted: #e9eef5;
+  --ws-surface-hover: #edf1f7;
+
+  /* Binary Dark Studio Contrast Band */
+  --ws-dark-band: #0f172a;
+  --ws-dark-card: #17223a;
+  --ws-dark-ink: #f2f5fa;
+  --ws-dark-muted: #b0bdd4;
+  --ws-dark-border: rgba(242, 245, 250, 0.14);
+
+  /* Ink Hierarchy */
+  --ws-ink: #10141a;
+  --ws-ink-secondary: #2c3545;
+  --ws-muted: #4a5568;
+  --ws-faint: #647082;
+
+  /* Signal Blue Primary & Semantic Status */
+  --ws-signal: #0064e0;
+  --ws-signal-hover: #004fb3;
+  --ws-signal-ink: #ffffff;
+  --ws-signal-wash: rgba(0, 100, 224, 0.09);
+  --ws-signal-border: rgba(0, 100, 224, 0.30);
+  --ws-chevron: #0064e0;
+
+  --ws-success: #0d7a5f;
+  --ws-success-wash: rgba(13, 122, 95, 0.10);
+  --ws-warning: #b45309;
+  --ws-warning-wash: rgba(180, 83, 9, 0.10);
+  --ws-destructive: #c81e3a;
+  --ws-destructive-wash: rgba(200, 30, 58, 0.10);
+
+  /* Hairlines, Scrims & Hardware Plinth Elevation */
+  --ws-border: #dce3ec;
+  --ws-border-strong: #bcc7d6;
+  --ws-scrim-hero: linear-gradient(
+    98deg,
+    rgba(16, 20, 26, 0.84) 0%,
+    rgba(16, 20, 26, 0.56) 48%,
+    rgba(16, 20, 26, 0.14) 100%
+  );
+  --ws-backdrop: rgba(15, 23, 42, 0.56);
+  --ws-shadow-card: 0 1px 2px rgba(16, 20, 26, 0.05),
+    0 12px 28px -14px rgba(15, 23, 42, 0.12);
+  --ws-shadow-elevated: 0 22px 46px -16px rgba(15, 23, 42, 0.22),
+    0 2px 6px rgba(16, 20, 26, 0.06);
+  --ws-shadow-pill: 0 4px 12px -2px rgba(0, 100, 224, 0.28);
+  --ws-focus-ring: 0 0 0 3px rgba(0, 100, 224, 0.28);
+
+  /* Typography */
+  --ws-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --ws-font-display: var(--font-space-grotesk, "Space Grotesk", ui-sans-serif, system-ui, sans-serif);
+  --ws-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+  --font-sans: var(--ws-font-sans);
+  --font-display: var(--ws-font-display);
+  --font-mono: var(--ws-font-mono);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #ffffff;
+  --foreground: #10141a;
+  --surface: #f4f6f9;
+  --card: #f4f6f9;
+  --card-foreground: #10141a;
+  --popover: #ffffff;
+  --popover-foreground: #10141a;
+  --primary: #0064e0;
+  --primary-foreground: #ffffff;
+  --secondary: #e9eef5;
+  --secondary-foreground: #10141a;
+  --muted: #f4f6f9;
+  --muted-foreground: #4a5568;
+  --accent: #0f172a;
+  --accent-foreground: #ffffff;
+  --destructive: #c81e3a;
+  --destructive-foreground: #ffffff;
+  --success: #0d7a5f;
+  --warning: #b45309;
+  --border: #dce3ec;
+  --input: #cbd5e1;
+  --ring: #0064e0;
+
+  /* Geometry */
+  --radius: 0.5rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Motion Physics */
+  --duration-fast: 150ms;
+  --duration-base: 260ms;
+  --duration-slow: 440ms;
+  --ease-chevron: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-tile: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-out: var(--ease-chevron);
+
+  /* Interactive States */
+  --focus-ring: #0064e0;
+  --selection-bg: rgba(0, 100, 224, 0.16);
+  --disabled-opacity: 0.48;
+
+  /* Data Visualization Series */
+  --chart-1: #0064e0;
+  --chart-2: #0f172a;
+  --chart-3: #0d7a5f;
+  --chart-4: #b45309;
+  --chart-5: #c81e3a;
+  --chart-grid: rgba(16, 20, 26, 0.08);
+  --chart-axis: #4a5568;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f4f6f9;
+  --border-strong: #bcc7d6;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --ws-bg: #0b0e14;
+  --ws-app-bg: #080b10;
+  --ws-surface: #151a24;
+  --ws-surface-raised: #1c2331;
+  --ws-surface-muted: #1f2736;
+  --ws-surface-hover: #242d3f;
+
+  --ws-dark-band: #111622;
+  --ws-dark-card: #1a2233;
+  --ws-dark-ink: #f2f5fa;
+  --ws-dark-muted: #9aa7bc;
+  --ws-dark-border: rgba(242, 245, 250, 0.14);
+
+  --ws-ink: #f2f5fa;
+  --ws-ink-secondary: #d4dce8;
+  --ws-muted: #9aa7bc;
+  --ws-faint: #7d8ba3;
+
+  /* Accessible Signal Blue (#2563eb + white = 5.17:1 AA; #60a5fa links/chevrons = 7.6:1 AAA) */
+  --ws-signal: #2563eb;
+  --ws-signal-hover: #1d4ed8;
+  --ws-signal-ink: #ffffff;
+  --ws-signal-wash: rgba(59, 130, 246, 0.16);
+  --ws-signal-border: rgba(96, 165, 250, 0.36);
+  --ws-chevron: #60a5fa;
+
+  --ws-success: #34d399;
+  --ws-success-wash: rgba(52, 211, 153, 0.14);
+  --ws-warning: #fbbf24;
+  --ws-warning-wash: rgba(251, 191, 36, 0.14);
+  --ws-destructive: #f87171;
+  --ws-destructive-wash: rgba(248, 113, 113, 0.15);
+
+  --ws-border: #263042;
+  --ws-border-strong: #37455e;
+  --ws-scrim-hero: linear-gradient(
+    98deg,
+    rgba(11, 14, 20, 0.90) 0%,
+    rgba(11, 14, 20, 0.64) 48%,
+    rgba(11, 14, 20, 0.24) 100%
+  );
+  --ws-backdrop: rgba(4, 7, 12, 0.76);
+  --ws-shadow-card: inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 16px 36px -14px rgba(0, 0, 0, 0.55);
+  --ws-shadow-elevated: inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 24px 56px -16px rgba(0, 0, 0, 0.72);
+  --ws-shadow-pill: 0 4px 16px -2px rgba(37, 99, 235, 0.42);
+  --ws-focus-ring: 0 0 0 3px rgba(96, 165, 250, 0.36);
+
+  --background: #0b0e14;
+  --foreground: #f2f5fa;
+  --surface: #151a24;
+  --card: #151a24;
+  --card-foreground: #f2f5fa;
+  --popover: #1c2331;
+  --popover-foreground: #f2f5fa;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --secondary: #1f2736;
+  --secondary-foreground: #f2f5fa;
+  --muted: #151a24;
+  --muted-foreground: #9aa7bc;
+  --accent: #f2f5fa;
+  --accent-foreground: #0b0e14;
+  --destructive: #f87171;
+  --destructive-foreground: #0b0e14;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --border: #263042;
+  --input: #37455e;
+  --ring: #60a5fa;
+
+  --focus-ring: #60a5fa;
+  --selection-bg: rgba(59, 130, 246, 0.28);
+
+  --chart-1: #3b82f6;
+  --chart-2: #60a5fa;
+  --chart-3: #34d399;
+  --chart-4: #fbbf24;
+  --chart-5: #f87171;
+  --chart-grid: rgba(242, 245, 250, 0.10);
+  --chart-axis: #9aa7bc;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #151a24;
+  --border-strong: #37455e;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Root & Precision Tabular Typography */
+.ws-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.ws-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+.ws-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature Precision Chevron Micro-Slide */
+.ws-chevron-cta .ws-chevron-icon {
+  color: var(--ws-chevron);
+  transition: transform var(--duration-fast) var(--ease-chevron);
+}
+
+.ws-chevron-cta:hover .ws-chevron-icon {
+  transform: translate3d(4px, 0, 0);
+}
+
+/* Hardware Product Plinth Elevation */
+.ws-device-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--ws-shadow-card);
+  transition:
+    transform var(--duration-base) var(--ease-tile),
+    border-color var(--duration-fast) var(--ease-snap),
+    box-shadow var(--duration-base) var(--ease-tile);
+}
+
+.ws-device-card:hover {
+  transform: translate3d(0, -3px, 0);
+  border-color: var(--ws-signal-border);
+  box-shadow: var(--ws-shadow-elevated);
+}
+
+/* Binary Dark Studio Band */
+.ws-studio-dark {
+  background-color: var(--ws-dark-band);
+  color: var(--ws-dark-ink);
+}
+
+/* Compositor-Only Motion Keyframes */
+@keyframes wsChevronSlide {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(4px, 0, 0);
+  }
+}
+
+@keyframes wsDeviceTileRise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes wsConfigPriceSettle {
+  0% {
+    opacity: 0.45;
+    transform: translate3d(0, 4px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes wsBandPolarityFade {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes wsTelemetryPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.48;
+    transform: scale(0.92);
+  }
+}
+
+.ws-price-settle {
+  animation: wsConfigPriceSettle 220ms var(--ease-snap) both;
+}
+
+.ws-live-dot {
+  animation: wsTelemetryPulse 2.4s ease-in-out infinite;
+}
+
+[data-offscreen="true"] .ws-live-dot {
+  animation-play-state: paused !important;
+}
+
+/* Progressive-Enhancement Scroll Reveal (Visible Without JS) */
+.ws-reveal {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity var(--duration-slow) var(--ease-tile) var(--ws-delay, 0ms),
+    transform var(--duration-slow) var(--ease-tile) var(--ws-delay, 0ms);
+}
+
+.js-ready .ws-reveal:not(.is-in) {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+}
+
+.ws-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js-ready .ws-reveal:not(.is-in),
+  .ws-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Accessibility: Windows High Contrast / Forced Colors */
+@media (forced-colors: active) {
+  .ws-device-card,
+  .ws-studio-dark {
+    border: 1px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

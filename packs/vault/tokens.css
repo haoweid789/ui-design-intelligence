@@ -1,0 +1,511 @@
+/* Vault — Crypto Exchange — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+/* Dark-First Institutional Trading-Floor Slate Default */
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Core Trading-Floor Slate Surface Ladder */
+  --vt-bg: #0b0e11;
+  --vt-app-bg: #080a0d;
+  --vt-surface: #161a1e;
+  --vt-surface-2: #1e2329;
+  --vt-surface-3: #2b3139;
+  --vt-surface-hover: #232830;
+
+  /* Ink Hierarchy (WCAG 2.2 AA/AAA Verified on Slate) */
+  --vt-ink: #eaecef;
+  --vt-ink-secondary: #b7bdc6;
+  --vt-muted: #848e9c;
+  --vt-faint: #5e6673;
+
+  /* Bullion Gold Primary Accent (ALWAYS Paired with #0b0e11 Dark Ink — 10.74:1 AAA) */
+  --vt-gold: #f0b90b;
+  --vt-gold-hover: #fcd535;
+  --vt-gold-ink: #f0b90b;
+  --vt-on-gold: #0b0e11;
+
+  /* Orderbook & Execution Semantics (Bid Emerald & Ask Crimson) */
+  --vt-bid: #0ecb81;
+  --vt-bid-hover: #22d992;
+  --vt-on-bid: #0b0e11;
+  --vt-bid-wash: rgba(14, 203, 129, 0.14);
+  --vt-bid-border: rgba(14, 203, 129, 0.34);
+
+  --vt-ask: #f6465d;
+  --vt-ask-hover: #ff5c72;
+  --vt-on-ask: #0b0e11;
+  --vt-ask-wash: rgba(246, 70, 93, 0.15);
+  --vt-ask-border: rgba(246, 70, 93, 0.34);
+
+  /* Funding & Custody Telemetry Accents */
+  --vt-cyan: #38bdf8;
+  --vt-cyan-wash: rgba(56, 189, 248, 0.14);
+  --vt-cyan-border: rgba(56, 189, 248, 0.34);
+
+  /* Crisp 1px Structural Hairlines & Elevation */
+  --vt-border: #2b3139;
+  --vt-border-strong: #474d57;
+  --vt-border-focus: #76808f;
+  --vt-shadow-module: 0 1px 0 rgba(0, 0, 0, 0.45);
+  --vt-shadow-overlay: 0 20px 44px -10px rgba(0, 0, 0, 0.72), 0 0 0 1px #474d57;
+  --vt-focus-halo: 0 0 0 2px #0b0e11, 0 0 0 4px #f0b90b;
+  --topbar-bg: rgba(11, 14, 17, 0.92);
+  --backdrop: rgba(6, 8, 10, 0.76);
+  --accent-wash: rgba(240, 185, 11, 0.14);
+
+  /* Semantic Status Washes (WCAG 2.2 AA+ Verified on Dark Slate) */
+  --success: #0ecb81;
+  --success-wash: rgba(14, 203, 129, 0.14);
+  --success-border: rgba(14, 203, 129, 0.34);
+  --warning: #f59e0b;
+  --warning-wash: rgba(245, 158, 11, 0.14);
+  --warning-border: rgba(245, 158, 11, 0.34);
+  --destructive: #f6465d;
+  --destructive-foreground: #0b0e11;
+  --destructive-wash: rgba(246, 70, 93, 0.15);
+  --destructive-border: rgba(246, 70, 93, 0.34);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --background: #0b0e11;
+  --app-bg: #080a0d;
+  --foreground: #eaecef;
+  --surface: #161a1e;
+  --card: #161a1e;
+  --card-foreground: #eaecef;
+  --popover: #1e2329;
+  --popover-foreground: #eaecef;
+  --primary: #f0b90b;
+  --primary-foreground: #0b0e11;
+  --secondary: #1e2329;
+  --secondary-foreground: #eaecef;
+  --muted: #2b3139;
+  --muted-foreground: #848e9c;
+  --accent: #f0b90b;
+  --accent-foreground: #0b0e11;
+  --highlight: #0ecb81;
+  --border: #2b3139;
+  --input: #474d57;
+  --ring: #f0b90b;
+
+  /* Terminal Geometry Ladder (Crisp 4px Default Modules & Controls) */
+  --radius: 0.25rem;
+  --radius-btn: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --vt-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, "Segoe UI", sans-serif);
+  --vt-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace);
+  --font-sans: var(--vt-font-sans);
+  --font-mono: var(--vt-font-mono);
+  --font-display: var(--vt-font-sans);
+
+  /* Zero-Latency Motion Physics */
+  --duration-instant: 90ms;
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 360ms;
+  --ease-snap: cubic-bezier(0.2, 0, 0, 1);
+  --ease-depth: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-toast: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* Interactive States */
+  --focus-ring: #f0b90b;
+  --selection-bg: rgba(240, 185, 11, 0.28);
+  --disabled-opacity: 0.46;
+
+  /* 5-Series Exchange Data Visualization Palette (All >= 4.96:1 on #161a1e) */
+  --chart-1: #f0b90b;
+  --chart-2: #0ecb81;
+  --chart-3: #f6465d;
+  --chart-4: #38bdf8;
+  --chart-5: #b7bdc6;
+  --chart-grid: rgba(234, 236, 239, 0.08);
+  --chart-axis: #848e9c;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #2b3139;
+  --border-strong: #474d57;
+}
+
+/* Light Transactional & Custody Mode Override */
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Light Transactional Surface Ladder */
+  --vt-bg: #fafafa;
+  --vt-app-bg: #f2f4f7;
+  --vt-surface: #ffffff;
+  --vt-surface-2: #f2f4f7;
+  --vt-surface-3: #e6e8ec;
+  --vt-surface-hover: #eaedf1;
+
+  /* Light Ink Hierarchy (WCAG 2.2 AA/AAA Verified) */
+  --vt-ink: #1e2329;
+  --vt-ink-secondary: #474d57;
+  --vt-muted: #5e6673;
+  --vt-faint: #76808f;
+
+  /* Accessible Light Bullion Accent (#c99400 Button with #0b0e11 Ink — 7.11:1 AAA) */
+  --vt-gold: #c99400;
+  --vt-gold-hover: #b58400;
+  --vt-gold-ink: #8a6400;
+  --vt-on-gold: #0b0e11;
+
+  /* Light Orderbook & Execution Semantics (All >= 5.17:1 AA on #fafafa & #ffffff) */
+  --vt-bid: #057a4b;
+  --vt-bid-hover: #04663f;
+  --vt-on-bid: #ffffff;
+  --vt-bid-wash: rgba(5, 122, 75, 0.12);
+  --vt-bid-border: rgba(5, 122, 75, 0.30);
+
+  --vt-ask: #c92a42;
+  --vt-ask-hover: #b02238;
+  --vt-on-ask: #ffffff;
+  --vt-ask-wash: rgba(201, 42, 66, 0.11);
+  --vt-ask-border: rgba(201, 42, 66, 0.28);
+
+  --vt-cyan: #0369a1;
+  --vt-cyan-wash: rgba(3, 105, 161, 0.10);
+  --vt-cyan-border: rgba(3, 105, 161, 0.28);
+
+  /* Light Borders & Elevation */
+  --vt-border: #e6e8ec;
+  --vt-border-strong: #cdd1d6;
+  --vt-border-focus: #5e6673;
+  --vt-shadow-module: 0 1px 2px rgba(30, 35, 41, 0.04);
+  --vt-shadow-overlay: 0 16px 36px -10px rgba(30, 35, 41, 0.16), 0 0 0 1px #cdd1d6;
+  --vt-focus-halo: 0 0 0 2px #ffffff, 0 0 0 4px #8a6400;
+  --topbar-bg: rgba(250, 250, 250, 0.92);
+  --backdrop: rgba(11, 14, 17, 0.52);
+  --accent-wash: rgba(201, 148, 0, 0.14);
+
+  /* Light Status Washes */
+  --success: #057a4b;
+  --success-wash: rgba(5, 122, 75, 0.11);
+  --success-border: rgba(5, 122, 75, 0.30);
+  --warning: #9a5504;
+  --warning-wash: rgba(154, 85, 4, 0.10);
+  --warning-border: rgba(154, 85, 4, 0.28);
+  --destructive: #c92a42;
+  --destructive-foreground: #ffffff;
+  --destructive-wash: rgba(201, 42, 66, 0.11);
+  --destructive-border: rgba(201, 42, 66, 0.28);
+
+  /* Light Semantic Bridge */
+  --background: #fafafa;
+  --app-bg: #f2f4f7;
+  --foreground: #1e2329;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #1e2329;
+  --popover: #ffffff;
+  --popover-foreground: #1e2329;
+  --primary: #c99400;
+  --primary-foreground: #0b0e11;
+  --secondary: #f2f4f7;
+  --secondary-foreground: #1e2329;
+  --muted: #e6e8ec;
+  --muted-foreground: #5e6673;
+  --accent: #c99400;
+  --accent-foreground: #0b0e11;
+  --highlight: #057a4b;
+  --border: #e6e8ec;
+  --input: #cdd1d6;
+  --ring: #8a6400;
+  --focus-ring: #8a6400;
+  --selection-bg: rgba(201, 148, 0, 0.24);
+
+  /* Light Data Visualization (All >= 5.38:1 AA on #ffffff) */
+  --chart-1: #8a6400;
+  --chart-2: #057a4b;
+  --chart-3: #c92a42;
+  --chart-4: #0369a1;
+  --chart-5: #474d57;
+  --chart-grid: rgba(30, 35, 41, 0.08);
+  --chart-axis: #5e6673;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #e6e8ec;
+  --border-strong: #cdd1d6;
+  --disabled-opacity: 0.45;
+}
+
+/* Structural & Trading-Floor Primitives */
+.vt-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02" 1, "cv03" 1, "cv04" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+.vt-module {
+  background-color: var(--surface);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--vt-shadow-module);
+}
+
+.vt-panel-overlay {
+  background-color: var(--popover);
+  color: var(--popover-foreground);
+  border: 1px solid var(--vt-border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--vt-shadow-overlay);
+}
+
+.vt-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius-btn);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-instant) var(--ease-snap),
+    transform var(--duration-instant) var(--ease-snap);
+}
+
+.vt-btn-primary:hover {
+  background-color: var(--vt-gold-hover);
+}
+
+.vt-btn-primary:active {
+  transform: scale(0.985);
+}
+
+.vt-btn-bid {
+  background-color: var(--vt-bid);
+  color: var(--vt-on-bid);
+  border-radius: var(--radius-btn);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-instant) var(--ease-snap),
+    transform var(--duration-instant) var(--ease-snap);
+}
+
+.vt-btn-bid:hover {
+  background-color: var(--vt-bid-hover);
+}
+
+.vt-btn-bid:active {
+  transform: scale(0.985);
+}
+
+.vt-btn-ask {
+  background-color: var(--vt-ask);
+  color: var(--vt-on-ask);
+  border-radius: var(--radius-btn);
+  font-weight: 600;
+  transition:
+    background-color var(--duration-instant) var(--ease-snap),
+    transform var(--duration-instant) var(--ease-snap);
+}
+
+.vt-btn-ask:hover {
+  background-color: var(--vt-ask-hover);
+}
+
+.vt-btn-ask:active {
+  transform: scale(0.985);
+}
+
+.vt-btn-secondary {
+  background-color: var(--secondary);
+  color: var(--secondary-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-btn);
+  transition:
+    background-color var(--duration-instant) var(--ease-snap),
+    border-color var(--duration-instant) var(--ease-snap);
+}
+
+.vt-btn-secondary:hover {
+  background-color: var(--vt-surface-hover);
+  border-color: var(--vt-border-strong);
+}
+
+.vt-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Compositor-Only Scroll Reveal (No-JS Safe via html.js-ready) */
+html.js-ready .vt-reveal {
+  opacity: 0;
+  transform: translate3d(0, 8px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-depth),
+    transform var(--duration-slow) var(--ease-depth);
+  transition-delay: var(--vt-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .vt-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Compositor-Only Trading Motion Keyframes */
+@keyframes vtDepthBarScale {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes vtPriceTickFlash {
+  0% {
+    opacity: 0.78;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes vtOrderFillToast {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes vtBookRowSnap {
+  from {
+    opacity: 0.6;
+    transform: translate3d(0, 3px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes vtTicketTabShift {
+  from {
+    opacity: 0;
+    transform: translate3d(5px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes vtLiveBeacon {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.84);
+  }
+}
+
+.vt-depth-bar {
+  transform-origin: right center;
+  animation: vtDepthBarScale var(--duration-base) var(--ease-depth) both;
+}
+
+.vt-depth-bar-left {
+  transform-origin: left center;
+  animation: vtDepthBarScale var(--duration-base) var(--ease-depth) both;
+}
+
+.vt-tick-flash {
+  animation: vtPriceTickFlash var(--duration-slow) var(--ease-out) both;
+  pointer-events: none;
+}
+
+.vt-fill-toast {
+  animation: vtOrderFillToast var(--duration-fast) var(--ease-toast) both;
+}
+
+.vt-book-row {
+  animation: vtBookRowSnap var(--duration-fast) var(--ease-snap) both;
+}
+
+.vt-tab-shift {
+  animation: vtTicketTabShift var(--duration-fast) var(--ease-snap) both;
+}
+
+.vt-live-beacon {
+  animation: vtLiveBeacon 2.4s var(--ease-out) infinite;
+}
+
+/* Pause ambient animations whenever a container scrolls offscreen */
+[data-offscreen="true"] *,
+[data-offscreen="true"] *::before,
+[data-offscreen="true"] *::after {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--foreground);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .vt-reveal,
+  html.js-ready .vt-reveal.is-in,
+  .vt-reveal,
+  .vt-reveal.is-in,
+  .vt-depth-bar,
+  .vt-depth-bar-left,
+  .vt-tick-flash,
+  .vt-fill-toast,
+  .vt-book-row,
+  .vt-tab-shift,
+  .vt-live-beacon,
+  .vt-btn-primary,
+  .vt-btn-bid,
+  .vt-btn-ask,
+  .vt-btn-secondary {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+  .vt-tick-flash {
+    opacity: 0 !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .vt-reveal,
+  .vt-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="dark"],
+  .dark,
+  [data-theme="light"],
+  .light {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+  }
+}

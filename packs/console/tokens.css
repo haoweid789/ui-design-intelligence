@@ -1,0 +1,565 @@
+/* Console — Internal Ops — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Warm Bone & Charcoal Operational Palette (Default Light) */
+  --cn-bg: #f5f4f0;
+  --cn-app-bg: #eceae3;
+  --cn-gutter: #efede7;
+  --cn-surface: #ffffff;
+  --cn-surface-raised: #f9f8f5;
+  --cn-surface-hover: #f0eee8;
+  --cn-surface-active: #e6e4dc;
+
+  /* Warm Charcoal Chrome & SQL / Log Code Wells */
+  --cn-chrome: #1c1b19;
+  --cn-chrome-ink: #f5f4f0;
+  --cn-chrome-muted: #b6b3ab;
+  --cn-chrome-blue: #60a5fa;
+  --cn-chrome-emerald: #34d399;
+  --cn-chrome-border: rgba(245, 244, 240, 0.14);
+  --cn-code-bg: #1c1b19;
+  --cn-code-foreground: #f3f2ee;
+  --cn-code-muted: #b2afa6;
+  --cn-code-border: #32302c;
+
+  /* Warm Charcoal Ink Hierarchy (Zero Pure #000000) */
+  --cn-ink: #1c1b19;
+  --cn-ink-secondary: #44413c;
+  --cn-muted: #635f57;
+  --cn-faint: #76726a;
+
+  /* Decisive Blue Primary & CI / Query Status Signals */
+  --cn-blue: #2563eb;
+  --cn-blue-hover: #1d4ed8;
+  --cn-blue-ink: #ffffff;
+  --cn-highlight: #1c1b19;
+  --cn-highlight-ink: #f5f4f0;
+  --cn-emerald: #047857;
+  --cn-emerald-ink: #047857;
+  --cn-amber: #b45309;
+  --cn-amber-ink: #b45309;
+  --cn-violet: #6d28d9;
+  --cn-violet-ink: #6d28d9;
+  --cn-crimson: #be123c;
+  --cn-crimson-ink: #be123c;
+
+  /* Soft Tinted Semantic Pill & Banner Washes */
+  --cn-blue-wash: rgba(37, 99, 235, 0.10);
+  --cn-blue-border: rgba(37, 99, 235, 0.28);
+  --cn-emerald-wash: rgba(4, 120, 87, 0.10);
+  --cn-emerald-border: rgba(4, 120, 87, 0.28);
+  --cn-amber-wash: rgba(180, 83, 9, 0.10);
+  --cn-amber-border: rgba(180, 83, 9, 0.28);
+  --cn-violet-wash: rgba(109, 40, 217, 0.10);
+  --cn-violet-border: rgba(109, 40, 217, 0.28);
+  --cn-crimson-wash: rgba(190, 18, 60, 0.10);
+  --cn-crimson-border: rgba(190, 18, 60, 0.30);
+
+  /* Warm Stone Hairlines & Restrained Pane Elevation */
+  --cn-border: #d8d5ce;
+  --cn-border-strong: #c4c0b7;
+  --cn-border-subtle: #e7e5de;
+  --backdrop: rgba(28, 27, 25, 0.44);
+  --cn-shadow-panel: 0 1px 2px rgba(28, 27, 25, 0.05);
+  --cn-shadow-drawer: 0 16px 40px rgba(28, 27, 25, 0.16), 0 2px 6px rgba(28, 27, 25, 0.06);
+  --cn-focus-glow: 0 0 0 2px #f5f4f0, 0 0 0 4px #2563eb;
+
+  /* Semantic UI Bridge (Light Default) */
+  --background: #f5f4f0;
+  --app-bg: #eceae3;
+  --foreground: #1c1b19;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #1c1b19;
+  --popover: #ffffff;
+  --popover-foreground: #1c1b19;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --secondary: #f0eee8;
+  --secondary-foreground: #1c1b19;
+  --muted: #efede7;
+  --muted-foreground: #635f57;
+  --accent: #2563eb;
+  --accent-foreground: #ffffff;
+  --highlight: #1c1b19;
+  --highlight-foreground: #f5f4f0;
+  --success: #047857;
+  --warning: #b45309;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #d8d5ce;
+  --input: #c4c0b7;
+  --ring: #2563eb;
+
+  /* Compact Utilitarian 4px Radii + Pill Action Scale */
+  --radius: 0.25rem;
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --cn-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --cn-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-sans: var(--cn-font-sans);
+  --font-mono: var(--cn-font-mono);
+  --font-display: var(--cn-font-sans);
+
+  /* Empirically Calibrated Operational Motion Physics */
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 400ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-decel: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-settle: cubic-bezier(0.24, 0.01, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Interactive States */
+  --focus-ring: #2563eb;
+  --selection-bg: rgba(37, 99, 235, 0.18);
+  --disabled-opacity: 0.48;
+
+  /* 5-Series Colorblind-Safe Operational & CI Telemetry Palette */
+  --chart-1: #2563eb;
+  --chart-2: #047857;
+  --chart-3: #6d28d9;
+  --chart-4: #b45309;
+  --chart-5: #be123c;
+  --chart-grid: rgba(28, 27, 25, 0.09);
+  --chart-axis: #635f57;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #efede7;
+  --border-strong: #c4c0b7;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Warm Charcoal Dark Mode Canvas & Inspector Panes */
+  --cn-bg: #141413;
+  --cn-app-bg: #10100f;
+  --cn-gutter: #191816;
+  --cn-surface: #1e1d1b;
+  --cn-surface-raised: #252421;
+  --cn-surface-hover: #2d2c28;
+  --cn-surface-active: #363430;
+
+  /* Dark Chrome & Code Wells */
+  --cn-chrome: #10100f;
+  --cn-chrome-ink: #f3f2ee;
+  --cn-chrome-muted: #aba89f;
+  --cn-chrome-blue: #60a5fa;
+  --cn-chrome-emerald: #34d399;
+  --cn-chrome-border: #2e2d29;
+  --cn-code-bg: #10100f;
+  --cn-code-foreground: #f3f2ee;
+  --cn-code-muted: #a3a097;
+  --cn-code-border: #2e2d29;
+
+  /* Warm Bone Ink Hierarchy on Dark */
+  --cn-ink: #f3f2ee;
+  --cn-ink-secondary: #cfcdc5;
+  --cn-muted: #a3a097;
+  --cn-faint: #7c7971;
+
+  /* Crisp Sky-Blue Accent (#60a5fa with #141413 AAA Ink) & Dark Status Signals */
+  --cn-blue: #60a5fa;
+  --cn-blue-hover: #93c5fd;
+  --cn-blue-ink: #141413;
+  --cn-highlight: #f3f2ee;
+  --cn-highlight-ink: #141413;
+  --cn-emerald: #34d399;
+  --cn-emerald-ink: #34d399;
+  --cn-amber: #fbbf24;
+  --cn-amber-ink: #fbbf24;
+  --cn-violet: #a78bfa;
+  --cn-violet-ink: #a78bfa;
+  --cn-crimson: #fb7185;
+  --cn-crimson-ink: #fb7185;
+
+  /* Dark Semantic Pill & Banner Washes */
+  --cn-blue-wash: rgba(96, 165, 250, 0.14);
+  --cn-blue-border: rgba(96, 165, 250, 0.34);
+  --cn-emerald-wash: rgba(52, 211, 153, 0.14);
+  --cn-emerald-border: rgba(52, 211, 153, 0.34);
+  --cn-amber-wash: rgba(251, 191, 36, 0.14);
+  --cn-amber-border: rgba(251, 191, 36, 0.34);
+  --cn-violet-wash: rgba(167, 139, 250, 0.14);
+  --cn-violet-border: rgba(167, 139, 250, 0.34);
+  --cn-crimson-wash: rgba(251, 113, 133, 0.14);
+  --cn-crimson-border: rgba(251, 113, 133, 0.36);
+
+  /* Warm Dark Hairlines & Low-Glare Elevation */
+  --cn-border: #2e2d29;
+  --cn-border-strong: #42403a;
+  --cn-border-subtle: #242320;
+  --backdrop: rgba(8, 8, 7, 0.72);
+  --cn-shadow-panel: 0 1px 0 rgba(243, 242, 238, 0.04) inset, 0 8px 24px rgba(0, 0, 0, 0.38);
+  --cn-shadow-drawer: 0 22px 54px rgba(0, 0, 0, 0.65), 0 0 0 1px #2e2d29;
+  --cn-focus-glow: 0 0 0 2px #141413, 0 0 0 4px #60a5fa;
+
+  /* Semantic UI Bridge (Dark) */
+  --background: #141413;
+  --app-bg: #10100f;
+  --foreground: #f3f2ee;
+  --surface: #1e1d1b;
+  --card: #1e1d1b;
+  --card-foreground: #f3f2ee;
+  --popover: #252421;
+  --popover-foreground: #f3f2ee;
+  --primary: #60a5fa;
+  --primary-foreground: #141413;
+  --secondary: #2d2c28;
+  --secondary-foreground: #f3f2ee;
+  --muted: #252421;
+  --muted-foreground: #a3a097;
+  --accent: #60a5fa;
+  --accent-foreground: #141413;
+  --highlight: #f3f2ee;
+  --highlight-foreground: #141413;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #141413;
+  --border: #2e2d29;
+  --input: #42403a;
+  --ring: #60a5fa;
+
+  /* Dark Interactive States */
+  --focus-ring: #60a5fa;
+  --selection-bg: rgba(96, 165, 250, 0.26);
+
+  /* Dark 5-Series Operational Telemetry Palette */
+  --chart-1: #60a5fa;
+  --chart-2: #34d399;
+  --chart-3: #a78bfa;
+  --chart-4: #fbbf24;
+  --chart-5: #fb7185;
+  --chart-grid: rgba(243, 242, 238, 0.09);
+  --chart-axis: #a3a097;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #252421;
+  --border-strong: #42403a;
+  --disabled-opacity: 0.45;
+}
+
+/* Structural Primitives */
+.cn-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.cn-display {
+  font-family: var(--font-display);
+  font-weight: 300;
+  letter-spacing: -0.025em;
+  line-height: 1.06;
+}
+
+.cn-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.cn-pane {
+  background-color: var(--surface);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--cn-shadow-panel);
+}
+
+.cn-gutter {
+  background-color: var(--cn-gutter);
+  color: var(--muted-foreground);
+}
+
+.cn-chrome {
+  background-color: var(--cn-chrome);
+  color: var(--cn-chrome-ink);
+  border-bottom: 1px solid var(--cn-chrome-border);
+}
+
+.cn-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 500;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy);
+}
+
+.cn-btn-primary:hover {
+  background-color: var(--cn-blue-hover);
+}
+
+.cn-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.cn-btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--highlight);
+  color: var(--highlight-foreground);
+  font-weight: 500;
+  transition:
+    opacity var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy);
+}
+
+.cn-btn-pill:hover {
+  opacity: 0.9;
+}
+
+.cn-btn-pill:active {
+  transform: scale(0.98);
+}
+
+.cn-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border-radius: var(--radius-pill);
+  background-color: transparent;
+  color: var(--foreground);
+  border: 1px solid var(--input);
+  font-weight: 500;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.cn-btn-outline:hover {
+  background-color: var(--secondary);
+  border-color: var(--cn-border-strong);
+}
+
+.cn-row-interactive {
+  position: relative;
+  transition: background-color var(--duration-fast) var(--ease-snappy);
+}
+
+.cn-row-interactive:hover {
+  background-color: var(--cn-surface-hover);
+}
+
+/* Progressive Scroll Reveal (No-JS Safe) */
+html.js-ready .cn-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--cn-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .cn-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Console Motion Keyframes */
+@keyframes cnGridPanelSettle {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes cnQueryRunPulse {
+  0%,
+  100% {
+    opacity: 0.38;
+    transform: scaleX(0.32);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes cnRowSelectSnap {
+  from {
+    opacity: 0.35;
+    transform: scaleY(0.35);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+@keyframes cnDrawerCrispOpen {
+  from {
+    opacity: 0;
+    transform: translate3d(12px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes cnStatusDotFade {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.32;
+    transform: scale(0.86);
+  }
+}
+
+@keyframes cnSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.46;
+  }
+  50% {
+    opacity: 0.84;
+  }
+}
+
+@keyframes cnBusFlow {
+  from {
+    stroke-dashoffset: 20;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.cn-panel-settle {
+  animation: cnGridPanelSettle 260ms var(--ease-settle) both;
+}
+
+.cn-query-pulse {
+  transform-origin: left center;
+  animation: cnQueryRunPulse 1.3s var(--ease-out) infinite;
+}
+
+.cn-row-snap {
+  transform-origin: center center;
+  animation: cnRowSelectSnap 160ms var(--ease-snappy) both;
+}
+
+.cn-drawer-open {
+  animation: cnDrawerCrispOpen var(--duration-base) var(--ease-decel) both;
+}
+
+.cn-status-dot {
+  animation: cnStatusDotFade 1.8s var(--ease-out) infinite;
+}
+
+.cn-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius);
+  animation: cnSkeletonPulse 1.5s ease-in-out infinite;
+}
+
+.cn-bus-flow {
+  stroke-dasharray: 5 5;
+  animation: cnBusFlow 1.8s steps(20, end) infinite;
+}
+
+.cn-bus-flow-secondary {
+  stroke-dasharray: 3 5;
+  animation: cnBusFlow 2.6s steps(20, end) infinite;
+}
+
+/* Pause Ambient Animations Whenever Container Scrolls Offscreen */
+[data-offscreen="true"] .cn-query-pulse,
+[data-offscreen="true"] .cn-status-dot,
+[data-offscreen="true"] .cn-skeleton,
+[data-offscreen="true"] .cn-bus-flow,
+[data-offscreen="true"] .cn-bus-flow-secondary,
+.cn-query-pulse[data-offscreen="true"],
+.cn-status-dot[data-offscreen="true"],
+.cn-skeleton[data-offscreen="true"],
+.cn-bus-flow[data-offscreen="true"],
+.cn-bus-flow-secondary[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .cn-reveal,
+  html.js-ready .cn-reveal.is-in,
+  .cn-reveal,
+  .cn-reveal.is-in,
+  .cn-btn-primary,
+  .cn-btn-pill,
+  .cn-btn-outline,
+  .cn-row-interactive,
+  .cn-panel-settle,
+  .cn-query-pulse,
+  .cn-row-snap,
+  .cn-drawer-open,
+  .cn-status-dot,
+  .cn-skeleton,
+  .cn-bus-flow,
+  .cn-bus-flow-secondary {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .cn-reveal,
+  .cn-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+    --highlight: Highlight;
+  }
+}

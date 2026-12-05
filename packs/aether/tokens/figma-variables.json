@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Aether — Weightless Frontier",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#121317" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f8f9fc", "Dark": "#0e0f12" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#f8f9fc", "Dark": "#18191d" } },
+    { "name": "color/surface-high", "type": "COLOR", "valuesByMode": { "Light": "#eff2f7", "Dark": "#212226" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#121317", "Dark": "#f8f9fc" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#45474d", "Dark": "#b2bbc5" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#3279f9", "Dark": "#8ab4f8" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#0ebc5f", "Dark": "#81c995" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#d93025", "Dark": "#f28b82" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#2122261f", "Dark": "#e6eaf01f" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#3279f9", "Dark": "#8ab4f8" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#0ebc5f", "Dark": "#81c995" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#de249e", "Dark": "#ff88d3" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#4d34cf", "Dark": "#a78bfa" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#45474d", "Dark": "#b2bbc5" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 16, "Dark": 16 } },
+    { "name": "radius/card", "type": "FLOAT", "valuesByMode": { "Light": 24, "Dark": 24 } }
+  ]
+}

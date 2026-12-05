@@ -1,0 +1,397 @@
+/* Touring — German Motorsport — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Dark Satin-Graphite Motorsport Palette (Default Dark, Sharp 2px Corners) */
+  --tr-bg: #0c0e12;
+  --tr-app-bg: #07090c;
+  --tr-surface: #161a22;
+  --tr-surface-raised: #1e2430;
+  --tr-surface-hover: #262e3d;
+  --tr-surface-active: #2f394c;
+  --tr-panel-inset: #101319;
+  --tr-code-bg: #07090c;
+  --tr-code-foreground: #f4f6fa;
+  --tr-code-muted: #95a0b5;
+  --tr-code-border: #272e3d;
+
+  /* Forged-White Ink Hierarchy */
+  --tr-ink: #f4f6fa;
+  --tr-ink-secondary: #cbd2e0;
+  --tr-muted: #95a0b5;
+  --tr-faint: #6c778e;
+
+  /* Motorsport Cobalt Primary & Tri-Tone Performance Accents */
+  --tr-cobalt: #1c69d4;
+  --tr-cobalt-hover: #1554ad;
+  --tr-cobalt-ink: #ffffff;
+  --tr-crimson: #e11d48;
+  --tr-crimson-ink: #ffffff;
+  --tr-ice: #38bdf8;
+  --tr-emerald: #34d399;
+  --tr-amber: #fbbf24;
+
+  /* Semantic Washes */
+  --tr-cobalt-wash: rgba(28, 105, 212, 0.16);
+  --tr-cobalt-border: rgba(28, 105, 212, 0.45);
+  --tr-crimson-wash: rgba(225, 29, 72, 0.16);
+  --tr-crimson-border: rgba(225, 29, 72, 0.42);
+  --tr-ice-wash: rgba(56, 189, 248, 0.14);
+  --tr-ice-border: rgba(56, 189, 248, 0.36);
+  --tr-emerald-wash: rgba(52, 211, 153, 0.14);
+  --tr-emerald-border: rgba(52, 211, 153, 0.36);
+  --tr-amber-wash: rgba(251, 191, 36, 0.14);
+  --tr-amber-border: rgba(251, 191, 36, 0.36);
+
+  /* Machined Borders & Specular Elevation */
+  --tr-border: #272e3d;
+  --tr-border-strong: #3b455b;
+  --backdrop: rgba(5, 7, 10, 0.8);
+  --tr-shadow-panel: inset 0 1px 0 rgba(255, 255, 255, 0.11), 0 12px 30px rgba(0, 0, 0, 0.42);
+  --tr-shadow-cobalt: 0 0 0 1px rgba(28, 105, 212, 0.55), 0 0 28px rgba(28, 105, 212, 0.22);
+  --tr-shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.76), 0 0 0 1px #3b455b;
+  --tr-focus-glow: 0 0 0 2px #0c0e12, 0 0 0 4px #38bdf8;
+
+  /* Semantic UI Bridge (Dark Default) */
+  --background: #0c0e12;
+  --app-bg: #07090c;
+  --foreground: #f4f6fa;
+  --surface: #161a22;
+  --card: #161a22;
+  --card-foreground: #f4f6fa;
+  --popover: #1e2430;
+  --popover-foreground: #f4f6fa;
+  --primary: #1c69d4;
+  --primary-foreground: #ffffff;
+  --secondary: #1e2430;
+  --secondary-foreground: #f4f6fa;
+  --muted: #181c26;
+  --muted-foreground: #95a0b5;
+  --accent: #1c69d4;
+  --accent-foreground: #ffffff;
+  --highlight: #e11d48;
+  --highlight-foreground: #ffffff;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #0c0e12;
+  --border: #272e3d;
+  --input: #3b455b;
+  --ring: #38bdf8;
+
+  /* Sharp 2px Machined Geometry */
+  --radius: 0.125rem;
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.125rem;
+  --radius-md: 0.125rem;
+
+  /* Typography */
+  --tr-font-display: var(--font-barlow-condensed, "Barlow Condensed", ui-sans-serif, system-ui, sans-serif);
+  --tr-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --tr-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--tr-font-display);
+  --font-sans: var(--tr-font-sans);
+  --font-mono: var(--tr-font-mono);
+
+  /* Mechanical Motorsport Motion */
+  --duration-fast: 150ms;
+  --duration-base: 280ms;
+  --duration-slow: 480ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --focus-ring: #38bdf8;
+  --selection-bg: rgba(28, 105, 212, 0.28);
+  --disabled-opacity: 0.45;
+
+  /* 5-Series Telemetry Palette */
+  --chart-1: #1c69d4;
+  --chart-2: #e11d48;
+  --chart-3: #38bdf8;
+  --chart-4: #34d399;
+  --chart-5: #fbbf24;
+  --chart-grid: rgba(244, 246, 250, 0.08);
+  --chart-axis: #95a0b5;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #181c26;
+  --border-strong: #3b455b;
+}
+
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  --tr-bg: #f4f5f7;
+  --tr-app-bg: #e9ecf1;
+  --tr-surface: #ffffff;
+  --tr-surface-raised: #f0f2f6;
+  --tr-surface-hover: #e5e9f0;
+  --tr-surface-active: #d9e1ee;
+  --tr-panel-inset: #eef1f6;
+  --tr-code-bg: #101216;
+  --tr-code-foreground: #f4f6fa;
+  --tr-code-muted: #95a0b5;
+  --tr-code-border: #272e3d;
+
+  --tr-ink: #101216;
+  --tr-ink-secondary: #373d4a;
+  --tr-muted: #555d6e;
+  --tr-faint: #70788a;
+
+  --tr-cobalt: #1554ad;
+  --tr-cobalt-hover: #104187;
+  --tr-cobalt-ink: #ffffff;
+  --tr-crimson: #be123c;
+  --tr-crimson-ink: #ffffff;
+  --tr-ice: #0284c7;
+  --tr-emerald: #047857;
+  --tr-amber: #b45309;
+
+  --tr-cobalt-wash: rgba(21, 84, 173, 0.1);
+  --tr-cobalt-border: rgba(21, 84, 173, 0.3);
+  --tr-crimson-wash: rgba(190, 18, 60, 0.1);
+  --tr-crimson-border: rgba(190, 18, 60, 0.3);
+  --tr-ice-wash: rgba(2, 132, 199, 0.1);
+  --tr-ice-border: rgba(2, 132, 199, 0.3);
+  --tr-emerald-wash: rgba(4, 120, 87, 0.1);
+  --tr-emerald-border: rgba(4, 120, 87, 0.3);
+  --tr-amber-wash: rgba(180, 83, 9, 0.1);
+  --tr-amber-border: rgba(180, 83, 9, 0.3);
+
+  --tr-border: #d6dbe5;
+  --tr-border-strong: #b7c0d0;
+  --backdrop: rgba(16, 18, 22, 0.56);
+  --tr-shadow-panel: 0 1px 2px rgba(16, 18, 22, 0.05);
+  --tr-shadow-cobalt: 0 0 0 1px rgba(21, 84, 173, 0.35);
+  --tr-shadow-modal: 0 24px 60px rgba(16, 18, 22, 0.2), 0 0 0 1px #b7c0d0;
+  --tr-focus-glow: 0 0 0 2px #ffffff, 0 0 0 4px #1554ad;
+
+  --background: #f4f5f7;
+  --app-bg: #e9ecf1;
+  --foreground: #101216;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #101216;
+  --popover: #ffffff;
+  --popover-foreground: #101216;
+  --primary: #1554ad;
+  --primary-foreground: #ffffff;
+  --secondary: #e9ecf1;
+  --secondary-foreground: #101216;
+  --muted: #e9ecf1;
+  --muted-foreground: #555d6e;
+  --accent: #1554ad;
+  --accent-foreground: #ffffff;
+  --highlight: #be123c;
+  --highlight-foreground: #ffffff;
+  --success: #047857;
+  --warning: #b45309;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #d6dbe5;
+  --input: #b7c0d0;
+  --ring: #1554ad;
+
+  --focus-ring: #1554ad;
+  --selection-bg: rgba(21, 84, 173, 0.16);
+
+  --chart-1: #1554ad;
+  --chart-2: #be123c;
+  --chart-3: #0284c7;
+  --chart-4: #047857;
+  --chart-5: #b45309;
+  --chart-grid: rgba(16, 18, 22, 0.08);
+  --chart-axis: #555d6e;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #e9ecf1;
+  --border-strong: #b7c0d0;
+  --disabled-opacity: 0.45;
+}
+
+/* Motorsport Precision Helpers */
+.tr-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tr-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 0.96;
+}
+
+.tr-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tr-panel {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--tr-shadow-panel);
+}
+
+.tr-tri-pinstripe {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  height: 4px;
+  width: 66px;
+}
+
+.tr-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  transition: background-color var(--duration-fast) var(--ease-snappy),
+    border-color var(--duration-fast) var(--ease-snappy);
+}
+
+.tr-btn-primary:hover {
+  background-color: var(--tr-cobalt-hover);
+  border-color: var(--tr-cobalt-hover);
+}
+
+/* Registered Motion Keyframes */
+@keyframes trTachometerSweep {
+  from {
+    stroke-dashoffset: 260;
+  }
+  to {
+    stroke-dashoffset: var(--tr-tach-offset, 48);
+  }
+}
+
+@keyframes trTriPinstripeDraw {
+  from {
+    transform: scaleX(0);
+    transform-origin: left center;
+  }
+  to {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+}
+
+@keyframes trTrimSwatchSnap {
+  from {
+    opacity: 0.7;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes trSpecCounterRoll {
+  from {
+    opacity: 0.5;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes trPanelPrecisionRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tr-tach-sweep {
+  animation: trTachometerSweep 480ms var(--ease-out) both;
+}
+
+.tr-pinstripe-draw {
+  animation: trTriPinstripeDraw 340ms var(--ease-out) both;
+}
+
+.tr-swatch-snap {
+  animation: trTrimSwatchSnap 180ms var(--ease-snappy) both;
+}
+
+.tr-counter-roll {
+  animation: trSpecCounterRoll 260ms var(--ease-out) both;
+}
+
+.tr-panel-rise {
+  animation: trPanelPrecisionRise 360ms var(--ease-out) both;
+}
+
+/* Progressive Scroll Reveal with No-JS Safety */
+.tr-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .tr-reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity var(--duration-slow) var(--ease-out) var(--tr-delay, 0ms),
+    transform var(--duration-slow) var(--ease-out) var(--tr-delay, 0ms);
+}
+
+.js-ready .tr-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+[data-offscreen="true"],
+[data-offscreen="true"] * {
+  animation-play-state: paused !important;
+}
+
+@media (scripting: none) {
+  .tr-reveal,
+  .js-ready .tr-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js-ready .tr-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .tr-panel,
+  .tr-btn-primary {
+    border: 1px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

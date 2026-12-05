@@ -1,0 +1,118 @@
+{
+  "id": "chrono",
+  "name": "Chrono — Scheduling & Booking",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "productivity-scheduling",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.5rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/chrono-hero.webp"
+  },
+  "tagline": "Crisp white scheduling and booking interface with inline hero widget chips and interactive slot pickers.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f3f4f6",
+    "ink": "#242424",
+    "accent": "#111111",
+    "highlight": "#22c55e"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Inter"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables reveal transforms, slot pop, and shimmer sweeps",
+    "keyboardNav": "Esc closes modals/drawers, focus trap in mobile drawer, Cmd/Ctrl+K opens command palette, focus-visible rings"
+  },
+  "motionProfile": [
+    "slot-snap",
+    "pill-reveal",
+    "calendar-fade",
+    "bevel-press",
+    "shimmer-sweep"
+  ],
+  "recommendedFor": [
+    "Appointment scheduling, round-robin routing & calendar booking flows",
+    "Team availability consoles, working hours editors & timezone pickers",
+    "Executive booking pages, consultation marketplaces & intake workflows",
+    "High-trust B2B scheduling dashboards, event-type managers & sync consoles"
+  ],
+  "keywords": [
+    "chrono",
+    "calendar",
+    "booking",
+    "scheduling",
+    "slots",
+    "timezone",
+    "meetings",
+    "availability",
+    "productivity",
+    "saas",
+    "dashboard",
+    "landing",
+    "forms",
+    "auth",
+    "settings"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/BookingCalendarShell.tsx",
+    "templates/BookingSlotPicker.tsx",
+    "templates/AvailabilityScheduleEditor.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

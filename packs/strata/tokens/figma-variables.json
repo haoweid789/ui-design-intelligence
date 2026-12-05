@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Strata — Database Studio",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#fcfcfc", "Dark": "#121212" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f8faf9", "Dark": "#0f0f0f" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#f4f5f4", "Dark": "#1c1c1c" } },
+    { "name": "color/card", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#171717" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#171717", "Dark": "#ededed" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#525252", "Dark": "#a1a1aa" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#168053", "Dark": "#3ecf8e" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#3ecf8e", "Dark": "#3ecf8e" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#dc2626", "Dark": "#f87171" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#b45309", "Dark": "#fbbf24" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#1717171f", "Dark": "#ffffff1f" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#168053", "Dark": "#3ecf8e" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#3ecf8e", "Dark": "#6ee7b7" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#0284c7", "Dark": "#38bdf8" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#f59e0b", "Dark": "#fbbf24" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#dc2626", "Dark": "#f87171" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 8, "Dark": 8 } },
+    { "name": "radius/card", "type": "FLOAT", "valuesByMode": { "Light": 10.67, "Dark": 10.67 } }
+  ]
+}

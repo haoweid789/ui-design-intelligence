@@ -1,0 +1,118 @@
+{
+  "id": "showcase",
+  "name": "Showcase — Masonry Gallery",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "design-gallery",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Gallery-first white visual discovery and designer portfolio wall with glossy near-black pills, rose-crimson save actions, and crisp masonry shot grids.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "surface": "#f8f7f4",
+    "ink": "#0d0c22",
+    "accent": "#d92b6b",
+    "highlight": "#0d0c22"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Instrument Serif"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1360px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables card hover lift, heart bounce, pill slide, and modal scale transitions",
+    "keyboardNav": "Cmd/Ctrl+K discovery palette, Arrow keys navigate options and gallery items, Escape closes dropdowns and shot modals with trigger focus restore"
+  },
+  "motionProfile": [
+    "shot-card-lift",
+    "like-heart-bounce",
+    "filter-pill-slide",
+    "overlay-scrim-fade",
+    "modal-scale-settle"
+  ],
+  "recommendedFor": [
+    "Designer portfolio walls & visual inspiration galleries",
+    "Creative talent directories & curated studio storefronts",
+    "Masonry moodboard & color-swatch discovery hubs",
+    "Editorial lookbooks & art-directed creative marketplaces"
+  ],
+  "keywords": [
+    "showcase",
+    "gallery",
+    "masonry",
+    "portfolio",
+    "visual-discovery",
+    "creative",
+    "shots",
+    "rose",
+    "crimson",
+    "light",
+    "editorial",
+    "serif",
+    "pills",
+    "swatches",
+    "talent"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/GalleryShowcaseShell.tsx",
+    "templates/MasonryShotGrid.tsx",
+    "templates/ShotInspectorModal.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ],
+  "radius": "0.75rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/showcase-hero.webp"
+  }
+}

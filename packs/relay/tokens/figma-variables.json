@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "collection": "Relay — AI Chatbot & Support",
+  "modes": ["Light", "Dark"],
+  "variables": [
+    { "name": "color/background", "type": "COLOR", "valuesByMode": { "Light": "#ffffff", "Dark": "#0b1120" } },
+    { "name": "color/app-bg", "type": "COLOR", "valuesByMode": { "Light": "#f7f9fc", "Dark": "#080d1a" } },
+    { "name": "color/surface", "type": "COLOR", "valuesByMode": { "Light": "#fcfcfd", "Dark": "#131b2e" } },
+    { "name": "color/surface-sky", "type": "COLOR", "valuesByMode": { "Light": "#f0f7ff", "Dark": "#17223b" } },
+    { "name": "color/surface-navy", "type": "COLOR", "valuesByMode": { "Light": "#030d26", "Dark": "#030d26" } },
+    { "name": "color/ink", "type": "COLOR", "valuesByMode": { "Light": "#242f47", "Dark": "#f1f5f9" } },
+    { "name": "color/muted-ink", "type": "COLOR", "valuesByMode": { "Light": "#5b677d", "Dark": "#94a3b8" } },
+    { "name": "color/accent", "type": "COLOR", "valuesByMode": { "Light": "#0d66e9", "Dark": "#3b82f6" } },
+    { "name": "color/highlight", "type": "COLOR", "valuesByMode": { "Light": "#22c55e", "Dark": "#34d399" } },
+    { "name": "color/destructive", "type": "COLOR", "valuesByMode": { "Light": "#ef4444", "Dark": "#f87171" } },
+    { "name": "color/warning", "type": "COLOR", "valuesByMode": { "Light": "#9d4b0f", "Dark": "#fbbf24" } },
+    { "name": "color/border", "type": "COLOR", "valuesByMode": { "Light": "#d9dbe6", "Dark": "#f1f5f924" } },
+    { "name": "color/chart-1", "type": "COLOR", "valuesByMode": { "Light": "#0d66e9", "Dark": "#60a5fa" } },
+    { "name": "color/chart-2", "type": "COLOR", "valuesByMode": { "Light": "#22c55e", "Dark": "#34d399" } },
+    { "name": "color/chart-3", "type": "COLOR", "valuesByMode": { "Light": "#68a9f7", "Dark": "#93c5fd" } },
+    { "name": "color/chart-4", "type": "COLOR", "valuesByMode": { "Light": "#f59e0b", "Dark": "#fbbf24" } },
+    { "name": "color/chart-5", "type": "COLOR", "valuesByMode": { "Light": "#ef4444", "Dark": "#f87171" } },
+    { "name": "radius/default", "type": "FLOAT", "valuesByMode": { "Light": 8, "Dark": 8 } },
+    { "name": "radius/card", "type": "FLOAT", "valuesByMode": { "Light": 12, "Dark": 12 } }
+  ]
+}

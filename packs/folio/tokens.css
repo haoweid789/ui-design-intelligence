@@ -1,0 +1,463 @@
+/* Folio — Block Workspace — Design Tokens, Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Core Workspace Palette */
+  --fl-bg: #ffffff;
+  --fl-surface: #f6f5f4;
+  --fl-surface-100: #f9f9f8;
+  --fl-surface-warm: #f7f6f3;
+  --fl-ink: #191918;
+  --fl-ink-body: rgba(0, 0, 0, 0.9);
+  --fl-muted: #6f6e69;
+  --fl-faint: #8e8d87;
+
+  /* Editorial & Contextual Block Accents */
+  --fl-cta-dark: #000000;
+  --fl-accent: #2383e2;
+  --fl-blue-interactive: #0075de;
+  --fl-blue-soft: #e6f3fe;
+  --fl-accent-hover: #1b6ec2;
+  --fl-emerald: #1f4d3a;
+  --fl-danger: #eb5757;
+  --fl-amber: #d9730d;
+
+  /* Empirically Audited Contextual Block Tints & Pairings */
+  --fl-tint-blue: #f2f9ff;
+  --fl-tint-blue-ink: #1b6ec2;
+  --fl-tint-blue-border: rgba(35, 131, 226, 0.24);
+  --fl-tint-amber: #fff5ed;
+  --fl-tint-amber-ink: #9a5010;
+  --fl-tint-amber-border: rgba(217, 115, 13, 0.26);
+  --fl-tint-pink: #fbebf4;
+  --fl-tint-pink-ink: #c0264b;
+  --fl-tint-pink-border: rgba(235, 87, 87, 0.28);
+  --fl-tint-green: #dbeddb;
+  --fl-tint-green-ink: #1f4d3a;
+  --fl-tint-green-border: rgba(31, 77, 58, 0.24);
+  --fl-tint-gray: #f1f1ef;
+
+  /* Semantic Washes & Overlay Surfaces */
+  --accent-wash: rgba(35, 131, 226, 0.12);
+  --warning-wash: rgba(217, 115, 13, 0.12);
+  --destructive-wash: rgba(235, 87, 87, 0.12);
+  --topbar-bg: rgba(246, 245, 244, 0.88);
+  --backdrop: rgba(25, 25, 24, 0.48);
+
+  /* Structural Hairlines & Whisper Shadows */
+  --fl-border: color-mix(in srgb, #191918 12%, transparent);
+  --fl-border-strong: color-mix(in srgb, #191918 22%, transparent);
+  --fl-shadow-card: 0 0.7px 1.46px rgba(0, 0, 0, 0.016),
+    0 3px 9px rgba(0, 0, 0, 0.03);
+  --fl-shadow-popover: 0 12px 32px -8px rgba(15, 15, 15, 0.14),
+    0 0 0 1px rgba(15, 15, 15, 0.06);
+  --fl-focus-ring: 0 0 0 3px rgba(35, 131, 226, 0.25);
+
+  /* Fonts */
+  --fl-font-sans: var(--font-inter, "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif);
+  --fl-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, monospace);
+
+  /* shadcn/ui & Tailwind v4 Semantic Token Bridge */
+  --bg: #ffffff;
+  --background: #ffffff;
+  --app-bg: #f7f6f3;
+  --foreground: #191918;
+  --surface: #f6f5f4;
+  --card: #ffffff;
+  --card-foreground: #191918;
+  --popover: #ffffff;
+  --popover-foreground: #191918;
+  --primary: #2383e2;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f5f4;
+  --secondary-foreground: #191918;
+  --ink: #191918;
+  --muted: #f1f1ef;
+  --muted-foreground: #6f6e69;
+  --accent: #2383e2;
+  --accent-foreground: #ffffff;
+  --highlight: #1f4d3a;
+  --warning: #d9730d;
+  --danger: #eb5757;
+  --destructive: #eb5757;
+  --destructive-foreground: #ffffff;
+  --border: rgba(25, 25, 24, 0.12);
+  --input: rgba(25, 25, 24, 0.16);
+  --ring: #2383e2;
+  --radius: 0.375rem;
+
+  --font-sans: var(--fl-font-sans);
+  --font-mono: var(--fl-font-mono);
+  --font-display: var(--fl-font-sans);
+
+  /* Motion Tokens */
+  --duration-fast: 150ms;
+  --duration-base: 260ms;
+  --duration-slow: 420ms;
+  --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  --ease-pop: cubic-bezier(0.3, 1.6, 0.5, 1);
+  --ease-snappy: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-drawer: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Interactive States */
+  --focus-ring: #2383e2;
+  --selection-bg: rgba(35, 131, 226, 0.18);
+  --disabled-opacity: 0.5;
+
+  /* Data Visualization (5-Series Palette) */
+  --chart-1: #2383e2;
+  --chart-2: #1f4d3a;
+  --chart-3: #d9730d;
+  --chart-4: #9065b0;
+  --chart-5: #eb5757;
+  --chart-grid: rgba(25, 25, 24, 0.08);
+  --chart-axis: #6f6e69;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f1f1ef;
+  --border-strong: color-mix(in srgb, #191918 22%, transparent);
+  --success: #1f4d3a;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Dark Core Workspace Palette */
+  --fl-bg: #191918;
+  --fl-surface: #20201f;
+  --fl-surface-100: #262625;
+  --fl-surface-warm: #242423;
+  --fl-ink: #f4f4f2;
+  --fl-ink-body: rgba(244, 244, 242, 0.9);
+  --fl-muted: #a6a5a0;
+  --fl-faint: #7f7e79;
+
+  /* Dark Editorial Accents */
+  --fl-cta-dark: #f4f4f2;
+  --fl-accent: #4493f8;
+  --fl-blue-interactive: #5ca3ff;
+  --fl-blue-soft: #132132;
+  --fl-accent-hover: #69a9ff;
+  --fl-emerald: #34d399;
+  --fl-danger: #f87171;
+  --fl-amber: #fbbf24;
+
+  /* Dark Contextual Block Tints & Pairings */
+  --fl-tint-blue: #132132;
+  --fl-tint-blue-ink: #60a5fa;
+  --fl-tint-blue-border: rgba(96, 165, 250, 0.28);
+  --fl-tint-amber: #261c12;
+  --fl-tint-amber-ink: #fdba74;
+  --fl-tint-amber-border: rgba(251, 191, 36, 0.28);
+  --fl-tint-pink: #281520;
+  --fl-tint-pink-ink: #f472b6;
+  --fl-tint-pink-border: rgba(244, 114, 182, 0.28);
+  --fl-tint-green: #163628;
+  --fl-tint-green-ink: #6ee7b7;
+  --fl-tint-green-border: rgba(110, 231, 183, 0.28);
+  --fl-tint-gray: #262625;
+
+  /* Dark Semantic Washes & Overlay Surfaces */
+  --accent-wash: rgba(68, 147, 248, 0.18);
+  --warning-wash: rgba(251, 191, 36, 0.16);
+  --destructive-wash: rgba(248, 113, 113, 0.16);
+  --topbar-bg: rgba(32, 32, 31, 0.88);
+  --backdrop: rgba(10, 10, 10, 0.72);
+
+  /* Dark Hairlines & Shadows */
+  --fl-border: rgba(244, 244, 242, 0.13);
+  --fl-border-strong: rgba(244, 244, 242, 0.24);
+  --fl-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3),
+    0 8px 20px rgba(0, 0, 0, 0.35);
+  --fl-shadow-popover: 0 16px 40px -8px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(244, 244, 242, 0.1);
+  --fl-focus-ring: 0 0 0 3px rgba(68, 147, 248, 0.3);
+
+  /* Dark Semantic Bridge */
+  --bg: #191918;
+  --background: #191918;
+  --app-bg: #242423;
+  --foreground: #f4f4f2;
+  --surface: #20201f;
+  --card: #20201f;
+  --card-foreground: #f4f4f2;
+  --popover: #262625;
+  --popover-foreground: #f4f4f2;
+  --primary: #4493f8;
+  --primary-foreground: #09131e;
+  --secondary: #262625;
+  --secondary-foreground: #f4f4f2;
+  --ink: #f4f4f2;
+  --muted: #262625;
+  --muted-foreground: #a6a5a0;
+  --accent: #4493f8;
+  --accent-foreground: #09131e;
+  --highlight: #34d399;
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --destructive: #f87171;
+  --destructive-foreground: #191918;
+  --border: rgba(244, 244, 242, 0.13);
+  --input: rgba(244, 244, 242, 0.18);
+  --ring: #4493f8;
+
+  /* Dark Interactive States */
+  --focus-ring: #4493f8;
+  --selection-bg: rgba(68, 147, 248, 0.26);
+
+  /* Dark Data Visualization */
+  --chart-1: #4493f8;
+  --chart-2: #34d399;
+  --chart-3: #fbbf24;
+  --chart-4: #c084fc;
+  --chart-5: #f87171;
+  --chart-grid: rgba(244, 244, 242, 0.1);
+  --chart-axis: #a6a5a0;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #262625;
+  --border-strong: rgba(244, 244, 242, 0.24);
+  --success: #34d399;
+  --disabled-opacity: 0.45;
+}
+
+/* Base Workspace Surfaces & Typography Helpers */
+.fl-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--fl-font-sans);
+  font-feature-settings: "lnum" 1, "locl" 0, "ss01" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+.fl-surface {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--fl-shadow-card);
+  border-radius: var(--radius);
+}
+
+.fl-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  box-shadow: var(--fl-shadow-card);
+  border-radius: 12px;
+}
+
+.fl-tint-blue {
+  background-color: var(--fl-tint-blue);
+  color: var(--fl-tint-blue-ink);
+}
+
+.fl-tint-amber {
+  background-color: var(--fl-tint-amber);
+  color: var(--fl-tint-amber-ink);
+}
+
+.fl-tint-pink {
+  background-color: var(--fl-tint-pink);
+  color: var(--fl-tint-pink-ink);
+}
+
+.fl-tint-green {
+  background-color: var(--fl-tint-green);
+  color: var(--fl-tint-green-ink);
+}
+
+.fl-feather-mask {
+  background: radial-gradient(circle, var(--background) 38%, transparent 70%);
+}
+
+.fl-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius);
+  transition:
+    opacity var(--duration-fast) var(--ease-snappy),
+    transform 180ms var(--ease-spring);
+}
+
+.fl-btn-primary:hover {
+  opacity: 0.92;
+}
+
+.fl-arrow-cta svg,
+.fl-arrow-cta .fl-chevron {
+  transition: transform 200ms var(--ease-snappy);
+}
+
+.fl-arrow-cta:hover svg,
+.fl-arrow-cta:hover .fl-chevron {
+  transform: translateX(3px);
+}
+
+.fl-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Compositor-Only Slash Menu, Block Reveal & Toggle Primitives (Zero Blur Lag) */
+html.js-ready .fl-reveal {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--fl-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .fl-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.fl-pop-in {
+  animation: flPopIn 180ms var(--ease-spring) both;
+}
+
+.fl-hero-enter {
+  animation: flHeroEntrance 540ms var(--ease-out) both;
+}
+
+.fl-caret {
+  animation: flCaretBlink 900ms steps(2, start) infinite;
+}
+
+.fl-skeleton {
+  background-color: var(--muted);
+  animation: flSkeletonPulse 1.6s ease-in-out infinite;
+}
+
+.fl-accordion-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--duration-base) var(--ease-drawer),
+    opacity 200ms var(--ease-out);
+}
+
+.fl-accordion-body[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.fl-accordion-body > div {
+  overflow: hidden;
+}
+
+@keyframes flPopIn {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes flShimmer {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(100%, 0, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes flHeroEntrance {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes flCaretBlink {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  55%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes flSkeletonPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.92;
+  }
+}
+
+/* Pause ambient animations when containers are marked offscreen */
+[data-offscreen="true"] *,
+[data-offscreen="true"].fl-caret,
+[data-offscreen="true"].fl-skeleton {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .fl-reveal,
+  .fl-reveal,
+  .fl-pop-in,
+  .fl-hero-enter,
+  .fl-caret,
+  .fl-skeleton,
+  .fl-btn-primary,
+  .fl-arrow-cta svg,
+  .fl-arrow-cta .fl-chevron,
+  .fl-accordion-body {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    animation: none;
+  }
+}
+
+@media (scripting: none) {
+  .fl-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "zephyr",
+  "name": "Zephyr — Inference Cloud",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ai-infra",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "0.125rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/zephyr-hero.webp"
+  },
+  "tagline": "Stark monochrome and blueprint-grid GPU inference cloud with razor 2px corners, violet-amber throughput meters, and zero-fluff API benchmarks.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0a0a0c",
+    "surface": "#141418",
+    "ink": "#f4f4f6",
+    "accent": "#f97316",
+    "highlight": "#a78bfa"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "IBM Plex Mono",
+    "display": "Space Grotesk"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1280px",
+    "appContainer": "1440px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (18.01:1 AAA ink on #0a0a0c canvas; 7.06:1 AAA #0a0a0c ink on #f97316 signal orange; 5.18:1 AA white on #c2410c daylight orange)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables blueprint scan reveals, cluster cell snaps, calibration meter sweeps, tab underline draws, and metric tick pulses",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K inference command palette with ArrowUp/ArrowDown/Enter, Arrow navigation across GPU cluster matrix cells, nested Escape dismissal, and 2px signal-orange focus rings"
+  },
+  "motionProfile": [
+    "blueprint-scan-in",
+    "cluster-cell-snap",
+    "bar-calibrate-ease",
+    "tab-underline-draw",
+    "metric-tick-flash"
+  ],
+  "recommendedFor": [
+    "High-throughput LLM inference clouds, serverless endpoints & model routers",
+    "Dedicated GPU cluster orchestrators, VRAM schedulers & bare-metal rack consoles",
+    "Zero-fluff API benchmark portals, latency comparators & token pricing matrices",
+    "Developer CLI infrastructure, SDK docs & low-latency AI gateway dashboards"
+  ],
+  "keywords": [
+    "zephyr",
+    "inference",
+    "gpu",
+    "cluster",
+    "llm",
+    "benchmarks",
+    "throughput",
+    "latency",
+    "ttft",
+    "api",
+    "cli",
+    "blueprint",
+    "monochrome",
+    "orange",
+    "violet",
+    "sharp",
+    "dark",
+    "ai-infra",
+    "dashboard",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/InferenceCloudShell.tsx",
+    "templates/GpuClusterMatrix.tsx",
+    "templates/ThroughputBenchmarkTable.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

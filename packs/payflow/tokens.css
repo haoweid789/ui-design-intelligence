@@ -1,0 +1,526 @@
+/* Payflow — Global Payments — Design Tokens, Dual-Mode Semantic Bridge & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Warm Cream Editorial & Monochrome Payments Palette (Default Light) */
+  --pf-bg: #faf7f2;
+  --pf-app-bg: #f2ede4;
+  --pf-surface: #ffffff;
+  --pf-surface-raised: #ffffff;
+  --pf-surface-hover: #f5efe6;
+  --pf-surface-active: #ebe3d6;
+  --pf-panel-inset: #f4efe7;
+  --pf-band-ink: #111111;
+  --pf-band-sand: #f2ede4;
+  --pf-code-bg: #121110;
+  --pf-code-foreground: #faf7f2;
+  --pf-code-muted: #a8a29e;
+  --pf-code-border: #2e2a26;
+
+  /* Crisp Warm-Charcoal Ink Hierarchy */
+  --pf-ink: #111111;
+  --pf-ink-secondary: #3d3935;
+  --pf-muted: #59534d;
+  --pf-faint: #78716c;
+
+  /* Monochrome Jet Primary Pill + Vermilion-Amber Orbital Highlight */
+  --pf-primary: #111111;
+  --pf-primary-hover: #292524;
+  --pf-primary-ink: #faf7f2;
+  --pf-accent: #111111;
+  --pf-highlight: #ea580c;
+  --pf-highlight-ink: #111111;
+  --pf-signal-text: #c2410c;
+  --pf-badge-gold: #fbbf24;
+  --pf-badge-gold-ink: #111111;
+  --pf-success: #047857;
+  --pf-warning: #b45309;
+  --pf-crimson: #be123c;
+  --pf-cobalt: #1d4ed8;
+
+  /* Tinted Semantic Badge & Orbital Washes */
+  --pf-orange-wash: rgba(234, 88, 12, 0.12);
+  --pf-orange-border: rgba(194, 65, 12, 0.34);
+  --pf-gold-wash: rgba(251, 191, 36, 0.24);
+  --pf-gold-border: rgba(180, 83, 9, 0.36);
+  --pf-emerald-wash: rgba(4, 120, 87, 0.10);
+  --pf-emerald-border: rgba(4, 120, 87, 0.30);
+  --pf-crimson-wash: rgba(190, 18, 60, 0.10);
+  --pf-crimson-border: rgba(190, 18, 60, 0.30);
+  --pf-ink-wash: rgba(17, 17, 17, 0.07);
+
+  /* Hairlines & Atmospheric Cushioning Elevation */
+  --pf-border: #e3dcd0;
+  --pf-border-strong: #c8beb0;
+  --pf-border-subtle: #eee8dd;
+  --backdrop: rgba(18, 17, 16, 0.52);
+  --pf-shadow-nav: 0 4px 20px rgba(17, 17, 17, 0.05);
+  --pf-shadow-card: 0 12px 32px rgba(17, 17, 17, 0.06);
+  --pf-shadow-drawer: 0 24px 56px rgba(17, 17, 17, 0.16), 0 0 0 1px #e3dcd0;
+
+  /* Complete Semantic UI Bridge (Light Default) */
+  --background: #faf7f2;
+  --app-bg: #f2ede4;
+  --foreground: #111111;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --card-foreground: #111111;
+  --popover: #ffffff;
+  --popover-foreground: #111111;
+  --primary: #111111;
+  --primary-foreground: #faf7f2;
+  --secondary: #f2ede4;
+  --secondary-foreground: #111111;
+  --muted: #f2ede4;
+  --muted-foreground: #59534d;
+  --accent: #111111;
+  --accent-foreground: #faf7f2;
+  --highlight: #ea580c;
+  --highlight-foreground: #111111;
+  --success: #047857;
+  --warning: #b45309;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #e3dcd0;
+  --border-strong: var(--pf-border-strong);
+  --border-subtle: var(--pf-border-subtle);
+  --input: #c8beb0;
+  --ring: #111111;
+
+  /* Orbital Rounded & Capsule Scale (1rem Signature Card Radius) */
+  --radius: 1rem;
+  --radius-xs: 0.375rem;
+  --radius-sm: 0.625rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 9999px;
+
+  /* Colossal Display Plus Jakarta Sans + JetBrains Mono Tabular Ledger */
+  --pf-font-display: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --pf-font-sans: var(--font-plus-jakarta-sans, "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif);
+  --pf-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-display: var(--pf-font-display);
+  --font-sans: var(--pf-font-sans);
+  --font-mono: var(--pf-font-mono);
+
+  /* Tactile Orbital Motion Physics */
+  --duration-fast: 150ms;
+  --duration-base: 260ms;
+  --duration-slow: 420ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-decel: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-snappy: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.48, 0.64, 1);
+
+  /* Interactive States */
+  --focus-ring: #c2410c;
+  --selection-bg: rgba(234, 88, 12, 0.20);
+  --disabled-opacity: 0.45;
+
+  /* 5-Series Colorblind-Safe Payments Volume Palette */
+  --chart-1: #111111;
+  --chart-2: #ea580c;
+  --chart-3: #047857;
+  --chart-4: #1d4ed8;
+  --chart-5: #78716c;
+  --chart-grid: rgba(17, 17, 17, 0.08);
+  --chart-axis: #59534d;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #f2ede4;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Warm Espresso-Black Dark Companion Surfaces */
+  --pf-bg: #121110;
+  --pf-app-bg: #0c0b0a;
+  --pf-surface: #1d1b19;
+  --pf-surface-raised: #262320;
+  --pf-surface-hover: #2d2925;
+  --pf-surface-active: #36312c;
+  --pf-panel-inset: #171513;
+  --pf-band-ink: #0a0908;
+  --pf-band-sand: #181614;
+  --pf-code-bg: #0a0908;
+  --pf-code-foreground: #faf7f2;
+  --pf-code-muted: #a8a29e;
+  --pf-code-border: #302c28;
+
+  /* Warm Ivory Ink Hierarchy (17.65:1 AAA on #121110) */
+  --pf-ink: #faf7f2;
+  --pf-ink-secondary: #d6d3cd;
+  --pf-muted: #a8a29e;
+  --pf-faint: #7d7671;
+
+  /* Accessible Dark Primary Amber (#f59e0b + #121110 ink 8.78:1 AAA) & Inverted Ivory Capsules */
+  --pf-primary: #f59e0b;
+  --pf-primary-hover: #fbbf24;
+  --pf-primary-ink: #121110;
+  --pf-accent: #f59e0b;
+  --pf-highlight: #f59e0b;
+  --pf-highlight-ink: #121110;
+  --pf-signal-text: #fb923c;
+  --pf-badge-gold: #f59e0b;
+  --pf-badge-gold-ink: #121110;
+  --pf-success: #34d399;
+  --pf-warning: #fbbf24;
+  --pf-crimson: #fb7185;
+  --pf-cobalt: #60a5fa;
+
+  /* Dark Tinted Washes */
+  --pf-orange-wash: rgba(245, 158, 11, 0.16);
+  --pf-orange-border: rgba(245, 158, 11, 0.40);
+  --pf-gold-wash: rgba(251, 191, 36, 0.18);
+  --pf-gold-border: rgba(251, 191, 36, 0.42);
+  --pf-emerald-wash: rgba(52, 211, 153, 0.15);
+  --pf-emerald-border: rgba(52, 211, 153, 0.36);
+  --pf-crimson-wash: rgba(251, 113, 133, 0.15);
+  --pf-crimson-border: rgba(251, 113, 133, 0.38);
+  --pf-ink-wash: rgba(250, 247, 242, 0.08);
+
+  /* Dark Borders & Specular Top Rim */
+  --pf-border: #302c28;
+  --pf-border-strong: #47413b;
+  --pf-border-subtle: #24211e;
+  --backdrop: rgba(6, 5, 5, 0.78);
+  --pf-shadow-nav: inset 0 1px 0 rgba(250, 247, 242, 0.08), 0 8px 26px rgba(0, 0, 0, 0.42);
+  --pf-shadow-card: inset 0 1px 0 rgba(250, 247, 242, 0.10), 0 16px 38px rgba(0, 0, 0, 0.44);
+  --pf-shadow-drawer: 0 26px 64px rgba(0, 0, 0, 0.78), 0 0 0 1px #47413b;
+
+  /* Semantic UI Bridge (Dark) */
+  --background: #121110;
+  --app-bg: #0c0b0a;
+  --foreground: #faf7f2;
+  --surface: #1d1b19;
+  --card: #1d1b19;
+  --card-foreground: #faf7f2;
+  --popover: #262320;
+  --popover-foreground: #faf7f2;
+  --primary: #f59e0b;
+  --primary-foreground: #121110;
+  --secondary: #262320;
+  --secondary-foreground: #faf7f2;
+  --muted: #24211e;
+  --muted-foreground: #a8a29e;
+  --accent: #f59e0b;
+  --accent-foreground: #121110;
+  --highlight: #f59e0b;
+  --highlight-foreground: #121110;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --destructive: #fb7185;
+  --destructive-foreground: #121110;
+  --border: #302c28;
+  --border-strong: var(--pf-border-strong);
+  --border-subtle: var(--pf-border-subtle);
+  --input: #47413b;
+  --ring: #f59e0b;
+
+  /* Dark Interactive States */
+  --focus-ring: #f59e0b;
+  --selection-bg: rgba(245, 158, 11, 0.26);
+
+  /* Dark 5-Series Payments Palette */
+  --chart-1: #faf7f2;
+  --chart-2: #f59e0b;
+  --chart-3: #34d399;
+  --chart-4: #60a5fa;
+  --chart-5: #a8a29e;
+  --chart-grid: rgba(250, 247, 242, 0.09);
+  --chart-axis: #a8a29e;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #24211e;
+  --disabled-opacity: 0.45;
+}
+
+/* Editorial Monochrome & Orbital Primitives */
+.pf-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.pf-display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+.pf-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.pf-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--pf-shadow-card);
+}
+
+.pf-band-ink {
+  background-color: var(--pf-band-ink);
+  color: #faf7f2;
+}
+
+/* Capsule Monochrome Primary Button (18.88:1 AAA Light / 8.78:1 AAA Dark) */
+.pf-btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--primary);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy);
+}
+
+.pf-btn-pill:hover:not(:disabled) {
+  background-color: var(--pf-primary-hover);
+  border-color: var(--pf-primary-hover);
+}
+
+.pf-btn-pill:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+/* 2px Bordered Ring Twin Outline Pill */
+.pf-btn-ring {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--foreground);
+  background-color: var(--card);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  transition:
+    background-color var(--duration-fast) var(--ease-snappy),
+    transform var(--duration-fast) var(--ease-snappy);
+}
+
+.pf-btn-ring:hover:not(:disabled) {
+  background-color: var(--pf-surface-hover);
+}
+
+.pf-btn-ring:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+/* Satellite Circular Micro-CTA */
+.pf-satellite-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  background-color: var(--card);
+  color: var(--foreground);
+  border: 1.5px solid var(--border-strong);
+  box-shadow: var(--pf-shadow-nav);
+  transition: transform var(--duration-fast) var(--ease-spring);
+}
+
+.pf-satellite-btn:hover {
+  transform: scale(1.06);
+}
+
+/* Progressive Scroll Reveal (No-JS Safe) */
+html.js-ready .pf-reveal {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  transition-delay: var(--pf-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-ready .pf-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Signature Payflow Motion Keyframes (6 Compositor-Only Primitives) */
+@keyframes pfOrbitalPillSlide {
+  from {
+    opacity: 0;
+    transform: translate3d(-10px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pfHeadlineBoldRise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pfWalletCardFan {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes pfSendConfirmPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pfBandColorReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pfOrbitalPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.pf-orbital-slide {
+  animation: pfOrbitalPillSlide 240ms var(--ease-out) both;
+}
+
+.pf-headline-rise {
+  animation: pfHeadlineBoldRise 380ms var(--ease-decel) both;
+}
+
+.pf-wallet-fan {
+  animation: pfWalletCardFan 280ms var(--ease-out) both;
+  animation-delay: var(--pf-stagger, 0ms);
+}
+
+.pf-send-pop {
+  animation: pfSendConfirmPop 260ms var(--ease-spring) both;
+}
+
+.pf-band-reveal {
+  animation: pfBandColorReveal 360ms var(--ease-decel) both;
+}
+
+.pf-skeleton {
+  background-color: var(--muted);
+  border-radius: var(--radius-sm);
+  animation: pfOrbitalPulse 1.5s ease-in-out infinite;
+}
+
+.pf-orbit-dot {
+  animation: pfOrbitalPulse 2.2s ease-in-out infinite;
+}
+
+/* Pause Repeating Animations Whenever Enclosing Stage Is Offscreen */
+[data-offscreen="true"] .pf-skeleton,
+[data-offscreen="true"] .pf-orbit-dot,
+.pf-skeleton[data-offscreen="true"],
+.pf-orbit-dot[data-offscreen="true"] {
+  animation-play-state: paused !important;
+}
+
+::selection {
+  background: var(--selection-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js-ready .pf-reveal,
+  html.js-ready .pf-reveal.is-in,
+  .pf-reveal,
+  .pf-reveal.is-in,
+  .pf-btn-pill,
+  .pf-btn-ring,
+  .pf-satellite-btn,
+  .pf-orbital-slide,
+  .pf-headline-rise,
+  .pf-wallet-fan,
+  .pf-send-pop,
+  .pf-band-reveal,
+  .pf-skeleton,
+  .pf-orbit-dot {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (scripting: none) {
+  html.js-ready .pf-reveal,
+  .pf-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :root,
+  [data-theme="light"],
+  .light,
+  [data-theme="dark"],
+  .dark {
+    --border: CanvasText;
+    --border-strong: CanvasText;
+    --input: CanvasText;
+    --focus-ring: Highlight;
+    --accent: Highlight;
+    --primary: Highlight;
+    --highlight: Highlight;
+  }
+}

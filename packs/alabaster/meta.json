@@ -1,0 +1,118 @@
+{
+  "id": "alabaster",
+  "name": "Alabaster — Warm Editorial",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "ai-editorial",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "tagline": "Warm paper editorial system crafted for AI chat, writing, and live artifacts.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#faf9f5",
+    "surface": "#f0eee6",
+    "ink": "#141413",
+    "accent": "#d97757",
+    "highlight": "#6a9bcc"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "display": "Newsreader"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1100px",
+    "appContainer": "1400px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 body, 3:1 large display)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables slide, pulse, and reveal transitions",
+    "keyboardNav": "Cmd/Ctrl+K opens CommandPalette, Enter submits prompt, Shift+Enter newline, Esc closes palette and artifact drawer, warm terracotta focus rings"
+  },
+  "motionProfile": [
+    "warm-paper-reveal",
+    "artifact-drawer-slide",
+    "composer-focus-halo",
+    "command-palette-rise",
+    "callout-settle"
+  ],
+  "recommendedFor": [
+    "AI chat assistants & split-pane artifact studios",
+    "Editorial writing tools, research & knowledge apps",
+    "Thoughtful SaaS workspaces & long-form documentation",
+    "Human-centric onboarding & calm productivity tools"
+  ],
+  "keywords": [
+    "alabaster",
+    "warm",
+    "paper",
+    "editorial",
+    "serif",
+    "terracotta",
+    "ai",
+    "chat",
+    "artifact",
+    "command-palette",
+    "light",
+    "calm",
+    "writing",
+    "docs",
+    "data-viz"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/ScrollReveal.tsx",
+    "templates/ChatArtifactShell.tsx",
+    "templates/PromptComposer.tsx",
+    "templates/EditorialCallout.tsx",
+    "templates/ResearchSplitEditorial.tsx",
+    "templates/Sparkline.tsx",
+    "templates/CommandPalette.tsx"
+  ],
+  "radius": "0.5rem",
+  "iconLibrary": "@phosphor-icons/react",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/alabaster-hero.webp"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "slidecraft",
+  "name": "Slidecraft — AI Decks",
+  "version": "2.2.0",
+  "status": "stable",
+  "category": "creative-decks",
+  "license": "MIT",
+  "compatibility": "React 18+/19+, Next.js 14+/16+, Tailwind CSS v4, TypeScript 5+",
+  "dependencies": [
+    "react",
+    "react-dom",
+    "@phosphor-icons/react"
+  ],
+  "iconLibrary": "@phosphor-icons/react",
+  "radius": "1rem",
+  "metadata": {
+    "author": "uikits.tech",
+    "backbone": "uikit-backbone",
+    "iconLibrary": "@phosphor-icons/react",
+    "wcag": "2.2 AA",
+    "preview": "/previews/slidecraft-hero.webp"
+  },
+  "tagline": "Starry twilight-navy to bright sky AI presentation studio with soft 16px rounded deck cards, luminous sky highlights, and live outline editors.",
+  "supports": [
+    "landing",
+    "saas-app",
+    "dashboard",
+    "auth",
+    "forms",
+    "docs",
+    "settings",
+    "data-viz"
+  ],
+  "palette": {
+    "background": "#0c1024",
+    "surface": "#161c3a",
+    "ink": "#f5f7ff",
+    "accent": "#38bdf8",
+    "highlight": "#a78bfa"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono",
+    "display": "Plus Jakarta Sans"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "marketingContainer": "1200px",
+    "appContainer": "1320px"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (17.6:1 AAA twilight ink, 8.6:1 AAA dark #081521 ink on #38bdf8 sky primary, 5.9:1 AA white ink on #0369a1 light primary)",
+    "reducedMotion": "prefers-reduced-motion: reduce disables twilight sky drift, slide-card glide transitions, outline reorder snaps, and present curtain reveals",
+    "keyboardNav": "Skip link to #main-content, Cmd/Ctrl+K deck command palette, ArrowUp/ArrowDown outline navigation, capture-phase Esc closing topmost overlay"
+  },
+  "motionProfile": [
+    "slide-card-glide",
+    "sky-gradient-drift",
+    "outline-reorder-snap",
+    "present-curtain-fade",
+    "pill-glow-lift"
+  ],
+  "recommendedFor": [
+    "AI presentation studios & interactive deck builders",
+    "Visual storytelling workspaces, pitch decks & narrative outlines",
+    "Executive briefing portals & creative share-link analytics",
+    "Multi-theme document generators & live presentation viewers"
+  ],
+  "keywords": [
+    "slidecraft",
+    "presentations",
+    "decks",
+    "slides",
+    "ai-studio",
+    "storytelling",
+    "twilight",
+    "navy",
+    "sky-blue",
+    "lavender",
+    "outline",
+    "creative",
+    "dark",
+    "rounded"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "DESIGN.md",
+    "MOTION.md",
+    "APP_PATTERNS.md",
+    "ASSETS.md",
+    "ACCESSIBILITY.md",
+    "CONTENT.md",
+    "DATA_VIZ.md",
+    "EVALS.md",
+    "CHECKLIST.md",
+    "tokens.css",
+    "tokens/tokens.json",
+    "tokens/tailwind.css",
+    "tokens/figma-variables.json",
+    "lint.json",
+    "meta.json",
+    "templates/DeckCanvasShell.tsx",
+    "templates/SlideOutlineStage.tsx",
+    "templates/ThemeGradientPicker.tsx",
+    "templates/CommandPalette.tsx",
+    "templates/StatusBadge.tsx",
+    "templates/ScrollReveal.tsx",
+    "templates/Sparkline.tsx"
+  ]
+}

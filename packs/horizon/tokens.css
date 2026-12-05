@@ -1,0 +1,377 @@
+/* Horizon — Optics & Drones Design Tokens, Surfaces & Motion Primitives (v2.2.0) */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+
+  /* Precision Studio Palette */
+  --hz-bg: #ffffff;
+  --hz-surface: #f5f6f8;
+  --hz-surface-soft: #eef1f5;
+  --hz-surface-raised: #ffffff;
+  --hz-plinth: #f2f4f7;
+  --hz-studio-dark: #14171c;
+  --hz-studio-panel: #1c2129;
+  --hz-studio-ink: #f2f5f9;
+  --hz-studio-muted: #a6b2c2;
+  --hz-studio-border: rgba(242, 245, 249, 0.14);
+
+  /* Ink Hierarchy (Stepped Precision Contrast) */
+  --hz-ink: #14171c;
+  --hz-ink-secondary: #373f4b;
+  --hz-muted: #4c5563;
+  --hz-faint: #5f6978;
+
+  /* Engineering Blue & Telemetry Semantics */
+  --hz-blue: #0066cc;
+  --hz-blue-hover: #0052a8;
+  --hz-blue-ink: #ffffff;
+  --hz-blue-wash: rgba(0, 102, 204, 0.1);
+  --hz-blue-border: rgba(0, 102, 204, 0.34);
+  --hz-tier: #a84304;
+  --hz-tier-wash: rgba(168, 67, 4, 0.1);
+  --hz-success: #0d7a4f;
+  --hz-success-wash: rgba(13, 122, 79, 0.1);
+  --hz-warning: #9a4b00;
+  --hz-warning-wash: rgba(154, 75, 0, 0.1);
+  --hz-destructive: #c41e3a;
+  --hz-destructive-wash: rgba(196, 30, 58, 0.1);
+
+  /* Architectural Borders & Studio Shadows */
+  --hz-border: #dce1e8;
+  --hz-border-strong: #b8c1ce;
+  --hz-border-subtle: #ebeff4;
+  --hz-scrim: linear-gradient(
+    180deg,
+    rgba(20, 23, 28, 0.36) 0%,
+    rgba(20, 23, 28, 0.08) 38%,
+    rgba(20, 23, 28, 0.72) 74%,
+    rgba(20, 23, 28, 0.92) 100%
+  );
+  --hz-shadow-tile: 0 1px 2px rgba(20, 23, 28, 0.04),
+    0 10px 26px -14px rgba(20, 23, 28, 0.12);
+  --hz-shadow-elevated: 0 20px 44px -18px rgba(20, 23, 28, 0.2),
+    0 4px 12px -4px rgba(20, 23, 28, 0.08);
+  --hz-shadow-pill: 0 4px 12px -2px rgba(0, 102, 204, 0.28);
+  --hz-focus-ring: 0 0 0 3px rgba(0, 102, 204, 0.28);
+
+  /* Typography */
+  --hz-font-sans: var(--font-inter, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --hz-font-display: var(--font-space-grotesk, "Space Grotesk", "Inter", ui-sans-serif, sans-serif);
+  --hz-font-mono: var(--font-jetbrains-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, monospace);
+  --font-sans: var(--hz-font-sans);
+  --font-display: var(--hz-font-display);
+  --font-mono: var(--hz-font-mono);
+
+  /* Semantic Bridge (Tailwind v4 & Component Primitives) */
+  --background: #ffffff;
+  --foreground: #14171c;
+  --surface: #f5f6f8;
+  --card: #ffffff;
+  --card-foreground: #14171c;
+  --popover: #ffffff;
+  --popover-foreground: #14171c;
+  --primary: #0066cc;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f6f8;
+  --secondary-foreground: #14171c;
+  --muted: #eef1f5;
+  --muted-foreground: #4c5563;
+  --accent: #14171c;
+  --accent-foreground: #ffffff;
+  --destructive: #c41e3a;
+  --destructive-foreground: #ffffff;
+  --success: #0d7a4f;
+  --warning: #9a4b00;
+  --border: #dce1e8;
+  --input: #dce1e8;
+  --ring: #0066cc;
+
+  /* Geometry (0.5rem Studio Precision + Pill CTAs) */
+  --radius: 0.5rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Motion Physics */
+  --duration-fast: 160ms;
+  --duration-base: 280ms;
+  --duration-slow: 460ms;
+  --ease-gimbal: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-shutter: cubic-bezier(0.25, 0.39, 0.25, 1);
+  --ease-snap: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --ease-out: var(--ease-gimbal);
+
+  /* Interactive States */
+  --focus-ring: #0066cc;
+  --selection-bg: rgba(0, 102, 204, 0.16);
+  --disabled-opacity: 0.48;
+
+  /* Data Visualization Series */
+  --chart-1: #0066cc;
+  --chart-2: #0d7a4f;
+  --chart-3: #a84304;
+  --chart-4: #4f46e5;
+  --chart-5: #c41e3a;
+  --chart-grid: rgba(20, 23, 28, 0.08);
+  --chart-axis: #4c5563;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #eef1f5;
+  --border-strong: #b8c1ce;
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --hz-bg: #0b0d10;
+  --hz-surface: #151920;
+  --hz-surface-soft: #1d232d;
+  --hz-surface-raised: #1a2029;
+  --hz-plinth: #11151b;
+  --hz-studio-dark: #07090c;
+  --hz-studio-panel: #13171e;
+  --hz-studio-ink: #f2f5f9;
+  --hz-studio-muted: #a0aec0;
+  --hz-studio-border: rgba(242, 245, 249, 0.14);
+
+  --hz-ink: #f2f5f9;
+  --hz-ink-secondary: #cfd8e3;
+  --hz-muted: #a0aec0;
+  --hz-faint: #7d8b9e;
+
+  --hz-blue: #38bdf8;
+  --hz-blue-hover: #7dd3fc;
+  --hz-blue-ink: #0b0d10;
+  --hz-blue-wash: rgba(56, 189, 248, 0.14);
+  --hz-blue-border: rgba(56, 189, 248, 0.38);
+  --hz-tier: #fb923c;
+  --hz-tier-wash: rgba(251, 146, 60, 0.14);
+  --hz-success: #34d399;
+  --hz-success-wash: rgba(52, 211, 153, 0.14);
+  --hz-warning: #fbbf24;
+  --hz-warning-wash: rgba(251, 191, 36, 0.14);
+  --hz-destructive: #f87171;
+  --hz-destructive-wash: rgba(248, 113, 113, 0.15);
+
+  --hz-border: rgba(242, 245, 249, 0.14);
+  --hz-border-strong: rgba(242, 245, 249, 0.24);
+  --hz-border-subtle: rgba(242, 245, 249, 0.08);
+  --hz-scrim: linear-gradient(
+    180deg,
+    rgba(11, 13, 16, 0.42) 0%,
+    rgba(11, 13, 16, 0.14) 38%,
+    rgba(11, 13, 16, 0.78) 74%,
+    rgba(11, 13, 16, 0.95) 100%
+  );
+  --hz-shadow-tile: 0 1px 0 rgba(255, 255, 255, 0.06) inset,
+    0 14px 32px -18px rgba(0, 0, 0, 0.6);
+  --hz-shadow-elevated: 0 24px 52px -16px rgba(0, 0, 0, 0.72),
+    0 1px 0 rgba(255, 255, 255, 0.08) inset;
+  --hz-shadow-pill: 0 4px 14px -2px rgba(56, 189, 248, 0.3);
+  --hz-focus-ring: 0 0 0 3px rgba(56, 189, 248, 0.34);
+
+  --background: #0b0d10;
+  --foreground: #f2f5f9;
+  --surface: #151920;
+  --card: #1a2029;
+  --card-foreground: #f2f5f9;
+  --popover: #1a2029;
+  --popover-foreground: #f2f5f9;
+  --primary: #38bdf8;
+  --primary-foreground: #0b0d10;
+  --secondary: #151920;
+  --secondary-foreground: #f2f5f9;
+  --muted: #1d232d;
+  --muted-foreground: #a0aec0;
+  --accent: #f2f5f9;
+  --accent-foreground: #0b0d10;
+  --destructive: #f87171;
+  --destructive-foreground: #0b0d10;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --border: rgba(242, 245, 249, 0.14);
+  --input: rgba(242, 245, 249, 0.2);
+  --ring: #38bdf8;
+
+  --focus-ring: #38bdf8;
+  --selection-bg: rgba(56, 189, 248, 0.24);
+
+  --chart-1: #38bdf8;
+  --chart-2: #34d399;
+  --chart-3: #fb923c;
+  --chart-4: #818cf8;
+  --chart-5: #f87171;
+  --chart-grid: rgba(242, 245, 249, 0.1);
+  --chart-axis: #a0aec0;
+
+  /* Backbone Bridge Tokens */
+  --surface-muted: #1d232d;
+  --border-strong: rgba(242, 245, 249, 0.24);
+  --disabled-opacity: 0.45;
+}
+
+.hz-root {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.hz-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.hz-studio-tile {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--hz-shadow-tile);
+  transition:
+    transform var(--duration-base) var(--ease-gimbal),
+    box-shadow var(--duration-base) var(--ease-gimbal),
+    border-color var(--duration-fast) var(--ease-shutter);
+}
+
+.hz-studio-tile:hover {
+  transform: translate3d(0, -3px, 0);
+  box-shadow: var(--hz-shadow-elevated);
+  border-color: var(--hz-border-strong);
+}
+
+.hz-pill-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius-pill);
+  transition:
+    background-color var(--duration-fast) var(--ease-shutter),
+    transform var(--duration-fast) var(--ease-snap),
+    box-shadow var(--duration-fast) var(--ease-shutter);
+}
+
+.hz-pill-primary:hover {
+  background-color: var(--hz-blue-hover);
+  box-shadow: var(--hz-shadow-pill);
+}
+
+.hz-pill-primary:active {
+  transform: scale(0.97);
+}
+
+/* Compositor-Only Horizon Motion Keyframes */
+@keyframes hzHorizonGlide {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hzSpecCalibrate {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes hzTelemetryPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.86);
+  }
+}
+
+@keyframes hzGimbalScan {
+  0%, 100% {
+    transform: translate3d(-6px, 0, 0);
+  }
+  50% {
+    transform: translate3d(6px, 0, 0);
+  }
+}
+
+@keyframes hzReticleLevel {
+  0%, 100% {
+    transform: rotate(-1.2deg);
+  }
+  50% {
+    transform: rotate(1.2deg);
+  }
+}
+
+/* Progressive-Enhancement Scroll Reveal (Visible Without JS) */
+.hz-reveal {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity var(--duration-slow) var(--ease-gimbal),
+    transform var(--duration-slow) var(--ease-gimbal);
+  transition-delay: var(--hz-delay, 0ms);
+}
+
+.js-ready .hz-reveal:not(.is-in) {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+}
+
+.hz-reveal.is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.hz-telemetry-dot {
+  animation: hzTelemetryPulse 2.4s ease-in-out infinite;
+}
+
+.hz-spec-bar {
+  transform-origin: left center;
+  animation: hzSpecCalibrate var(--duration-slow) var(--ease-gimbal) both;
+}
+
+[data-offscreen="true"] .hz-telemetry-dot,
+[data-offscreen="true"] .hz-gimbal-scan,
+[data-offscreen="true"] .hz-reticle-level {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hz-reveal,
+  .js-ready .hz-reveal:not(.is-in) {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .hz-studio-tile,
+  .hz-pill-primary {
+    border: 1px solid ButtonText;
+    forced-color-adjust: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}
